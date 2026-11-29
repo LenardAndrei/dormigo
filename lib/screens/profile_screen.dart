@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 import 'package:material_ui/material_ui.dart';
 import 'package:image_picker/image_picker.dart';
@@ -20,6 +21,47 @@ class ProfileScreen extends StatefulWidget {
 }
 
 class _ProfileScreenState extends State<ProfileScreen> {
+  OverlayEntry? _toastEntry;
+  Timer? _toastTimer;
+
+  void _hideToast() {
+    _toastTimer?.cancel();
+    _toastTimer = null;
+    _toastEntry?.remove();
+    _toastEntry = null;
+  }
+
+  void _showSnack(
+    String message, {
+    String? actionLabel,
+    VoidCallback? onAction,
+  }) {
+    _hideToast();
+
+    final overlay = Overlay.of(context);
+    final entry = OverlayEntry(
+      builder: (_) => _TopToast(
+        message: message,
+        actionLabel: actionLabel,
+        onAction: () {
+          _hideToast();
+          onAction?.call();
+        },
+        onDismiss: _hideToast,
+      ),
+    );
+
+    _toastEntry = entry;
+    overlay.insert(entry);
+    _toastTimer = Timer(const Duration(milliseconds: 2200), _hideToast);
+  }
+
+  @override
+  void dispose() {
+    _hideToast();
+    super.dispose();
+  }
+
   ImageProvider? _avatarImageProvider(String? url) {
     if (url == null || url.isEmpty) return null;
     if (url.startsWith('http://') || url.startsWith('https://')) {
@@ -34,33 +76,19 @@ class _ProfileScreenState extends State<ProfileScreen> {
       notificationsOn: !auth.notificationsOn,
     );
     if (!mounted || saved) return;
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(
-        SnackBar(
-          content: Text(
-            auth.errorMessage ?? 'Failed to update notifications',
-          ),
-        ),
-      );
+    _showSnack(auth.errorMessage ?? 'Failed to update notifications');
   }
 
   Future<void> _pickAvatarSheet(AuthProvider auth) async {
     if (auth.isGuest) {
-      ScaffoldMessenger.of(context)
-        ..hideCurrentSnackBar()
-        ..showSnackBar(
-          SnackBar(
-            content: const Text('Sign in to upload a profile photo.'),
-            action: SnackBarAction(
-              label: 'Sign In',
-              onPressed: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const LoginScreen()),
-              ),
-            ),
-          ),
-        );
+      _showSnack(
+        'Sign in to upload a profile photo.',
+        actionLabel: 'Sign In',
+        onAction: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => const LoginScreen()),
+        ),
+      );
       return;
     }
     final picker = ImagePicker();
@@ -76,15 +104,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       if (file != null) {
         final ok = await auth.updateAvatar(file.path);
         if (!mounted || ok) return;
-        ScaffoldMessenger.of(context)
-          ..hideCurrentSnackBar()
-          ..showSnackBar(
-            SnackBar(
-              content: Text(
-                auth.errorMessage ?? 'Failed to upload profile photo',
-              ),
-            ),
-          );
+        _showSnack(auth.errorMessage ?? 'Failed to upload profile photo');
       }
     }
 
@@ -249,18 +269,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         Navigator.pop(sheetCtx);
                       }
                       if (!mounted) return;
-                      ScaffoldMessenger.of(context)
-                        ..hideCurrentSnackBar()
-                        ..showSnackBar(
-                          SnackBar(
-                            content: Text(
-                              saved
-                                  ? 'Profile updated'
-                                  : (auth.errorMessage ??
-                                      'Failed to save profile'),
-                            ),
-                          ),
-                        );
+                      _showSnack(
+                        saved
+                            ? 'Profile updated'
+                            : (auth.errorMessage ?? 'Failed to save profile'),
+                      );
                     },
                     child: const Text('Save'),
                   ),
@@ -312,15 +325,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   final saved = await auth.updateProfile(preferences: opt);
                   if (sheetCtx.mounted) Navigator.pop(sheetCtx);
                   if (!mounted || saved) return;
-                  ScaffoldMessenger.of(context)
-                    ..hideCurrentSnackBar()
-                    ..showSnackBar(
-                      SnackBar(
-                        content: Text(
-                          auth.errorMessage ?? 'Failed to save preferences',
-                        ),
-                      ),
-                    );
+                  _showSnack(
+                    auth.errorMessage ?? 'Failed to save preferences',
+                  );
                 },
               ),
             ),
@@ -359,6 +366,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
     if (shouldLogout != true || !mounted) return;
 
+    _hideToast();
     resetAmigoChat();
     context.read<PantryProvider>().resetForNewSession();
     await auth.signOut();
@@ -385,7 +393,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
         padding: const EdgeInsets.only(bottom: 110),
         child: Column(
           children: [
-            // Curved Pale-Green Top Header + Clickable Avatar
             SizedBox(
               height: 215,
               width: double.infinity,
@@ -459,8 +466,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ),
             const SizedBox(height: 12),
-
-            // Name, Handle, Dorm Info & Sync Status Pill
             Text(
               auth.displayName,
               style: const TextStyle(
@@ -507,8 +512,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ],
               ),
             ),
-
-            // Guest Upgrade Banner
             if (auth.isGuest) ...[
               const SizedBox(height: 16),
               Padding(
@@ -561,10 +564,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ),
               ),
             ],
-
             const SizedBox(height: 18),
-
-            // Stats Row Card
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
               child: Container(
@@ -598,8 +598,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ),
             const SizedBox(height: 18),
-
-            // Settings Menu Card
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
               child: Container(
@@ -714,8 +712,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ),
             const SizedBox(height: 18),
-
-            // Log Out Button
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
               child: SizedBox(
@@ -824,6 +820,91 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ],
           ),
+    );
+  }
+}
+
+class _TopToast extends StatelessWidget {
+  const _TopToast({
+    required this.message,
+    required this.onDismiss,
+    this.actionLabel,
+    this.onAction,
+  });
+
+  final String message;
+  final String? actionLabel;
+  final VoidCallback? onAction;
+  final VoidCallback onDismiss;
+
+  @override
+  Widget build(BuildContext context) {
+    return Positioned(
+      top: 0,
+      left: 0,
+      right: 0,
+      child: SafeArea(
+        bottom: false,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+          child: TweenAnimationBuilder<double>(
+            tween: Tween<double>(begin: 0, end: 1),
+            duration: const Duration(milliseconds: 250),
+            curve: Curves.easeOutCubic,
+            builder: (context, t, child) => Opacity(
+              opacity: t,
+              child: Transform.translate(
+                offset: Offset(0, -24 * (1 - t)),
+                child: child,
+              ),
+            ),
+            child: Material(
+              color: AppColors.textDark,
+              elevation: 8,
+              borderRadius: BorderRadius.circular(14),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(14),
+                onTap: onDismiss,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 6,
+                  ),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 8),
+                          child: Text(
+                            message,
+                            style: const TextStyle(
+                              color: Colors.white,
+                              fontSize: 14,
+                              fontWeight: FontWeight.w600,
+                              decoration: TextDecoration.none,
+                            ),
+                          ),
+                        ),
+                      ),
+                      if (actionLabel != null)
+                        TextButton(
+                          onPressed: onAction,
+                          child: Text(
+                            actionLabel!,
+                            style: const TextStyle(
+                              color: AppColors.lightGreen,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

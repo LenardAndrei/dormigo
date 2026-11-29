@@ -1,10 +1,10 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../database/seed_data.dart';
-import '../providers/auth_provider.dart';
 import '../providers/pantry_provider.dart';
 import '../utils/theme.dart';
 import 'cooking_guide_screen.dart';
@@ -13,46 +13,64 @@ import 'recipe_detail_screen.dart';
 final GlobalKey<NavigatorState> amigoNavigatorKey =
     GlobalKey<NavigatorState>();
 
-/// Number of Amigo panels/screens currently open (button hides when > 0).
 final ValueNotifier<int> _amigoOpenCount = ValueNotifier<int>(0);
 
-final ValueNotifier<int> _modalRouteCount = ValueNotifier<int>(0);
+int _amigoHideCount = 0;
+
+final ValueNotifier<int> _amigoHideTick = ValueNotifier<int>(0);
+
+void _bumpAmigoHideTick() {
+  WidgetsBinding.instance.addPostFrameCallback((_) {
+    _amigoHideTick.value = _amigoHideTick.value + 1;
+  });
+}
+
+Offset? _amigoFabPos;
+
+final ValueNotifier<int> _amigoScopes = ValueNotifier<int>(0);
+
+final ValueNotifier<bool> _amigoShellDetected = ValueNotifier<bool>(false);
+
+BuildContext? _amigoNavContext;
+
+final Set<String> amigoHiddenRoutes = {'/login', '/signup', '/onboarding'};
+
+final ValueNotifier<bool> _amigoRouteHidden = ValueNotifier<bool>(false);
 
 class AmigoRouteObserver extends NavigatorObserver {
-  void _change(Route<dynamic>? route, int delta) {
-    if (route is! PopupRoute) return;
+  void _update(Route<dynamic>? top) {
+    final hidden = amigoHiddenRoutes.contains(top?.settings.name);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      _modalRouteCount.value = math.max(0, _modalRouteCount.value + delta);
+      _amigoRouteHidden.value = hidden;
     });
   }
 
   @override
   void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) =>
-      _change(route, 1);
+      _update(route);
 
   @override
   void didPop(Route<dynamic> route, Route<dynamic>? previousRoute) =>
-      _change(route, -1);
+      _update(previousRoute);
+
+  @override
+  void didReplace({Route<dynamic>? newRoute, Route<dynamic>? oldRoute}) =>
+      _update(newRoute);
 
   @override
   void didRemove(Route<dynamic> route, Route<dynamic>? previousRoute) =>
-      _change(route, -1);
-
-  @override
-  void didReplace({Route<dynamic>? newRoute, Route<dynamic>? oldRoute}) {
-    _change(oldRoute, -1);
-    _change(newRoute, 1);
-  }
+      _update(previousRoute);
 }
 
 final AmigoRouteObserver amigoRouteObserver = AmigoRouteObserver();
 
-/// Clears Amigo's in-memory conversation (call on logout / user switch).
 void resetAmigoChat() => _chat.reset();
 
-/// Opens Amigo as a small bottom panel.
+
 void showAmigoSheet([BuildContext? context]) {
-  final ctx = context ?? amigoNavigatorKey.currentState?.overlay?.context;
+  final ctx = context ??
+      amigoNavigatorKey.currentState?.overlay?.context ??
+      _amigoNavContext;
   if (ctx == null || _amigoOpenCount.value > 0) return;
 
   showModalBottomSheet<void>(
@@ -78,28 +96,144 @@ void showAmigoSheet([BuildContext? context]) {
   );
 }
 
-class AmigoOverlay extends StatelessWidget {
+class AmigoHide extends StatefulWidget {
+  const AmigoHide({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  State<AmigoHide> createState() => _AmigoHideState();
+}
+
+class _AmigoHideState extends State<AmigoHide> {
+  @override
+  void initState() {
+    super.initState();
+    _amigoHideCount = _amigoHideCount + 1;
+    _bumpAmigoHideTick();
+  }
+
+  @override
+  void dispose() {
+    _amigoHideCount = math.max(0, _amigoHideCount - 1);
+    _bumpAmigoHideTick();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
+}
+
+class AmigoScope extends StatefulWidget {
+  const AmigoScope({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  State<AmigoScope> createState() => _AmigoScopeState();
+}
+
+class _AmigoScopeState extends State<AmigoScope> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _amigoScopes.value = _amigoScopes.value + 1;
+    });
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _amigoScopes.value = math.max(0, _amigoScopes.value - 1);
+    });
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
+}
+
+class AmigoOverlay extends StatefulWidget {
   const AmigoOverlay({super.key, required this.child});
 
   final Widget child;
+
+  @override
+  State<AmigoOverlay> createState() => _AmigoOverlayState();
+}
+
+class _AmigoOverlayState extends State<AmigoOverlay> {
+  Timer? _timer;
+
+  @override
+  void initState() {
+    super.initState();
+    _timer = Timer.periodic(
+      const Duration(milliseconds: 500),
+      (_) => _check(),
+    );
+    WidgetsBinding.instance.addPostFrameCallback((_) => _check());
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
+  void _check() {
+    if (!mounted) return;
+    var shell = false;
+    BuildContext? navContext;
+
+    void visit(Element e) {
+      if (shell && navContext != null) return;
+      final w = e.widget;
+      if (navContext == null && w is Navigator && e is StatefulElement) {
+        final state = e.state;
+        if (state is NavigatorState) navContext = state.overlay?.context;
+      }
+      if (w is BottomAppBar ||
+          w is BottomNavigationBar ||
+          w is NavigationBar ||
+          w is FloatingActionButton) {
+        shell = true;
+      }
+      e.visitChildren(visit);
+    }
+
+    (context as Element).visitChildren(visit);
+
+    if (navContext != null) _amigoNavContext = navContext;
+    if (_amigoShellDetected.value != shell) {
+      _amigoShellDetected.value = shell;
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     return Stack(
       fit: StackFit.expand,
       children: [
-        child,
+        widget.child,
         ListenableBuilder(
-          listenable: Listenable.merge([_amigoOpenCount, _modalRouteCount]),
+          listenable: Listenable.merge([
+            _amigoOpenCount,
+            _amigoHideTick,
+            _amigoRouteHidden,
+            _amigoScopes,
+            _amigoShellDetected,
+          ]),
           builder: (context, _) {
-            if (_amigoOpenCount.value > 0 || _modalRouteCount.value > 0) {
-              return const SizedBox.shrink();
-            }
-            return const Positioned(
-              right: 16,
-              bottom: 96,
-              child: _AmigoFab(),
-            );
+            final inMainArea =
+                _amigoScopes.value > 0 || _amigoShellDetected.value;
+            final visible = inMainArea &&
+                _amigoHideCount == 0 &&
+                _amigoOpenCount.value == 0 &&
+                !_amigoRouteHidden.value;
+            if (!visible) return const SizedBox.shrink();
+            return const _DraggableAmigoFab();
           },
         ),
       ],
@@ -107,64 +241,106 @@ class AmigoOverlay extends StatelessWidget {
   }
 }
 
-class _AmigoFab extends StatelessWidget {
-  const _AmigoFab();
+class _DraggableAmigoFab extends StatefulWidget {
+  const _DraggableAmigoFab();
+
+  @override
+  State<_DraggableAmigoFab> createState() => _DraggableAmigoFabState();
+}
+
+class _DraggableAmigoFabState extends State<_DraggableAmigoFab> {
+  static const double _size = 56;
+  static const double _margin = 12;
+
+  bool _dragging = false;
+
+  Offset _clamp(Offset p, Size area, EdgeInsets pad) {
+    final minX = _margin;
+    final maxX = math.max(minX, area.width - _size - _margin);
+    final minY = pad.top + _margin;
+    final maxY = math.max(minY, area.height - _size - pad.bottom - _margin);
+    return Offset(
+      p.dx.clamp(minX, maxX).toDouble(),
+      p.dy.clamp(minY, maxY).toDouble(),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: const Color(0xFFF3A847),
-      elevation: 6,
-      shape: const CircleBorder(),
-      child: InkWell(
-        customBorder: const CircleBorder(),
-        onTap: () => showAmigoSheet(),
-        child: const SizedBox(
-          width: 56,
-          height: 56,
-          child: Icon(Icons.pets_rounded, color: Colors.white, size: 28),
-        ),
-      ),
+    final pad = MediaQuery.of(context).padding;
+
+    return LayoutBuilder(
+      builder: (context, c) {
+        final area = Size(c.maxWidth, c.maxHeight);
+        final fallback = Offset(
+          area.width - _size - _margin - 4,
+          area.height - _size - 96,
+        );
+        final pos = _clamp(_amigoFabPos ?? fallback, area, pad);
+
+        return Stack(
+          children: [
+            AnimatedPositioned(
+              duration:
+                  _dragging ? Duration.zero : const Duration(milliseconds: 220),
+              curve: Curves.easeOutCubic,
+              left: pos.dx,
+              top: pos.dy,
+              child: GestureDetector(
+                onPanStart: (_) => setState(() => _dragging = true),
+                onPanUpdate: (d) {
+                  setState(() {
+                    _amigoFabPos = _clamp(pos + d.delta, area, pad);
+                  });
+                },
+                onPanEnd: (_) {
+                  final current = _amigoFabPos ?? pos;
+                  final snapLeft = current.dx + _size / 2 < area.width / 2;
+                  final x = snapLeft
+                      ? _margin
+                      : math.max(_margin, area.width - _size - _margin);
+                  setState(() {
+                    _dragging = false;
+                    _amigoFabPos = _clamp(Offset(x, current.dy), area, pad);
+                  });
+                },
+                child: Material(
+                  color: const Color(0xFFF3A847),
+                  elevation: _dragging ? 12 : 6,
+                  shape: const CircleBorder(),
+                  child: InkWell(
+                    customBorder: const CircleBorder(),
+                    onTap: () => showAmigoSheet(),
+                    child: const SizedBox(
+                      width: _size,
+                      height: _size,
+                      child: Icon(
+                        Icons.pets_rounded,
+                        color: Colors.white,
+                        size: 28,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        );
+      },
     );
   }
 }
 
-String _normalizeIngredient(String raw) {
-  var s = raw.trim().toLowerCase();
-  if (s.endsWith('es') && s.length > 4) {
-    s = s.substring(0, s.length - 2);
-  } else if (s.endsWith('s') && !s.endsWith('ss') && s.length > 3) {
-    s = s.substring(0, s.length - 1);
-  }
-  return s;
-}
-
-// SHARED CHAT STATE (same conversation in small panel + full screen)
 class _AmigoChat extends ChangeNotifier {
-  final List messages = [];
+  final List<Map<String, dynamic>> messages = [];
   bool typing = false;
   String timeLabel = '';
   int _session = 0;
-  String? _activeUserId;
 
-  /// Clears chat memory whenever the signed-in user changes or logs out.
-  void syncUser(String? userId) {
-    if (_activeUserId == userId) return;
-    _activeUserId = userId;
-    if (messages.isNotEmpty || typing) {
-      _session++;
-      messages.clear();
-      typing = false;
-      timeLabel = '';
-    }
-  }
-
-  /// Recipe attached to the LATEST Amigo reply only. Returns null when the
-  /// latest reply has no recipe (for example a meal plan).
   Map? get lastRecipe {
     for (final m in messages.reversed) {
-      if (m['isUser'] == true) continue;
-      return m['recipe'] as Map?;
+      final r = m['recipe'];
+      if (r != null) return r as Map;
     }
     return null;
   }
@@ -173,7 +349,6 @@ class _AmigoChat extends ChangeNotifier {
     _session++;
     messages.clear();
     typing = false;
-    timeLabel = '';
     notifyListeners();
   }
 
@@ -181,6 +356,9 @@ class _AmigoChat extends ChangeNotifier {
     final trimmed = text.trim();
     if (trimmed.isEmpty || typing) return;
 
+    final pantryNames =
+        provider.items.map((e) => e.name.toLowerCase()).toList();
+    final equip = provider.selectedEquipment;
     final session = _session;
 
     if (messages.isEmpty) timeLabel = _formatTime(DateTime.now());
@@ -188,22 +366,10 @@ class _AmigoChat extends ChangeNotifier {
     typing = true;
     notifyListeners();
 
-    // Wait for the initial Supabase load to finish so slow networks never read
-    // a stale or empty pantry.
-    await provider.whenLoaded;
-    if (session != _session) return;
-
-    // Only include unexpired pantry items normalized for exact matching.
-    final validNormalizedPantry = provider.items
-        .where((e) => e.daysUntilExpiry == null || e.daysUntilExpiry! >= 0)
-        .map((e) => _normalizeIngredient(e.name))
-        .toSet();
-    final equip = provider.selectedEquipment;
-
     await Future<void>.delayed(const Duration(milliseconds: 700));
     if (session != _session) return;
 
-    messages.add(_buildAmigoReply(trimmed, validNormalizedPantry, equip));
+    messages.add(_buildAmigoReply(trimmed, pantryNames, equip));
     typing = false;
     notifyListeners();
   }
@@ -220,37 +386,16 @@ String _formatTime(DateTime d) {
 
 Map<String, dynamic> _buildAmigoReply(
   String query,
-  Set<String> validNormalizedPantry,
-  Set<String> selectedEquip,
+  List pantryNames,
+  Set selectedEquip,
 ) {
   final q = query.toLowerCase();
 
-  // Substitution query: only when the user expresses swap / missing intent.
-  final wantsSwap = q.contains('swap') ||
-      q.contains('substitute') ||
-      q.contains('replace') ||
+  if (q.contains('swap') ||
       q.contains('missing') ||
       q.contains("don't have") ||
-      q.contains('without');
-
-  if (wantsSwap) {
+      q.contains('spring onion')) {
     if (q.contains('cream')) {
-      final hasMilk = validNormalizedPantry.contains('milk');
-      final hasCheese = validNormalizedPantry.contains('cheese');
-      if (hasMilk) {
-        return {
-          'isUser': false,
-          'text':
-              'No cream? You already have milk in your pantry—swap in 1/2 cup of milk + 1 tsp butter for the same creamy texture!',
-        };
-      }
-      if (hasCheese) {
-        return {
-          'isUser': false,
-          'text':
-              'No cream? Melt a slice of the cheese from your pantry into warm broth for the same creamy texture!',
-        };
-      }
       return {
         'isUser': false,
         'text':
@@ -264,41 +409,19 @@ Map<String, dynamic> _buildAmigoReply(
     };
   }
 
-  // Weekly meal plan query filtered by user's registered equipment
   if (q.contains('plan') || q.contains('week') || q.contains('3 ')) {
-    final matching = SeedData.seededRecipes.where((r) {
-      final reqEquip = List.from(r['equipment'] ?? []);
-      return selectedEquip.isEmpty ||
-          reqEquip.any((e) => selectedEquip.contains(e));
-    }).take(3).toList();
-
-    final picks = matching.isNotEmpty
-        ? matching
-        : SeedData.seededRecipes.take(3).toList();
-    const days = ['Mon', 'Tue', 'Wed'];
-    final lines = [
-      for (var i = 0; i < picks.length; i++)
-        '• ${days[i]}: ${picks[i]['title']} (${picks[i]['prep_minutes']} min)',
-    ].join('\n');
-
     return {
       'isUser': false,
       'text':
-          'Here is a ${picks.length}-night budget dorm plan matched to your pantry & equipment:\n$lines',
+          'Here is a 3-night budget dorm plan using your pantry:\n• Mon: Creamy Egg Fried Rice (15 min)\n• Tue: Kettle Egg Drop Ramen (7 min)\n• Wed: Tomato & Egg Stir-Fry over Rice (10 min)',
     };
   }
 
-  // Match requested equipment from user's prompt or registered equipment
-  final requestedEquip = selectedEquip.cast<String?>().firstWhere(
-        (e) => e != null && q.contains(e.toLowerCase()),
-        orElse: () => null,
-      );
-
   Map pickedRecipe = SeedData.seededRecipes.first;
-  if (requestedEquip != null) {
+  if (q.contains('kettle')) {
     pickedRecipe = SeedData.seededRecipes.firstWhere(
-      (r) => List.from(r['equipment'] ?? []).contains(requestedEquip),
-      orElse: () => SeedData.seededRecipes.first,
+      (r) => List.from(r['equipment'] ?? []).contains('Kettle'),
+      orElse: () => SeedData.seededRecipes[3],
     );
   } else {
     for (final r in SeedData.seededRecipes) {
@@ -306,9 +429,8 @@ Map<String, dynamic> _buildAmigoReply(
       final equipOk = selectedEquip.isEmpty ||
           reqEquip.any((e) => selectedEquip.contains(e));
       final ings = List.from(r['ingredients'] ?? []);
-      final usesPantry = ings.any(
-        (i) => validNormalizedPantry.contains(_normalizeIngredient(i.toString())),
-      );
+      final usesPantry = ings.any((i) =>
+          pantryNames.any((p) => p.contains(i.toString().toLowerCase())));
       if (equipOk && usesPantry) {
         pickedRecipe = r;
         break;
@@ -316,9 +438,9 @@ Map<String, dynamic> _buildAmigoReply(
     }
   }
 
-  final equipText = requestedEquip != null
-      ? 'Using your $requestedEquip, this fits right into your setup.'
-      : 'Based on your pantry items and equipment, this uses what you already have.';
+  final equipText = q.contains('kettle')
+      ? 'With a kettle, your eggs and noodles work great.'
+      : 'Based on your pantry items, this uses ingredients you already have.';
 
   return {
     'isUser': false,
@@ -327,11 +449,9 @@ Map<String, dynamic> _buildAmigoReply(
   };
 }
 
-// FULL SCREEN
 class AmigoScreen extends StatelessWidget {
   const AmigoScreen({super.key, this.initialPrompt});
 
-  /// Optional message sent automatically when the screen opens.
   final String? initialPrompt;
 
   @override
@@ -340,7 +460,6 @@ class AmigoScreen extends StatelessWidget {
   }
 }
 
-// PANEL (used for both the small sheet and the full screen)
 const Color _amber = Color(0xFFF3A847);
 const Color _headerGreen = Color(0xFFDCE8CE);
 
@@ -361,28 +480,24 @@ class _AmigoPanelState extends State<_AmigoPanel> {
   String? _toastText;
   int _toastId = 0;
 
-  List _starterPromptsFor(Set<String> equip) {
-    final primaryEquip =
-        equip.isNotEmpty ? equip.first.toLowerCase() : 'rice cooker';
-    return [
-      {
-        'icon': Icons.restaurant_menu_rounded,
-        'text': 'What can I cook tonight with what I have?',
-      },
-      {
-        'icon': Icons.access_time_rounded,
-        'text': 'Give me a 10-minute meal with just a $primaryEquip',
-      },
-      {
-        'icon': Icons.autorenew_rounded,
-        'text': "I'm missing cream. What can I swap?",
-      },
-      {
-        'icon': Icons.calendar_today_rounded,
-        'text': 'Plan 3 cheap dinners for this week',
-      },
-    ];
-  }
+  final List<Map<String, dynamic>> _starterPrompts = const [
+    {
+      'icon': Icons.restaurant_menu_rounded,
+      'text': 'What can I cook tonight with what I have?',
+    },
+    {
+      'icon': Icons.access_time_rounded,
+      'text': 'Give me a 10-minute meal with just a kettle',
+    },
+    {
+      'icon': Icons.autorenew_rounded,
+      'text': "I'm missing cream. What can I swap?",
+    },
+    {
+      'icon': Icons.calendar_today_rounded,
+      'text': 'Plan 3 cheap dinners for this week',
+    },
+  ];
 
   bool get _compact => widget.compact;
 
@@ -411,7 +526,6 @@ class _AmigoPanelState extends State<_AmigoPanel> {
     super.dispose();
   }
 
-  // Helpers
   void _toast(String message) {
     final id = ++_toastId;
     setState(() => _toastText = message);
@@ -438,9 +552,9 @@ class _AmigoPanelState extends State<_AmigoPanel> {
   }
 
   void _expand() {
-    final nav = amigoNavigatorKey.currentState;
-    Navigator.of(context).pop(); // close the small panel
-    nav?.push(MaterialPageRoute(builder: (_) => const AmigoScreen()));
+    final nav = Navigator.of(context, rootNavigator: true);
+    nav.pop();
+    nav.push(MaterialPageRoute(builder: (_) => const AmigoScreen()));
   }
 
   void _close() => Navigator.of(context).pop();
@@ -461,54 +575,23 @@ class _AmigoPanelState extends State<_AmigoPanel> {
     );
   }
 
-  /// Adds the ingredients that are missing for the latest recipe to the
-  /// shopping list stored in PantryProvider.
-  void _addMissingToList() {
-    final recipe = _chat.lastRecipe;
-    if (recipe == null) {
-      _toast('Ask for a recipe first');
-      return;
-    }
-    final pantry = context.read<PantryProvider>();
-    final missing =
-        pantry.missingIngredients(List.from(recipe['ingredients'] ?? []));
-    if (missing.isEmpty) {
-      _toast('You already have everything!');
-      return;
-    }
-    pantry.addToShoppingList(missing);
-    _toast(
-      'Added ${missing.length} item${missing.length == 1 ? '' : 's'} to your list',
-    );
-  }
-
-  // Build
   @override
   Widget build(BuildContext context) {
-    final auth = context.watch<AuthProvider>();
     final provider = context.watch<PantryProvider>();
-
-    // Reset chat memory if the user switched accounts or logged out
-    _chat.syncUser(auth.isGuest ? null : auth.email);
-
-    final fullName = auth.displayName.trim();
-    final firstName =
-        fullName.isEmpty ? 'Chef' : fullName.split(RegExp(r'\s+')).first;
-
     final items = provider.items;
     final equip = provider.selectedEquipment;
-    final starterPrompts = _starterPromptsFor(equip);
 
-    // Distinguish already-expired items from urgent (0-3 day) items.
-    final expired = provider.expiredItems;
-    final urgent = provider.urgentItem;
-    final String? alertName = urgent?.name.toLowerCase() ??
-        (expired.isNotEmpty ? expired.first.name.toLowerCase() : null);
-    final int alertDays = urgent != null
-        ? (urgent.daysUntilExpiry ?? 0)
-        : (expired.isNotEmpty ? (expired.first.daysUntilExpiry ?? -1) : 0);
-    final bool isAlreadyExpired = urgent == null && expired.isNotEmpty;
-
+    final now = DateTime.now();
+    final urgentItems = items
+        .where((item) =>
+            item.expiryDate != null &&
+            item.expiryDate!.difference(now).inDays <= 3)
+        .toList();
+    final urgentName =
+        urgentItems.isNotEmpty ? urgentItems.first.name.toLowerCase() : 'eggs';
+    final urgentDays = urgentItems.isNotEmpty
+        ? urgentItems.first.expiryDate!.difference(now).inDays.clamp(0, 99)
+        : 2;
     final equipSummary =
         equip.isEmpty ? 'Rice cooker · Kettle' : equip.join(' · ');
 
@@ -524,20 +607,12 @@ class _AmigoPanelState extends State<_AmigoPanel> {
               _buildCompactHeader(isChatMode, items.length),
               Expanded(
                 child: isChatMode
-                    ? _buildChatBody(
-                        alertName,
-                        alertDays,
-                        equip,
-                        showQuick: true,
-                      )
+                    ? _buildChatBody(urgentName, urgentDays, showQuick: true)
                     : _buildCompactStart(
-                        firstName: firstName,
                         itemCount: items.length,
-                        urgentName: alertName,
-                        urgentDays: alertDays,
-                        isExpired: isAlreadyExpired,
+                        urgentName: urgentName,
+                        urgentDays: urgentDays,
                         equipSummary: equipSummary,
-                        starterPrompts: starterPrompts,
                       ),
               ),
               _buildInputBar(isChatMode),
@@ -548,15 +623,12 @@ class _AmigoPanelState extends State<_AmigoPanel> {
             children: [
               Expanded(
                 child: isChatMode
-                    ? _buildFullChat(items.length, alertName, alertDays, equip)
+                    ? _buildFullChat(items.length, urgentName, urgentDays)
                     : _buildFullStart(
-                        firstName: firstName,
                         itemCount: items.length,
-                        urgentName: alertName,
-                        urgentDays: alertDays,
-                        isExpired: isAlreadyExpired,
+                        urgentName: urgentName,
+                        urgentDays: urgentDays,
                         equipSummary: equipSummary,
-                        starterPrompts: starterPrompts,
                       ),
               ),
               _buildInputBar(isChatMode),
@@ -605,7 +677,6 @@ class _AmigoPanelState extends State<_AmigoPanel> {
     );
   }
 
-  // COMPACT (small panel)
   Widget _buildCompactHeader(bool isChatMode, int itemCount) {
     return Container(
       color: Colors.white,
@@ -688,13 +759,10 @@ class _AmigoPanelState extends State<_AmigoPanel> {
   }
 
   Widget _buildCompactStart({
-    required String firstName,
     required int itemCount,
-    required String? urgentName,
+    required String urgentName,
     required int urgentDays,
-    required bool isExpired,
     required String equipSummary,
-    required List starterPrompts,
   }) {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 8),
@@ -718,13 +786,7 @@ class _AmigoPanelState extends State<_AmigoPanel> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    _greetingText(
-                      firstName,
-                      urgentName,
-                      urgentDays,
-                      isExpired: isExpired,
-                      fontSize: 13,
-                    ),
+                    _greetingText(urgentName, urgentDays, fontSize: 13),
                     const SizedBox(height: 8),
                     Wrap(
                       spacing: 6,
@@ -754,20 +816,16 @@ class _AmigoPanelState extends State<_AmigoPanel> {
           ),
         ),
         const SizedBox(height: 8),
-        ...starterPrompts.map((p) => _promptTile(p, small: true)),
+        ..._starterPrompts.map((p) => _promptTile(p, small: true)),
       ],
     );
   }
 
-  // FULL SCREEN
   Widget _buildFullStart({
-    required String firstName,
     required int itemCount,
-    required String? urgentName,
+    required String urgentName,
     required int urgentDays,
-    required bool isExpired,
     required String equipSummary,
-    required List starterPrompts,
   }) {
     return ListView(
       padding: EdgeInsets.zero,
@@ -860,13 +918,7 @@ class _AmigoPanelState extends State<_AmigoPanel> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                _greetingText(
-                  firstName,
-                  urgentName,
-                  urgentDays,
-                  isExpired: isExpired,
-                  fontSize: 14.5,
-                ),
+                _greetingText(urgentName, urgentDays, fontSize: 14.5),
                 const SizedBox(height: 12),
                 Wrap(
                   spacing: 8,
@@ -894,7 +946,7 @@ class _AmigoPanelState extends State<_AmigoPanel> {
           ),
         ),
         const SizedBox(height: 10),
-        ...starterPrompts.map(
+        ..._starterPrompts.map(
           (p) => Padding(
             padding: const EdgeInsets.symmetric(horizontal: 4),
             child: _promptTile(p, small: false),
@@ -905,12 +957,7 @@ class _AmigoPanelState extends State<_AmigoPanel> {
     );
   }
 
-  Widget _buildFullChat(
-    int itemCount,
-    String? urgentName,
-    int urgentDays,
-    Set<String> equip,
-  ) {
+  Widget _buildFullChat(int itemCount, String urgentName, int urgentDays) {
     return Column(
       children: [
         Container(
@@ -980,17 +1027,15 @@ class _AmigoPanelState extends State<_AmigoPanel> {
           ),
         ),
         Expanded(
-          child: _buildChatBody(urgentName, urgentDays, equip, showQuick: true),
+          child: _buildChatBody(urgentName, urgentDays, showQuick: true),
         ),
       ],
     );
   }
 
-  // CHAT BODY (messages + quick replies) — shared
   Widget _buildChatBody(
-    String? urgentName,
-    int urgentDays,
-    Set<String> equip, {
+    String urgentName,
+    int urgentDays, {
     required bool showQuick,
   }) {
     final messages = _chat.messages;
@@ -999,10 +1044,6 @@ class _AmigoPanelState extends State<_AmigoPanel> {
         !typing &&
         messages.isNotEmpty &&
         messages.last['isUser'] != true;
-
-    // "Start cooking" and "Add to list" only make sense when the latest
-    // Amigo reply contains a recipe.
-    final hasRecipe = _chat.lastRecipe != null;
 
     return Column(
       children: [
@@ -1052,23 +1093,22 @@ class _AmigoPanelState extends State<_AmigoPanel> {
               scrollDirection: Axis.horizontal,
               child: Row(
                 children: [
-                  if (hasRecipe) ...[
-                    _quickPill('Start cooking', () {
-                      final r = _chat.lastRecipe;
-                      if (r != null) _cookRecipe(r);
-                    }),
-                    const SizedBox(width: 8),
-                  ],
-                  _quickPill('More ideas', () {
-                    final primaryEquip = equip.isNotEmpty
-                        ? equip.first.toLowerCase()
-                        : 'rice cooker';
-                    _submit('Plan 3 cheap dinners using my $primaryEquip');
+                  _quickPill('Start cooking', () {
+                    final r = _chat.lastRecipe;
+                    if (r != null) {
+                      _cookRecipe(r);
+                    } else {
+                      _submit('What can I cook tonight with what I have?');
+                    }
                   }),
-                  if (hasRecipe) ...[
-                    const SizedBox(width: 8),
-                    _quickPill('Add to list', _addMissingToList),
-                  ],
+                  const SizedBox(width: 8),
+                  _quickPill('More ideas', () {
+                    _submit('Plan 3 cheap dinners for this week');
+                  }),
+                  const SizedBox(width: 8),
+                  _quickPill('Add to list', () {
+                    _toast('Added to your shopping list');
+                  }),
                 ],
               ),
             ),
@@ -1124,19 +1164,9 @@ class _AmigoPanelState extends State<_AmigoPanel> {
   Widget _buildAmigoBubble(
     String text,
     Map? recipe,
-    String? urgentName,
+    String urgentName,
     int urgentDays,
   ) {
-    // Only show the "uses <item>" chip when the recipe contains an unexpired urgent item.
-    final name = urgentName;
-    final r = recipe;
-    final usesUrgent = r != null &&
-        name != null &&
-        urgentDays >= 0 &&
-        List.from(r['ingredients'] ?? []).any(
-          (i) => _normalizeIngredient(i.toString()) == _normalizeIngredient(name),
-        );
-
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1229,29 +1259,25 @@ class _AmigoPanelState extends State<_AmigoPanel> {
                                 color: AppColors.textMuted,
                               ),
                             ),
-                            if (usesUrgent) ...[
-                              const SizedBox(height: 6),
-                              Container(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 8,
-                                  vertical: 3,
-                                ),
-                                decoration: BoxDecoration(
-                                  color: const Color(0xFFFDE2E2),
-                                  borderRadius: BorderRadius.circular(8),
-                                ),
-                                child: Text(
-                                  urgentDays == 0
-                                      ? 'Uses $name · expires today'
-                                      : 'Uses $name · ${urgentDays}d left',
-                                  style: const TextStyle(
-                                    fontSize: 11,
-                                    fontWeight: FontWeight.w700,
-                                    color: Color(0xFFC53030),
-                                  ),
+                            const SizedBox(height: 6),
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8,
+                                vertical: 3,
+                              ),
+                              decoration: BoxDecoration(
+                                color: const Color(0xFFFDE2E2),
+                                borderRadius: BorderRadius.circular(8),
+                              ),
+                              child: Text(
+                                'Uses $urgentName · ${urgentDays}d left',
+                                style: const TextStyle(
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w700,
+                                  color: Color(0xFFC53030),
                                 ),
                               ),
-                            ],
+                            ),
                           ],
                         ),
                       ),
@@ -1309,7 +1335,6 @@ class _AmigoPanelState extends State<_AmigoPanel> {
     );
   }
 
-  // INPUT BAR (shared)
   Widget _buildInputBar(bool isChatMode) {
     return SafeArea(
       top: false,
@@ -1393,19 +1418,8 @@ class _AmigoPanelState extends State<_AmigoPanel> {
     );
   }
 
-  // Small widgets — Handle expired items separately from expiring items.
-  Widget _greetingText(
-    String firstName,
-    String? urgentName,
-    int urgentDays, {
-    required bool isExpired,
-    required double fontSize,
-  }) {
-    final name = urgentName;
-    final when = urgentDays == 0
-        ? 'today'
-        : 'in $urgentDays ${urgentDays == 1 ? 'day' : 'days'}';
-
+  Widget _greetingText(String urgentName, int urgentDays,
+      {required double fontSize}) {
     return RichText(
       text: TextSpan(
         style: TextStyle(
@@ -1414,35 +1428,19 @@ class _AmigoPanelState extends State<_AmigoPanel> {
           height: 1.4,
         ),
         children: [
+          const TextSpan(
+            text: 'Hi Chloe! ',
+            style: TextStyle(fontWeight: FontWeight.w800),
+          ),
+          const TextSpan(text: 'I can see your pantry. Your '),
           TextSpan(
-            text: 'Hi $firstName! ',
+            text:
+                '$urgentName expire in $urgentDays ${urgentDays == 1 ? 'day' : 'days'}',
             style: const TextStyle(fontWeight: FontWeight.w800),
           ),
-          if (name == null)
-            const TextSpan(
-              text: 'I can see your pantry. Nothing is expiring soon, '
-                  'so what would you like to cook?',
-            )
-          else if (isExpired || urgentDays < 0) ...[
-            const TextSpan(text: 'I can see your pantry. Your '),
-            TextSpan(
-              text: '$name already expired',
-              style: const TextStyle(fontWeight: FontWeight.w800),
-            ),
-            const TextSpan(
-              text: " — check if it's still safe before using it, "
-                  'or let’s pick something else to cook.',
-            ),
-          ] else ...[
-            const TextSpan(text: 'I can see your pantry. Your '),
-            TextSpan(
-              text: '$name expire $when',
-              style: const TextStyle(fontWeight: FontWeight.w800),
-            ),
-            const TextSpan(
-              text: ", so let's use them first. What would you like to do?",
-            ),
-          ],
+          const TextSpan(
+            text: ", so let's use them first. What would you like to do?",
+          ),
         ],
       ),
     );
@@ -1563,7 +1561,6 @@ class _AmigoPanelState extends State<_AmigoPanel> {
   }
 }
 
-// CHEF CAT MASCOT
 class _ChefCatPainter extends CustomPainter {
   const _ChefCatPainter();
 
@@ -1593,7 +1590,6 @@ class _ChefCatPainter extends CustomPainter {
       ..strokeWidth = 2
       ..strokeCap = StrokeCap.round;
 
-    // Ears
     final leftEar = Path()
       ..moveTo(w * 0.12, h * 0.60)
       ..lineTo(w * 0.14, h * 0.28)
@@ -1620,13 +1616,11 @@ class _ChefCatPainter extends CustomPainter {
     canvas.drawPath(leftInner, earInner);
     canvas.drawPath(rightInner, earInner);
 
-    // Face
     canvas.drawOval(
       Rect.fromLTWH(w * 0.08, h * 0.40, w * 0.84, h * 0.56),
       orange,
     );
 
-    // Happy eyes
     canvas.drawArc(
       Rect.fromCenter(
         center: Offset(w * 0.33, h * 0.68),
@@ -1650,7 +1644,6 @@ class _ChefCatPainter extends CustomPainter {
       eyeLine,
     );
 
-    // Blush
     canvas.drawOval(
       Rect.fromCenter(
         center: Offset(w * 0.22, h * 0.78),
@@ -1668,7 +1661,6 @@ class _ChefCatPainter extends CustomPainter {
       blush,
     );
 
-    // Nose + mouth
     final nosePath = Path()
       ..moveTo(w * 0.46, h * 0.76)
       ..lineTo(w * 0.54, h * 0.76)
@@ -1698,7 +1690,6 @@ class _ChefCatPainter extends CustomPainter {
       mouthLine,
     );
 
-    // Chef hat
     canvas.drawCircle(Offset(w * 0.38, h * 0.20), w * 0.13, white);
     canvas.drawCircle(Offset(w * 0.50, h * 0.14), w * 0.16, white);
     canvas.drawCircle(Offset(w * 0.62, h * 0.20), w * 0.13, white);

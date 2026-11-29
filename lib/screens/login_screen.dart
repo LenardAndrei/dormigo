@@ -6,6 +6,7 @@ import '../providers/auth_provider.dart';
 import '../providers/pantry_provider.dart';
 import '../utils/theme.dart';
 import 'main_shell.dart';
+import 'amigo_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key, this.initialSignUp = false});
@@ -66,6 +67,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
     if (!mounted) return;
     if (ok) {
+      resetAmigoChat();
       pantry.resetForNewSession();
       await pantry.loadFromSupabase(
         allowAnonymous: false,
@@ -83,6 +85,7 @@ class _LoginScreenState extends State<LoginScreen> {
   Future<void> _continueAsGuest() async {
     final auth = context.read<AuthProvider>();
     final pantry = context.read<PantryProvider>();
+    resetAmigoChat();
     pantry.resetForNewSession();
     await auth.continueAsGuest();
     await pantry.loadFromSupabase(allowAnonymous: true);

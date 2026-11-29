@@ -19,6 +19,7 @@ class DraftFood {
     FoodCategory? category,
     this.storage = StorageLocation.fridge,
     this.imagePath,
+    this.isSaved = false,
   })  : expiry = expiry ?? DateTime.now().add(const Duration(days: 7)),
         category = category ?? _inferCategory(name);
 
@@ -29,6 +30,7 @@ class DraftFood {
   FoodCategory category;
   StorageLocation storage;
   String? imagePath;
+  bool isSaved;
 
   int get daysLeft {
     final now = DateTime.now();
@@ -38,39 +40,34 @@ class DraftFood {
   }
 
   static FoodCategory _inferCategory(String raw) {
-    final n = raw.toLowerCase();
-    if (n.contains('egg') ||
-        n.contains('chicken') ||
-        n.contains('meat') ||
-        n.contains('pork') ||
-        n.contains('beef') ||
-        n.contains('fish') ||
-        n.contains('tofu') ||
-        n.contains('siomai')) {
-      return FoodCategory.protein;
-    }
-    if (n.contains('milk') ||
-        n.contains('cheese') ||
-        n.contains('yogurt') ||
-        n.contains('butter')) {
-      return FoodCategory.dairy;
-    }
-    if (n.contains('rice') ||
-        n.contains('bread') ||
-        n.contains('pasta') ||
-        n.contains('noodle') ||
-        n.contains('oat')) {
-      return FoodCategory.grains;
-    }
-    if (n.contains('tomato') ||
-        n.contains('carrot') ||
-        n.contains('onion') ||
-        n.contains('garlic') ||
-        n.contains('cabbage') ||
-        n.contains('lettuce') ||
-        n.contains('potato')) {
+    final n = raw.trim().toLowerCase();
+
+    // Check vegetables first so "eggplant" is never misclassified as protein
+    if (RegExp(
+      r'\b(eggplant|tomato|tomatoes|carrot|carrots|onion|onions|garlic|cabbage|lettuce|potato|potatoes|spinach|broccoli|vegetable|vegetables|veggie|veggies)\b',
+    ).hasMatch(n)) {
       return FoodCategory.vegetables;
     }
+
+    // Check grains before protein so "egg noodles" classifies as grains
+    if (RegExp(
+      r'\b(rice|bread|pasta|noodle|noodles|oat|oats|flour|cereal|cracker|crackers)\b',
+    ).hasMatch(n)) {
+      return FoodCategory.grains;
+    }
+
+    if (RegExp(
+      r'\b(egg|eggs|chicken|meat|pork|beef|fish|tuna|salmon|tofu|siomai|sausage|bacon|ham|shrimp)\b',
+    ).hasMatch(n)) {
+      return FoodCategory.protein;
+    }
+
+    if (RegExp(
+      r'\b(milk|cheese|yogurt|butter|cream)\b',
+    ).hasMatch(n)) {
+      return FoodCategory.dairy;
+    }
+
     return FoodCategory.other;
   }
 }
@@ -106,9 +103,10 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
       if (file != null) {
         setState(() {
           _image = file;
-          // Attach the photo to any already-listed draft items without a photo
           for (final draft in _items) {
-            draft.imagePath ??= file.path;
+            if (!draft.isSaved) {
+              draft.imagePath ??= file.path;
+            }
           }
         });
       }
@@ -136,11 +134,20 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
   }
 
   Future<void> _pickExpiry(DraftFood item) async {
+    final now = DateTime.now();
+    final minDate = now.subtract(const Duration(days: 30));
+    final maxDate = now.add(const Duration(days: 365 * 3));
+    final initial = item.expiry.isBefore(minDate)
+        ? minDate
+        : item.expiry.isAfter(maxDate)
+            ? maxDate
+            : item.expiry;
+
     final picked = await showDatePicker(
       context: context,
-      initialDate: item.expiry,
-      firstDate: DateTime.now().subtract(const Duration(days: 30)),
-      lastDate: DateTime.now().add(const Duration(days: 365 * 3)),
+      initialDate: initial,
+      firstDate: minDate,
+      lastDate: maxDate,
     );
     if (picked != null) setState(() => item.expiry = picked);
   }
@@ -157,24 +164,28 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
 
     final pendingText = _nameController.text.trim();
     if (pendingText.isNotEmpty) {
-      _items.add(
-        DraftFood(
-          name: pendingText,
-          storage: _defaultStorage,
-          imagePath: _image?.path,
-        ),
-      );
-      _nameController.clear();
+      setState(() {
+        _items.add(
+          DraftFood(
+            name: pendingText,
+            storage: _defaultStorage,
+            imagePath: _image?.path,
+          ),
+        );
+        _nameController.clear();
+      });
     }
 
-    if (_items.isEmpty) return;
+    final unsavedDrafts = _items.where((d) => !d.isSaved).toList();
+    if (unsavedDrafts.isEmpty) return;
 
     _nameFocusNode.unfocus();
     setState(() => _isSaving = true);
     final provider = context.read<PantryProvider>();
+    var newlySavedCount = 0;
 
     try {
-      for (final draft in _items) {
+      for (final draft in unsavedDrafts) {
         await provider.addNewItem(
           name: draft.name,
           category: draft.category,
@@ -184,23 +195,35 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
           storageLocation: draft.storage,
           imagePath: draft.imagePath ?? _image?.path,
         );
+        draft.isSaved = true;
+        newlySavedCount++;
       }
 
       if (!mounted) return;
+      final totalSaved = _items.where((d) => d.isSaved).length;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            'Added ${_items.length} item${_items.length == 1 ? '' : 's'} to your pantry!',
+            'Added $totalSaved item${totalSaved == 1 ? '' : 's'} to your pantry!',
           ),
         ),
       );
-      // Pop without returning _items so the caller does not insert duplicates
       Navigator.pop(context);
     } catch (e) {
       if (!mounted) return;
-      setState(() => _isSaving = false);
+      setState(() {
+        // Remove already-saved drafts so a retry only submits remaining items
+        _items.removeWhere((d) => d.isSaved);
+        _isSaving = false;
+      });
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Failed to save items: $e')),
+        SnackBar(
+          content: Text(
+            newlySavedCount > 0
+                ? 'Saved $newlySavedCount item(s), but failed on remaining: $e'
+                : 'Failed to save items: $e',
+          ),
+        ),
       );
     }
   }
@@ -352,7 +375,7 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
   }
 
   Widget _buildSheet() {
-    final count = _items.length;
+    final unsavedCount = _items.where((d) => !d.isSaved).length;
     return Container(
       width: double.infinity,
       decoration: const BoxDecoration(
@@ -390,7 +413,6 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
                       ),
                     ),
                   ),
-                  // Default storage selector pills
                   for (final loc in StorageLocation.values)
                     Padding(
                       padding: const EdgeInsets.only(left: 4),
@@ -463,7 +485,7 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
                   valueListenable: _nameController,
                   builder: (context, value, _) {
                     final hasTypedText = value.text.trim().isNotEmpty;
-                    final totalToAdd = count + (hasTypedText ? 1 : 0);
+                    final totalToAdd = unsavedCount + (hasTypedText ? 1 : 0);
                     return ElevatedButton(
                       onPressed: (_isSaving || totalToAdd == 0) ? null : _save,
                       child: _isSaving

@@ -1,0 +1,245 @@
+﻿ingredient_id,ingredient_name,product_id,food_name,subtitle,match_type
+ING0002,garlic,235,Garlic,"chopped, commercial jars",ambiguous
+ING0002,garlic,285,Garlic,,ambiguous
+ING0006,salt,468,Salt,"table, plain, or iodized",exact
+ING0008,baking powder,212,Baking powder,,exact
+ING0021,sunflower oil,522,Sunflower oil,,exact
+ING0026,cabbage,278,Cabbage,,exact
+ING0033,potatoes,297,Potatoes,,ambiguous
+ING0033,potatoes,393,Potatoes,instant,ambiguous
+ING0042,vinegar,361,Vinegar,,exact
+ING0043,cilantro,506,Cilantro,,exact
+ING0045,almonds,437,Almonds,shell,ambiguous
+ING0045,almonds,438,Almonds,no shell,ambiguous
+ING0050,cornstarch,220,Cornstarch,,exact
+ING0051,butter,1,Butter,,exact
+ING0052,sugar,239,Sugar,brown,ambiguous
+ING0052,sugar,240,Sugar,granulated,ambiguous
+ING0052,sugar,241,Sugar,confectioners,ambiguous
+ING0061,water,413,Water,commercially bottled,exact
+ING0062,black pepper,469,Black pepper,"ground, dried, commercially bottled or purchased in bulk",ambiguous
+ING0062,black pepper,470,Black pepper,"cracked, dried, commercially bottled or purchased in bulk",ambiguous
+ING0065,thyme,513,Thyme,,exact
+ING0067,lemon juice,448,Lemon juice,,ambiguous
+ING0067,lemon juice,536,Lemon juice,fresh squeezed,ambiguous
+ING0071,parsley,611,Parsley,fresh,exact
+ING0072,cornmeal,218,Cornmeal,"regular, degerminated",ambiguous
+ING0072,cornmeal,219,Cornmeal,stone ground or blue,ambiguous
+ING0075,eggs,21,Eggs,in shell,ambiguous
+ING0075,eggs,22,Eggs,"raw whites, yolks",ambiguous
+ING0075,eggs,23,Eggs,hard boiled cooked,ambiguous
+ING0076,milk,27,Milk,plain or flavored,ambiguous
+ING0076,milk,383,Milk,canned evaporated or condensed,ambiguous
+ING0076,milk,543,Milk,lactose-free,ambiguous
+ING0076,milk,644,Milk,shelf-stable,ambiguous
+ING0076,milk,659,Milk,ultra-pasteurized,ambiguous
+ING0078,coconut milk,429,Coconut milk,,ambiguous
+ING0078,coconut milk,602,Coconut milk,canned,ambiguous
+ING0092,flour,222,Flour,white,ambiguous
+ING0092,flour,223,Flour,whole wheat,ambiguous
+ING0094,peanut butter,387,Peanut butter,commercial,ambiguous
+ING0094,peanut butter,488,Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers",ambiguous
+ING0094,peanut butter,489,Peanut butter,natural,ambiguous
+ING0098,cinnamon,472,Cinnamon,"ground, dried, commercially bottled or purchased in bulk",exact
+ING0099,ice cream,317,Ice cream,,exact
+ING0103,apples,248,Apples,,exact
+ING0110,almond extract,527,Almond extract,,exact
+ING0113,shortening,230,Shortening,solid,exact
+ING0118,bacon,79,Bacon,,ambiguous
+ING0118,bacon,107,Bacon,fully cooked,ambiguous
+ING0118,bacon,683,Bacon,uncured,ambiguous
+ING0119,cheese,3,Cheese,"hard such as cheddar, swiss, block parmesan",ambiguous
+ING0119,cheese,4,Cheese,parmesan; shredded or grated,ambiguous
+ING0119,cheese,5,Cheese,"shredded; cheddar, mozzarella, etc.",ambiguous
+ING0119,cheese,6,Cheese,processed slices,ambiguous
+ING0119,cheese,7,Cheese,"soft such as brie, bel paese, goat",ambiguous
+ING0128,mint,507,Mint,,exact
+ING0136,beef,34,Beef,"rib roast, bone-in",ambiguous
+ING0136,beef,35,Beef,"rib roast; boneless, rolled",ambiguous
+ING0136,beef,36,Beef,round or rump roast,ambiguous
+ING0136,beef,37,Beef,"tenderloin, whole",ambiguous
+ING0136,beef,38,Beef,"tenderloin, half",ambiguous
+ING0136,beef,39,Beef,"chuck roast, brisket",ambiguous
+ING0136,beef,40,Beef,steaks,ambiguous
+ING0136,beef,41,Beef,"stew, cubes",ambiguous
+ING0136,beef,42,Beef,short ribs,ambiguous
+ING0136,beef,43,Beef,ground,ambiguous
+ING0137,cumin,473,Cumin,"ground, dried, commercially bottled or purchased in bulk, opened or unopened",exact
+ING0138,oregano,510,Oregano,,exact
+ING0140,puff pastry,551,Puff pastry,,exact
+ING0144,walnuts,446,Walnuts,shell or no shell,exact
+ING0153,white wine,463,White wine,,exact
+ING0155,squid,152,Squid,,exact
+ING0156,rice,338,Rice,white or wild,ambiguous
+ING0156,rice,339,Rice,brown,ambiguous
+ING0159,chorizo,630,Chorizo,fresh,ambiguous
+ING0159,chorizo,631,Chorizo,"smoked and processed, uncooked",ambiguous
+ING0159,chorizo,632,Chorizo,"smoked and processed, cooked",ambiguous
+ING0162,bread,574,Bread,homemade,exact
+ING0163,hummus,181,Hummus,"commercial (pasteurized, with preservatives)",ambiguous
+ING0163,hummus,183,Hummus,"traditional (no preservatives, not pasteurized)",ambiguous
+ING0164,cherry tomatoes,600,Cherry tomatoes,,exact
+ING0182,tortillas,196,Tortillas,flour,ambiguous
+ING0182,tortillas,553,Tortillas,corn,ambiguous
+ING0188,tamarind paste,231,Tamarind paste,,exact
+ING0190,tahini,416,Tahini,,exact
+ING0192,lime juice,447,Lime juice,,exact
+ING0193,coconut oil,454,Coconut oil,,exact
+ING0196,oyster sauce,434,Oyster sauce,,exact
+ING0197,honey,345,Honey,,exact
+ING0201,tomatoes,306,Tomatoes,,exact
+ING0204,yeast,561,Yeast,packaged,exact
+ING0205,coconut,257,Coconut,shredded,exact
+ING0219,sour cream,29,Sour cream,,exact
+ING0225,ricotta,490,Ricotta,,exact
+ING0231,nutmeg,476,Nutmeg,"ground, dried, commercially bottled or purchased in bulk",exact
+ING0232,raspberries,482,Raspberries,,exact
+ING0235,bean sprouts,549,Bean sprouts,,exact
+ING0245,basil,508,Basil,dried,ambiguous
+ING0245,basil,509,Basil,fresh,ambiguous
+ING0249,chili powder,232,Chili powder,,exact
+ING0252,pork,60,Pork,"loin roast, bone-in",ambiguous
+ING0252,pork,61,Pork,"loin roast, boneless",ambiguous
+ING0252,pork,63,Pork,"loin chops, bone-in",ambiguous
+ING0252,pork,64,Pork,"loin chops, boneless",ambiguous
+ING0252,pork,65,Pork,crown roast - small,ambiguous
+ING0252,pork,66,Pork,crown roast - large,ambiguous
+ING0252,pork,67,Pork,tenderloin,ambiguous
+ING0252,pork,69,Pork,tenderloin medallions or loin cubes,ambiguous
+ING0252,pork,72,Pork,ribs,ambiguous
+ING0252,pork,73,Pork,ground,ambiguous
+ING0252,pork,74,Pork,shoulder,ambiguous
+ING0252,pork,75,Pork,"loin, cubes",ambiguous
+ING0256,sausages,322,Sausages,uncooked,ambiguous
+ING0256,sausages,323,Sausages,precooked,ambiguous
+ING0257,tomato sauce,599,Tomato sauce,"spaghetti, pizza",ambiguous
+ING0257,tomato sauce,647,Tomato Sauce,"homemade, canned",ambiguous
+ING0266,red wine,462,Red wine,,exact
+ING0267,mustard,351,Mustard,,ambiguous
+ING0267,mustard,684,Mustard,"dried, ground",ambiguous
+ING0279,rosemary,511,Rosemary,,exact
+ING0282,onions,294,Onions,"yellow, white, red, etc.",ambiguous
+ING0282,onions,295,Onions,spring or green,ambiguous
+ING0283,celery,281,Celery,,exact
+ING0296,mushrooms,292,Mushrooms,,ambiguous
+ING0296,mushrooms,385,Mushrooms,dried,ambiguous
+ING0300,lettuce,290,Lettuce,"iceberg, romaine",ambiguous
+ING0300,lettuce,291,Lettuce,"leaf, spinach",ambiguous
+ING0308,worcestershire sauce,362,Worcestershire sauce,,exact
+ING0309,coconut cream,601,Coconut cream,canned,exact
+ING0323,breadcrumbs,643,Breadcrumbs,commercial,exact
+ING0330,cream,11,Cream,"whipping, ultrapasteurized",ambiguous
+ING0330,cream,12,Cream,"whipped, sweetened",ambiguous
+ING0330,cream,13,Cream,half and half,ambiguous
+ING0330,cream,14,Cream,heavy,ambiguous
+ING0330,cream,15,Cream,light,ambiguous
+ING0333,garam masala,598,Garam masala,,exact
+ING0338,mayonnaise,350,Mayonnaise,commercial,exact
+ING0340,garlic powder,474,Garlic powder,"dried, commercially bottled or purchased in bulk",exact
+ING0356,yogurt,33,Yogurt,,exact
+ING0357,buckwheat,579,Buckwheat,whole grain,ambiguous
+ING0357,buckwheat,580,Buckwheat,"flour, meal",ambiguous
+ING0366,balsamic vinegar,669,Balsamic vinegar,,exact
+ING0380,prosciutto,675,Prosciutto,,exact
+ING0382,chicken,113,Chicken,whole,ambiguous
+ING0382,chicken,517,Chicken,"pre-packaged, luncheon/deli meat",ambiguous
+ING0384,chives,512,Chives,,exact
+ING0388,apple cider vinegar,557,Apple cider vinegar,,exact
+ING0397,salsa,357,Salsa,picante and taco sauces,ambiguous
+ING0397,salsa,572,Salsa,fresh,ambiguous
+ING0397,salsa,645,Salsa,"homemade, fresh",ambiguous
+ING0397,salsa,646,Salsa,"homemade, canned",ambiguous
+ING0398,kale,423,Kale,,exact
+ING0411,cream cheese,10,Cream cheese,,exact
+ING0421,beets,274,Beets,,ambiguous
+ING0421,beets,633,Beets,pickled,ambiguous
+ING0422,peas,337,Peas,dried split,exact
+ING0434,squash,302,Squash,summer and zucchini,ambiguous
+ING0434,squash,303,Squash,winter,ambiguous
+ING0438,sun-dried tomatoes,397,Sun dried tomatoes,jar,exact
+ING0449,canola oil,520,Canola oil,,exact
+ING0451,ham,82,Ham,canned (“keep refrigerated” label),ambiguous
+ING0451,ham,83,Ham,"fully cooked, bone-in, whole",ambiguous
+ING0451,ham,84,Ham,"fully cooked, bone-in, half",ambiguous
+ING0451,ham,85,Ham,"fully cooked, slices, half, or spiral cut",ambiguous
+ING0451,ham,86,Ham,"fully cooked, arm picnic shoulder, boneless",ambiguous
+ING0451,ham,87,Ham,"fully cooked, canned, boneless (refrigerated)",ambiguous
+ING0451,ham,88,Ham,"fully cooked, vacuum packed, boneless",ambiguous
+ING0451,ham,89,Ham,"fresh, cook-before-eating, bone-in, whole",ambiguous
+ING0451,ham,90,Ham,"fresh, cook-before-eating, bone-in, half",ambiguous
+ING0451,ham,91,Ham,"fresh, cook-before-eating, shank or butt portion, bone-in",ambiguous
+ING0451,ham,92,Ham,"fresh, cook-before-eating, arm picnic shoulder, boneless",ambiguous
+ING0451,ham,93,Ham,"fresh, cook-before-eating, shoulder roll (butt), boneless",ambiguous
+ING0451,ham,94,Ham,"fresh, uncooked, whole leg, bone-in",ambiguous
+ING0451,ham,95,Ham,"fresh, uncooked, whole leg, boneless",ambiguous
+ING0451,ham,96,Ham,"fresh, uncooked, half leg, bone-in",ambiguous
+ING0451,ham,97,Ham,country ham (whole or half),ambiguous
+ING0451,ham,108,Ham,shelf-stable cans,ambiguous
+ING0451,ham,515,Ham,"pre-packaged, luncheon/deli meat",ambiguous
+ING0451,ham,676,Ham,"uncured, fresh, cooked",ambiguous
+ING0451,ham,677,Ham,"uncured, fresh, uncooked",ambiguous
+ING0454,orange juice,455,Orange juice,commercially packaged carton,ambiguous
+ING0454,orange juice,456,Orange juice,commercially frozen concentrate,ambiguous
+ING0454,orange juice,457,Orange juice,freshly squeezed,ambiguous
+ING0464,quinoa,425,Quinoa,uncooked,ambiguous
+ING0464,quinoa,426,Quinoa,cooked,ambiguous
+ING0466,pine nuts,653,Pine nuts,,exact
+ING0477,molasses,384,Molasses,,exact
+ING0491,lamb,44,Lamb,"leg, bone-in - small",ambiguous
+ING0491,lamb,45,Lamb,"leg, bone-in - large",ambiguous
+ING0491,lamb,46,Lamb,"leg; boneless, rolled",ambiguous
+ING0491,lamb,47,Lamb,crown roast,ambiguous
+ING0491,lamb,48,Lamb,shoulder roast or shank leg half,ambiguous
+ING0491,lamb,49,Lamb,cubes for kabobs,ambiguous
+ING0491,lamb,50,Lamb,ground,ambiguous
+ING0491,lamb,51,Lamb,"chops, ribs, or loin",ambiguous
+ING0491,lamb,52,Lamb,leg steaks,ambiguous
+ING0491,lamb,53,Lamb,"stew meat, pieces",ambiguous
+ING0491,lamb,54,Lamb,shanks,ambiguous
+ING0491,lamb,55,Lamb,"breast, rolled",ambiguous
+ING0492,zucchini,547,Zucchini,"fresh, whole",exact
+ING0510,asparagus,271,Asparagus,,exact
+ING0519,lentils,334,Lentils,dried,exact
+ING0520,corn on the cob,282,Corn on the cob,,exact
+ING0522,corned beef,81,Corned beef,in pouch with pickling juices,exact
+ING0524,cottage cheese,9,Cottage cheese,,exact
+ING0536,refried beans,499,Refried beans,,exact
+ING0549,ghee,649,Ghee,,exact
+ING0553,buttermilk,2,Buttermilk,,exact
+ING0557,oats,585,Oats,whole grain,ambiguous
+ING0557,oats,586,Oats,"flour, meal",ambiguous
+ING0579,strawberries,481,Strawberries,,exact
+ING0598,turnips,307,Turnips,,exact
+ING0602,capers,614,Capers,in jar,exact
+ING0621,grits,627,Grits,boxed,exact
+ING0628,tofu,168,Tofu,,exact
+ING0674,peanuts,441,Peanuts,shell,ambiguous
+ING0674,peanuts,442,Peanuts,no shell,ambiguous
+ING0674,peanuts,498,Peanuts,"boiled, shelled",ambiguous
+ING0676,thai red curry paste,560,Thai red curry paste,,exact
+ING0692,vegetables,331,Vegetables,,ambiguous
+ING0692,vegetables,365,Vegetables,,ambiguous
+ING0716,tuna,617,Tuna,packet,ambiguous
+ING0716,tuna,618,Tuna,canned,ambiguous
+ING0733,pretzels,394,Pretzels,,exact
+ING0735,horseradish,346,Horseradish,in jar,exact
+ING0743,taro,305,Taro,,exact
+ING0751,veal,56,Veal,"shoulder roast, boneless",ambiguous
+ING0751,veal,57,Veal,"leg rump or round roast, boneless",ambiguous
+ING0751,veal,58,Veal,"loin roast, bone-in",ambiguous
+ING0751,veal,59,Veal,ground,ambiguous
+ING0763,lemongrass,505,Lemongrass,,exact
+ING0764,blueberries,254,Blueberries,,exact
+ING0794,pomegranate,269,Pomegranate,,exact
+ING0804,cheese curds,628,Cheese Curds,"fresh, unaged",exact
+ING0811,rhubarb,300,Rhubarb,,exact
+ING0829,rye,587,Rye,whole grain,ambiguous
+ING0829,rye,588,Rye,"flour, meal",ambiguous
+ING0850,cooking wine,636,Cooking wine,,exact
+ING0861,herring,163,Herring,"glass packed, in wine sauce",exact
+ING0864,cashews,439,Cashews,no shell,exact
+ING0905,hoisin sauce,435,Hoisin sauce,,exact
+ING0911,turkey,114,Turkey,whole,ambiguous
+ING0911,turkey,514,Turkey,"pre-packaged, luncheon/deli meat",ambiguous
+ING0916,tempeh,328,Tempeh,,exact
+ING0918,almond milk,427,Almond milk,,exact

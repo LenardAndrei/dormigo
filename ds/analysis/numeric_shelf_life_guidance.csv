@@ -1,0 +1,1220 @@
+product_id,food_name,subtitle,category_id,category_name,subcategory_name,storage_method,storage_condition,min_duration,max_duration,duration_unit,storage_tips,shelf_life_classification
+1,Butter,,7,Dairy Products & Eggs,,Refrigerate,DOP,1,2,Months,,numeric_duration
+1,Butter,,7,Dairy Products & Eggs,,Freeze,DOP,6,9,Months,,numeric_duration
+2,Buttermilk,,7,Dairy Products & Eggs,,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+2,Buttermilk,,7,Dairy Products & Eggs,,Freeze,DOP,3,3,Months,,numeric_duration
+3,Cheese,"hard such as cheddar, swiss, block parmesan",7,Dairy Products & Eggs,,Refrigerate,DOP,6,6,Months,,numeric_duration
+3,Cheese,"hard such as cheddar, swiss, block parmesan",7,Dairy Products & Eggs,,Refrigerate,After Opening,3,4,Weeks,,numeric_duration
+3,Cheese,"hard such as cheddar, swiss, block parmesan",7,Dairy Products & Eggs,,Freeze,DOP,6,6,Months,,numeric_duration
+4,Cheese,parmesan; shredded or grated,7,Dairy Products & Eggs,,Refrigerate,DOP,12,12,Months,,numeric_duration
+5,Cheese,"shredded; cheddar, mozzarella, etc.",7,Dairy Products & Eggs,,Refrigerate,DOP,1,1,Months,,numeric_duration
+5,Cheese,"shredded; cheddar, mozzarella, etc.",7,Dairy Products & Eggs,,Freeze,DOP,3,4,Months,,numeric_duration
+6,Cheese,processed slices,7,Dairy Products & Eggs,,Refrigerate,DOP,3,4,Weeks,,numeric_duration
+7,Cheese,"soft such as brie, bel paese, goat",7,Dairy Products & Eggs,,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+7,Cheese,"soft such as brie, bel paese, goat",7,Dairy Products & Eggs,,Freeze,DOP,6,6,Months,,numeric_duration
+8,Coffee creamer,liquid refrigerated,7,Dairy Products & Eggs,,Refrigerate,DOP,3,3,Weeks,,numeric_duration
+9,Cottage cheese,,7,Dairy Products & Eggs,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+9,Cottage cheese,,7,Dairy Products & Eggs,,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+10,Cream cheese,,7,Dairy Products & Eggs,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+11,Cream,"whipping, ultrapasteurized",7,Dairy Products & Eggs,,Refrigerate,DOP,1,1,Months,,numeric_duration
+11,Cream,"whipping, ultrapasteurized",7,Dairy Products & Eggs,,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+12,Cream,"whipped, sweetened",7,Dairy Products & Eggs,,Refrigerate,Standard,1,1,Days,,numeric_duration
+12,Cream,"whipped, sweetened",7,Dairy Products & Eggs,,Freeze,Standard,1,2,Months,,numeric_duration
+13,Cream,half and half,7,Dairy Products & Eggs,,Refrigerate,DOP,3,4,Days,,numeric_duration
+13,Cream,half and half,7,Dairy Products & Eggs,,Freeze,DOP,4,4,Months,,numeric_duration
+14,Cream,heavy,7,Dairy Products & Eggs,,Refrigerate,DOP,10,10,Days,,numeric_duration
+14,Cream,heavy,7,Dairy Products & Eggs,,Freeze,DOP,3,4,Months,,numeric_duration
+15,Cream,light,7,Dairy Products & Eggs,,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+15,Cream,light,7,Dairy Products & Eggs,,Freeze,DOP,3,4,Months,,numeric_duration
+16,Dips,sour cream based,7,Dairy Products & Eggs,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+17,Egg substitutes,liquid,7,Dairy Products & Eggs,,Refrigerate,DOP,7,7,Days,,numeric_duration
+17,Egg substitutes,liquid,7,Dairy Products & Eggs,,Refrigerate,After Opening,3,3,Days,,numeric_duration
+20,Eggnog,commercial,7,Dairy Products & Eggs,,Refrigerate,DOP,3,5,Days,,numeric_duration
+20,Eggnog,commercial,7,Dairy Products & Eggs,,Freeze,DOP,6,6,Months,,numeric_duration
+21,Eggs,in shell,7,Dairy Products & Eggs,,Refrigerate,DOP,3,5,Weeks,,numeric_duration
+22,Eggs,"raw whites, yolks",7,Dairy Products & Eggs,,Refrigerate,Standard,2,4,Days,,numeric_duration
+22,Eggs,"raw whites, yolks",7,Dairy Products & Eggs,,Freeze,Standard,12,12,Months,,numeric_duration
+23,Eggs,hard boiled cooked,7,Dairy Products & Eggs,,Refrigerate,Standard,1,1,Weeks,,numeric_duration
+24,Egg dishes,,7,Dairy Products & Eggs,,Refrigerate,Standard,3,4,Days,,numeric_duration
+24,Egg dishes,,7,Dairy Products & Eggs,,Freeze,Standard,2,3,Months,Freezing guidance applies to egg dishes after baking.,numeric_duration
+25,Kefir,fermented milk,7,Dairy Products & Eggs,,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+25,Kefir,fermented milk,7,Dairy Products & Eggs,,Refrigerate,After Opening,1,2,Days,,numeric_duration
+26,Margarine,,7,Dairy Products & Eggs,,Refrigerate,DOP,6,6,Months,,numeric_duration
+26,Margarine,,7,Dairy Products & Eggs,,Freeze,DOP,12,12,Months,,numeric_duration
+27,Milk,plain or flavored,7,Dairy Products & Eggs,,Freeze,DOP,3,3,Months,,numeric_duration
+28,Pudding,,7,Dairy Products & Eggs,,Refrigerate,After Opening,2,2,Days,,numeric_duration
+30,Whipped cream,aerosol can,7,Dairy Products & Eggs,,Refrigerate,DOP,3,4,Weeks,,numeric_duration
+31,Whipped topping,aerosol can,7,Dairy Products & Eggs,,Refrigerate,DOP,3,3,Months,,numeric_duration
+32,Whipped topping,tub,7,Dairy Products & Eggs,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+32,Whipped topping,tub,7,Dairy Products & Eggs,,Freeze,Standard,14,14,Months,,numeric_duration
+33,Yogurt,,7,Dairy Products & Eggs,,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+33,Yogurt,,7,Dairy Products & Eggs,,Freeze,Standard,1,2,Months,,numeric_duration
+34,Beef,"rib roast, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+34,Beef,"rib roast, bone-in",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+35,Beef,"rib roast; boneless, rolled",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+35,Beef,"rib roast; boneless, rolled",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+36,Beef,round or rump roast,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+36,Beef,round or rump roast,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+37,Beef,"tenderloin, whole",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+37,Beef,"tenderloin, whole",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+38,Beef,"tenderloin, half",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+38,Beef,"tenderloin, half",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+39,Beef,"chuck roast, brisket",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+39,Beef,"chuck roast, brisket",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+40,Beef,steaks,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+40,Beef,steaks,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+41,Beef,"stew, cubes",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+41,Beef,"stew, cubes",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+42,Beef,short ribs,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+42,Beef,short ribs,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+43,Beef,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+43,Beef,ground,10,Meat,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+44,Lamb,"leg, bone-in - small",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+44,Lamb,"leg, bone-in - small",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+45,Lamb,"leg, bone-in - large",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+45,Lamb,"leg, bone-in - large",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+46,Lamb,"leg; boneless, rolled",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+46,Lamb,"leg; boneless, rolled",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+47,Lamb,crown roast,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+47,Lamb,crown roast,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+48,Lamb,shoulder roast or shank leg half,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+48,Lamb,shoulder roast or shank leg half,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+49,Lamb,cubes for kabobs,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+49,Lamb,cubes for kabobs,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+50,Lamb,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+50,Lamb,ground,10,Meat,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+51,Lamb,"chops, ribs, or loin",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+51,Lamb,"chops, ribs, or loin",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+52,Lamb,leg steaks,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+52,Lamb,leg steaks,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+53,Lamb,"stew meat, pieces",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+53,Lamb,"stew meat, pieces",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+54,Lamb,shanks,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+54,Lamb,shanks,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+55,Lamb,"breast, rolled",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+55,Lamb,"breast, rolled",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+56,Veal,"shoulder roast, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+56,Veal,"shoulder roast, boneless",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+57,Veal,"leg rump or round roast, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+57,Veal,"leg rump or round roast, boneless",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+58,Veal,"loin roast, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+58,Veal,"loin roast, bone-in",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+59,Veal,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+59,Veal,ground,10,Meat,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+60,Pork,"loin roast, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+60,Pork,"loin roast, bone-in",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+61,Pork,"loin roast, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+61,Pork,"loin roast, boneless",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+63,Pork,"loin chops, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+63,Pork,"loin chops, bone-in",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+64,Pork,"loin chops, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+64,Pork,"loin chops, boneless",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+65,Pork,crown roast - small,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+65,Pork,crown roast - small,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+66,Pork,crown roast - large,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+66,Pork,crown roast - large,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+67,Pork,tenderloin,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+67,Pork,tenderloin,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+69,Pork,tenderloin medallions or loin cubes,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+69,Pork,tenderloin medallions or loin cubes,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+70,Goat,"tender whole cuts (legs, ribs, shoulder, loin)",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+70,Goat,"tender whole cuts (legs, ribs, shoulder, loin)",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+71,Goat,"less tender whole cuts (stew meat, riblets, shanks)",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+71,Goat,"less tender whole cuts (stew meat, riblets, shanks)",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+72,Pork,ribs,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+72,Pork,ribs,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+73,Pork,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+73,Pork,ground,10,Meat,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+74,Pork,shoulder,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+74,Pork,shoulder,10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+75,Pork,"loin, cubes",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+75,Pork,"loin, cubes",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+76,Venison,"round, rump, loin, or rib roast",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration
+76,Venison,"round, rump, loin, or rib roast",10,Meat,Fresh,Freeze,DOP,4,12,Months,,numeric_duration
+77,Variety meats,"liver, tongue, chitterlings, etc.",10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+77,Variety meats,"liver, tongue, chitterlings, etc.",10,Meat,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+78,Goat,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+78,Goat,ground,10,Meat,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+79,Bacon,,12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+79,Bacon,,12,Meat,Smoked or Processed,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+79,Bacon,,12,Meat,Smoked or Processed,Freeze,DOP,1,1,Months,,numeric_duration
+81,Corned beef,in pouch with pickling juices,12,Meat,Smoked or Processed,Refrigerate,DOP,5,7,Days,,numeric_duration
+81,Corned beef,in pouch with pickling juices,12,Meat,Smoked or Processed,Freeze,DOP,1,1,Months,,numeric_duration
+82,Ham,canned (“keep refrigerated” label),12,Meat,Smoked or Processed,Refrigerate,DOP,6,9,Months,,numeric_duration
+83,Ham,"fully cooked, bone-in, whole",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+83,Ham,"fully cooked, bone-in, whole",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+84,Ham,"fully cooked, bone-in, half",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+84,Ham,"fully cooked, bone-in, half",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+85,Ham,"fully cooked, slices, half, or spiral cut",12,Meat,Smoked or Processed,Refrigerate,DOP,3,4,Days,,numeric_duration
+85,Ham,"fully cooked, slices, half, or spiral cut",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+86,Ham,"fully cooked, arm picnic shoulder, boneless",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+86,Ham,"fully cooked, arm picnic shoulder, boneless",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+87,Ham,"fully cooked, canned, boneless (refrigerated)",12,Meat,Smoked or Processed,Refrigerate,DOP,6,9,Months,,numeric_duration
+87,Ham,"fully cooked, canned, boneless (refrigerated)",12,Meat,Smoked or Processed,Refrigerate,After Opening,3,5,Days,,numeric_duration
+87,Ham,"fully cooked, canned, boneless (refrigerated)",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+88,Ham,"fully cooked, vacuum packed, boneless",12,Meat,Smoked or Processed,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+88,Ham,"fully cooked, vacuum packed, boneless",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+89,Ham,"fresh, cook-before-eating, bone-in, whole",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+89,Ham,"fresh, cook-before-eating, bone-in, whole",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+90,Ham,"fresh, cook-before-eating, bone-in, half",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+90,Ham,"fresh, cook-before-eating, bone-in, half",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+91,Ham,"fresh, cook-before-eating, shank or butt portion, bone-in",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+91,Ham,"fresh, cook-before-eating, shank or butt portion, bone-in",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+92,Ham,"fresh, cook-before-eating, arm picnic shoulder, boneless",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+92,Ham,"fresh, cook-before-eating, arm picnic shoulder, boneless",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+93,Ham,"fresh, cook-before-eating, shoulder roll (butt), boneless",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+93,Ham,"fresh, cook-before-eating, shoulder roll (butt), boneless",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+94,Ham,"fresh, uncooked, whole leg, bone-in",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+94,Ham,"fresh, uncooked, whole leg, bone-in",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+95,Ham,"fresh, uncooked, whole leg, boneless",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+95,Ham,"fresh, uncooked, whole leg, boneless",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+96,Ham,"fresh, uncooked, half leg, bone-in",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+96,Ham,"fresh, uncooked, half leg, bone-in",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+97,Ham,country ham (whole or half),12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+97,Ham,country ham (whole or half),12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+98,Hot dogs,,12,Meat,Smoked or Processed,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+98,Hot dogs,,12,Meat,Smoked or Processed,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+98,Hot dogs,,12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+102,Sausage,raw bulk type or patties,12,Meat,Smoked or Processed,Refrigerate,DOP,1,2,Days,,numeric_duration
+102,Sausage,raw bulk type or patties,12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+103,Sausage,"fully cooked smoked links, kielbasa",12,Meat,Smoked or Processed,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+103,Sausage,"fully cooked smoked links, kielbasa",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+104,Sausage,"hard, dry (pepperoni), sliced",12,Meat,Smoked or Processed,Refrigerate,DOP,2,3,Weeks,,numeric_duration
+104,Sausage,"hard, dry (pepperoni), sliced",12,Meat,Smoked or Processed,Freeze,DOP,1,2,Months,,numeric_duration
+105,"Stuffed, raw pork chops",,13,Meat,Stuffed or Assembled,Refrigerate,DOP,1,2,Days,,numeric_duration
+105,"Stuffed, raw pork chops",,13,Meat,Stuffed or Assembled,Freeze,DOP,9,9,Months,,numeric_duration
+106,Raw kabobs with vegetables,,13,Meat,Stuffed or Assembled,Refrigerate,DOP,1,2,Days,,numeric_duration
+106,Raw kabobs with vegetables,,13,Meat,Stuffed or Assembled,Freeze,DOP,3,4,Months,,numeric_duration
+107,Bacon,fully cooked,11,Meat,Shelf Stable Foods,Pantry,DOP,6,6,Months,,numeric_duration
+107,Bacon,fully cooked,11,Meat,Shelf Stable Foods,Refrigerate,After Opening,5,14,Days,,numeric_duration
+108,Ham,shelf-stable cans,11,Meat,Shelf Stable Foods,Pantry,DOP,6,9,Months,,numeric_duration
+108,Ham,shelf-stable cans,11,Meat,Shelf Stable Foods,Refrigerate,After Opening,5,14,Days,,numeric_duration
+109,Jerky,commercially dried,11,Meat,Shelf Stable Foods,Pantry,DOP,12,12,Months,,numeric_duration
+109,Jerky,commercially dried,11,Meat,Shelf Stable Foods,Refrigerate,After Opening,2,3,Months,,numeric_duration
+110,Jerky,homemade,11,Meat,Shelf Stable Foods,Pantry,Standard,1,2,Months,,numeric_duration
+110,Jerky,homemade,11,Meat,Shelf Stable Foods,Refrigerate,Standard,1,2,Months,,numeric_duration
+111,Meat products,canned,11,Meat,Shelf Stable Foods,Pantry,DOP,5,5,Years,,numeric_duration
+111,Meat products,canned,11,Meat,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration
+112,Retort pouches or boxes,,11,Meat,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration
+113,Chicken,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+113,Chicken,whole,15,Poultry,Fresh,Freeze,DOP,12,12,Months,,numeric_duration
+114,Turkey,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+114,Turkey,whole,15,Poultry,Fresh,Freeze,DOP,12,12,Months,,numeric_duration
+115,Ground turkey or chicken,,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+115,Ground turkey or chicken,,15,Poultry,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+116,Chicken parts,"breast halves, bone-in",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+116,Chicken parts,"breast halves, bone-in",15,Poultry,Fresh,Freeze,DOP,9,9,Months,,numeric_duration
+117,Chicken parts,"breast halves, boneless",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+117,Chicken parts,"breast halves, boneless",15,Poultry,Fresh,Freeze,DOP,9,9,Months,,numeric_duration
+118,Chicken parts,legs or thighs,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+118,Chicken parts,legs or thighs,15,Poultry,Fresh,Freeze,DOP,9,9,Months,,numeric_duration
+119,Turkey parts,"breast halves, bone-in",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+119,Turkey parts,"breast halves, bone-in",15,Poultry,Fresh,Freeze,DOP,9,9,Months,,numeric_duration
+120,Turkey parts,"breast halves, boneless",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+120,Turkey parts,"breast halves, boneless",15,Poultry,Fresh,Freeze,DOP,9,9,Months,,numeric_duration
+121,Turkey parts,legs or thighs,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+121,Turkey parts,legs or thighs,15,Poultry,Fresh,Freeze,DOP,9,9,Months,,numeric_duration
+123,Duckling,"domestic or wild, whole",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+123,Duckling,"domestic or wild, whole",15,Poultry,Fresh,Freeze,DOP,6,6,Months,,numeric_duration
+125,Goose,"domestic or wild, whole",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+125,Goose,"domestic or wild, whole",15,Poultry,Fresh,Freeze,DOP,6,6,Months,,numeric_duration
+126,Pheasant,"young, whole",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+126,Pheasant,"young, whole",15,Poultry,Fresh,Freeze,DOP,6,6,Months,,numeric_duration
+127,Quail,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+127,Quail,whole,15,Poultry,Fresh,Freeze,DOP,6,6,Months,,numeric_duration
+128,Capon,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+128,Capon,whole,15,Poultry,Fresh,Freeze,DOP,12,12,Months,,numeric_duration
+129,Cornish Hens,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+129,Cornish Hens,whole,15,Poultry,Fresh,Freeze,DOP,12,12,Months,,numeric_duration
+130,Giblets,,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+130,Giblets,,15,Poultry,Fresh,Freeze,DOP,3,4,Months,,numeric_duration
+131,"Stuffed, raw chicken breasts",,17,Poultry,Stuffed or Assembled,Refrigerate,Standard,1,2,Days,,numeric_duration
+131,"Stuffed, raw chicken breasts",,17,Poultry,Stuffed or Assembled,Freeze,Standard,9,9,Months,,numeric_duration
+132,Raw kabobs with vegetables,,17,Poultry,Stuffed or Assembled,Refrigerate,Standard,1,2,Days,,numeric_duration
+132,Raw kabobs with vegetables,,17,Poultry,Stuffed or Assembled,Freeze,Standard,3,4,Months,,numeric_duration
+133,Turducken,,17,Poultry,Stuffed or Assembled,Freeze,DOP,9,9,Months,,numeric_duration
+134,"Chicken nuggets, patties",,14,Poultry,Cooked or Processed,Refrigerate,After Thawing,1,2,Days,,numeric_duration
+134,"Chicken nuggets, patties",,14,Poultry,Cooked or Processed,Freeze,DOP,1,3,Months,,numeric_duration
+135,Cooked poultry dishes,,14,Poultry,Cooked or Processed,Refrigerate,Standard,3,4,Days,,numeric_duration
+135,Cooked poultry dishes,,14,Poultry,Cooked or Processed,Freeze,Standard,4,6,Months,,numeric_duration
+136,Fried chicken,,14,Poultry,Cooked or Processed,Refrigerate,Standard,3,4,Days,,numeric_duration
+136,Fried chicken,,14,Poultry,Cooked or Processed,Freeze,Standard,4,4,Months,,numeric_duration
+140,Poultry pieces,covered with gravy or broth,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+140,Poultry pieces,covered with gravy or broth,25,Deli & Prepared Foods,,Freeze,Standard,1,2,Months,,numeric_duration
+141,Rotisserie chicken,,14,Poultry,Cooked or Processed,Refrigerate,DOP,3,4,Days,,numeric_duration
+141,Rotisserie chicken,,14,Poultry,Cooked or Processed,Freeze,DOP,4,4,Months,,numeric_duration
+142,Canned chicken,,16,Poultry,Shelf Stable Foods,Pantry,DOP,5,5,Years,,numeric_duration
+142,Canned chicken,,16,Poultry,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration
+143,Retort pouches or boxes,,16,Poultry,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration
+144,Lean fish,"cod, flounder, haddock, halibut, sole, etc.",20,Seafood,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+144,Lean fish,"cod, flounder, haddock, halibut, sole, etc.",20,Seafood,Fresh,Freeze,DOP,6,8,Months,,numeric_duration
+145,Lean fish,"pollock, ocean perch, rockfish, sea trout.",20,Seafood,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+145,Lean fish,"pollock, ocean perch, rockfish, sea trout.",20,Seafood,Fresh,Freeze,DOP,4,8,Months,,numeric_duration
+146,Fatty fish,"bluefish, catfish, mackerel, mullet, salmon, tuna, etc.",20,Seafood,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration
+146,Fatty fish,"bluefish, catfish, mackerel, mullet, salmon, tuna, etc.",20,Seafood,Fresh,Freeze,DOP,2,3,Months,,numeric_duration
+147,Caviar,"fresh, in jar",20,Seafood,Fresh,Refrigerate,DOP,1,4,Weeks,,numeric_duration
+147,Caviar,"fresh, in jar",20,Seafood,Fresh,Refrigerate,After Opening,2,2,Days,,numeric_duration
+148,Cooked fish,all,20,Seafood,Fresh,Refrigerate,Standard,3,4,Days,,numeric_duration
+148,Cooked fish,all,20,Seafood,Fresh,Freeze,Standard,1,2,Months,,numeric_duration
+149,Surimi seafood,,20,Seafood,Fresh,Freeze,DOP,9,9,Months,,numeric_duration
+150,Scallops,,21,Seafood,Shellfish,Refrigerate,DOP,1,3,Days,,numeric_duration
+150,Scallops,,21,Seafood,Shellfish,Freeze,DOP,6,18,Months,,numeric_duration
+151,"Shrimp, crayfish",,21,Seafood,Shellfish,Refrigerate,DOP,1,3,Days,,numeric_duration
+151,"Shrimp, crayfish",,21,Seafood,Shellfish,Freeze,DOP,6,18,Months,,numeric_duration
+152,Squid,,21,Seafood,Shellfish,Refrigerate,DOP,1,3,Days,,numeric_duration
+152,Squid,,21,Seafood,Shellfish,Freeze,DOP,6,18,Months,,numeric_duration
+153,"Shucked clams, mussels, and oysters",,21,Seafood,Shellfish,Refrigerate,DOP,3,10,Days,,numeric_duration
+153,"Shucked clams, mussels, and oysters",,21,Seafood,Shellfish,Freeze,DOP,3,4,Months,,numeric_duration
+154,Crab meat,fresh,21,Seafood,Shellfish,Refrigerate,Standard,1,3,Days,,numeric_duration
+154,Crab meat,fresh,21,Seafood,Shellfish,Freeze,Standard,2,4,Months,,numeric_duration
+155,Crab meat,pasteurized,21,Seafood,Shellfish,Refrigerate,DOP,10,12,Months,,numeric_duration
+155,Crab meat,pasteurized,21,Seafood,Shellfish,Refrigerate,After Opening,3,5,Days,,numeric_duration
+155,Crab meat,pasteurized,21,Seafood,Shellfish,Freeze,DOP,4,10,Months,,numeric_duration
+156,Crab legs,"king, dungeness, snow",21,Seafood,Shellfish,Refrigerate,DOP,2,4,Days,,numeric_duration
+156,Crab legs,"king, dungeness, snow",21,Seafood,Shellfish,Freeze,DOP,9,12,Months,,numeric_duration
+157,"Live clams, mussels, crab, and oysters",,21,Seafood,Shellfish,Refrigerate,DOP,1,2,Days,,numeric_duration
+157,"Live clams, mussels, crab, and oysters",,21,Seafood,Shellfish,Freeze,DOP,2,3,Months,,numeric_duration
+158,Fresh whole lobster,live,21,Seafood,Shellfish,Refrigerate,DOP,1,1,Days,It is not safe to cook and eat a whole lobster if it is dead at the time of preparation.,numeric_duration
+159,Fresh lobster tails,cooked,21,Seafood,Shellfish,Refrigerate,DOP,2,3,Days,,numeric_duration
+159,Fresh lobster tails,cooked,21,Seafood,Shellfish,Freeze,DOP,2,4,Weeks,,numeric_duration
+160,"Fresh clams, mussels, oysters",,21,Seafood,Shellfish,Refrigerate,DOP,5,10,Days,,numeric_duration
+161,Fresh whole lobster,frozen,21,Seafood,Shellfish,Refrigerate,DOP,1,2,Days,,numeric_duration
+161,Fresh whole lobster,frozen,21,Seafood,Shellfish,Freeze,DOP,2,4,Weeks,,numeric_duration
+162,Cooked shellfish,all,21,Seafood,Shellfish,Refrigerate,Standard,3,4,Days,,numeric_duration
+162,Cooked shellfish,all,21,Seafood,Shellfish,Freeze,DOP,1,3,Months,,numeric_duration
+163,Herring,"glass packed, in wine sauce",22,Seafood,Smoked,Refrigerate,DOP,4,6,Months,,numeric_duration
+164,Fish,"hot smoked, air pack",22,Seafood,Smoked,Refrigerate,DOP,14,45,Days,,numeric_duration
+164,Fish,"hot smoked, air pack",22,Seafood,Smoked,Freeze,DOP,9,12,Months,,numeric_duration
+165,Fish,"hot smoked, vacuum pack",22,Seafood,Smoked,Refrigerate,DOP,14,45,Days,,numeric_duration
+165,Fish,"hot smoked, vacuum pack",22,Seafood,Smoked,Freeze,DOP,6,12,Months,,numeric_duration
+166,Fish,"cold smoked, air pack",22,Seafood,Smoked,Refrigerate,DOP,14,30,Days,,numeric_duration
+166,Fish,"cold smoked, air pack",22,Seafood,Smoked,Freeze,DOP,9,12,Months,,numeric_duration
+167,Fish,"cold smoked, vacuum pack",22,Seafood,Smoked,Refrigerate,DOP,21,30,Days,,numeric_duration
+167,Fish,"cold smoked, vacuum pack",22,Seafood,Smoked,Freeze,DOP,9,12,Months,,numeric_duration
+168,Tofu,,24,Vegetarian Proteins,,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+168,Tofu,,24,Vegetarian Proteins,,Freeze,DOP,5,5,Months,,numeric_duration
+169,Miso,,24,Vegetarian Proteins,,Refrigerate,DOP,1,1,Years,,numeric_duration
+170,Soy flour,full-fat,24,Vegetarian Proteins,,Pantry,DOP,2,2,Months,,numeric_duration
+170,Soy flour,full-fat,24,Vegetarian Proteins,,Refrigerate,DOP,6,6,Months,,numeric_duration
+171,Textured soy protein,(TSP),24,Vegetarian Proteins,,Pantry,DOP,2,2,Years,,numeric_duration
+171,Textured soy protein,(TSP),24,Vegetarian Proteins,,Pantry,After Opening,3,4,Months,,numeric_duration
+172,Re-hydrated textured soy protein,(TSP),24,Vegetarian Proteins,,Pantry,DOP,3,4,Months,,numeric_duration
+172,Re-hydrated textured soy protein,(TSP),24,Vegetarian Proteins,,Refrigerate,Standard,3,4,Days,Refrigeration time applies to prepared product.,numeric_duration
+173,Leftovers,"with meat, fish, poultry, or egg",25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+173,Leftovers,"with meat, fish, poultry, or egg",25,Deli & Prepared Foods,,Freeze,Standard,2,3,Months,,numeric_duration
+174,Leftovers,"without meat, fish, poultry, or egg (such as cooked vegitables, rice, or potatoes)",25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+174,Leftovers,"without meat, fish, poultry, or egg (such as cooked vegitables, rice, or potatoes)",25,Deli & Prepared Foods,,Freeze,Standard,1,2,Months,,numeric_duration
+175,Leftovers,pizza,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+175,Leftovers,pizza,25,Deli & Prepared Foods,,Freeze,Standard,1,2,Months,,numeric_duration
+176,Commercial brand vacuum-packed dinners,with USDA seal,25,Deli & Prepared Foods,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+177,Cooked pasta,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration
+177,Cooked pasta,,25,Deli & Prepared Foods,,Freeze,Standard,1,2,Months,,numeric_duration
+178,Cooked rice,,25,Deli & Prepared Foods,,Refrigerate,Standard,4,6,Days,,numeric_duration
+178,Cooked rice,,25,Deli & Prepared Foods,,Freeze,Standard,6,6,Months,,numeric_duration
+179,"Fruit, cut",,25,Deli & Prepared Foods,,Refrigerate,After Opening,4,4,Days,,numeric_duration
+180,Guacamole,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+180,Guacamole,,25,Deli & Prepared Foods,,Freeze,Standard,3,4,Months,,numeric_duration
+181,Hummus,"commercial (pasteurized, with preservatives)",25,Deli & Prepared Foods,,Refrigerate,DOP,3,3,Months,,numeric_duration
+181,Hummus,"commercial (pasteurized, with preservatives)",25,Deli & Prepared Foods,,Refrigerate,After Opening,7,7,Days,,numeric_duration
+183,Hummus,"traditional (no preservatives, not pasteurized)",25,Deli & Prepared Foods,,Refrigerate,Standard,7,7,Days,,numeric_duration
+184,Luncheon meat or poultry,store-sliced,25,Deli & Prepared Foods,,Refrigerate,DOP,3,5,Days,,numeric_duration
+184,Luncheon meat or poultry,store-sliced,25,Deli & Prepared Foods,,Freeze,Standard,1,2,Months,,numeric_duration
+185,Main dishes or meals,hot or refrigerated,25,Deli & Prepared Foods,,Refrigerate,DOP,3,4,Days,,numeric_duration
+185,Main dishes or meals,hot or refrigerated,25,Deli & Prepared Foods,,Freeze,Standard,2,3,Months,,numeric_duration
+186,Meats,covered with gravy or broth,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+186,Meats,covered with gravy or broth,25,Deli & Prepared Foods,,Freeze,Standard,6,6,Months,,numeric_duration
+187,Olives,from olive bar,25,Deli & Prepared Foods,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+188,Pate,,25,Deli & Prepared Foods,,Refrigerate,DOP,1,2,Days,,numeric_duration
+188,Pate,,25,Deli & Prepared Foods,,Freeze,Standard,1,2,Months,,numeric_duration
+192,Luncheon meat or poultry,pre-packaged,25,Deli & Prepared Foods,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+192,Luncheon meat or poultry,pre-packaged,25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration
+192,Luncheon meat or poultry,pre-packaged,25,Deli & Prepared Foods,,Freeze,DOP,1,2,Months,,numeric_duration
+193,"Soup, stews",,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+193,"Soup, stews",,25,Deli & Prepared Foods,,Freeze,Standard,2,3,Months,,numeric_duration
+194,Casseroles,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+195,Commercial bread products,"including pan breads, flat breads, rolls, and buns",2,Baked Goods,Bakery,Pantry,DOP,14,18,Days,,numeric_duration
+195,Commercial bread products,"including pan breads, flat breads, rolls, and buns",2,Baked Goods,Bakery,Refrigerate,After Opening,2,3,Weeks,,numeric_duration
+195,Commercial bread products,"including pan breads, flat breads, rolls, and buns",2,Baked Goods,Bakery,Freeze,DOP,3,5,Months,,numeric_duration
+196,Tortillas,flour,9,"Grains, Beans & Pasta",,Pantry,DOP,3,3,Months,,numeric_duration
+196,Tortillas,flour,9,"Grains, Beans & Pasta",,Refrigerate,After Opening,3,3,Months,,numeric_duration
+196,Tortillas,flour,9,"Grains, Beans & Pasta",,Freeze,DOP,6,6,Months,,numeric_duration
+197,Commercial cakes and muffins,,2,Baked Goods,Bakery,Pantry,DOP,3,7,Days,,numeric_duration
+197,Commercial cakes and muffins,,2,Baked Goods,Bakery,Refrigerate,After Opening,7,10,Days,,numeric_duration
+197,Commercial cakes and muffins,,2,Baked Goods,Bakery,Freeze,DOP,6,6,Months,,numeric_duration
+198,Cheesecake,,2,Baked Goods,Bakery,Refrigerate,After Opening,5,7,Days,,numeric_duration
+198,Cheesecake,,2,Baked Goods,Bakery,Freeze,DOP,3,6,Months,,numeric_duration
+199,Cookies,soft,2,Baked Goods,Bakery,Pantry,DOP,2,3,Months,,numeric_duration
+199,Cookies,soft,2,Baked Goods,Bakery,Freeze,DOP,8,12,Months,,numeric_duration
+200,Cookies,crispy,2,Baked Goods,Bakery,Pantry,DOP,4,6,Months,,numeric_duration
+200,Cookies,crispy,2,Baked Goods,Bakery,Freeze,DOP,8,12,Months,,numeric_duration
+201,Dairy filled eclairs,,2,Baked Goods,Bakery,Refrigerate,After Opening,2,3,Days,,numeric_duration
+201,Dairy filled eclairs,,2,Baked Goods,Bakery,Freeze,DOP,3,3,Months,,numeric_duration
+202,Doughnuts,,2,Baked Goods,Bakery,Pantry,DOP,1,2,Days,,numeric_duration
+202,Doughnuts,,2,Baked Goods,Bakery,Refrigerate,After Opening,2,2,Days,,numeric_duration
+203,Fruit cake,,2,Baked Goods,Bakery,Pantry,DOP,6,6,Months,,numeric_duration
+203,Fruit cake,,2,Baked Goods,Bakery,Refrigerate,After Opening,12,12,Months,,numeric_duration
+203,Fruit cake,,2,Baked Goods,Bakery,Freeze,DOP,12,12,Months,,numeric_duration
+204,"Pastries, danish",,2,Baked Goods,Bakery,Pantry,DOP,5,10,Days,,numeric_duration
+204,"Pastries, danish",,2,Baked Goods,Bakery,Refrigerate,After Opening,14,14,Months,,numeric_duration
+205,Cream pies,"banana cream, coconut cream, butterscotch",2,Baked Goods,Bakery,Refrigerate,After Opening,3,4,Days,,numeric_duration
+206,Chiffon pies,"chocolate, lemon",2,Baked Goods,Bakery,Refrigerate,After Opening,1,2,Days,,numeric_duration
+207,Fruit pies,"apple, peach, blueberry, apricot, cherry, blackberry",2,Baked Goods,Bakery,Pantry,Standard,1,2,Days,,numeric_duration
+207,Fruit pies,"apple, peach, blueberry, apricot, cherry, blackberry",2,Baked Goods,Bakery,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+207,Fruit pies,"apple, peach, blueberry, apricot, cherry, blackberry",2,Baked Goods,Bakery,Freeze,Standard,8,8,Months,,numeric_duration
+208,Pies,mincemeat,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration
+208,Pies,mincemeat,2,Baked Goods,Bakery,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+208,Pies,mincemeat,2,Baked Goods,Bakery,Freeze,Standard,8,8,Months,,numeric_duration
+209,Pies,pecan,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration
+209,Pies,pecan,2,Baked Goods,Bakery,Refrigerate,After Opening,3,4,Days,,numeric_duration
+209,Pies,pecan,2,Baked Goods,Bakery,Freeze,Standard,1,2,Months,,numeric_duration
+210,Pies,pumpkin,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration
+210,Pies,pumpkin,2,Baked Goods,Bakery,Refrigerate,After Opening,3,4,Days,,numeric_duration
+210,Pies,pumpkin,2,Baked Goods,Bakery,Freeze,Standard,1,2,Months,,numeric_duration
+211,Quiche,,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration
+211,Quiche,,2,Baked Goods,Bakery,Refrigerate,After Opening,3,5,Days,,numeric_duration
+211,Quiche,,2,Baked Goods,Bakery,Freeze,Standard,2,3,Months,,numeric_duration
+212,Baking powder,,3,Baked Goods,Baking and Cooking,Pantry,DOP,6,18,Months,,numeric_duration
+212,Baking powder,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,3,6,Months,,numeric_duration
+213,Baking soda,,3,Baked Goods,Baking and Cooking,Pantry,DOP,2,3,Years,,numeric_duration
+213,Baking soda,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,6,6,Months,,numeric_duration
+214,Biscuit or pancake mix,,3,Baked Goods,Baking and Cooking,Pantry,DOP,9,9,Months,,numeric_duration
+215,"Cake, brownie, bread mixes",,3,Baked Goods,Baking and Cooking,Pantry,DOP,12,18,Months,,numeric_duration
+216,Chocolate,"unsweetened and semi-sweet, solid",3,Baked Goods,Baking and Cooking,Pantry,DOP,1,2,Years,,numeric_duration
+216,Chocolate,"unsweetened and semi-sweet, solid",3,Baked Goods,Baking and Cooking,Pantry,After Opening,1,1,Years,,numeric_duration
+217,Cocoa and cocoa mixes,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,1,1,Years,,numeric_duration
+218,Cornmeal,"regular, degerminated",3,Baked Goods,Baking and Cooking,Pantry,DOP,6,12,Months,,numeric_duration
+218,Cornmeal,"regular, degerminated",3,Baked Goods,Baking and Cooking,Pantry,After Opening,2,2,Years,,numeric_duration
+218,Cornmeal,"regular, degerminated",3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,1,1,Years,,numeric_duration
+219,Cornmeal,stone ground or blue,3,Baked Goods,Baking and Cooking,Pantry,DOP,1,1,Months,,numeric_duration
+219,Cornmeal,stone ground or blue,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,2,4,Months,,numeric_duration
+220,Cornstarch,,3,Baked Goods,Baking and Cooking,Pantry,DOP,18,24,Months,,numeric_duration
+220,Cornstarch,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,18,18,Months,,numeric_duration
+222,Flour,white,3,Baked Goods,Baking and Cooking,Pantry,DOP,6,12,Months,,numeric_duration
+222,Flour,white,3,Baked Goods,Baking and Cooking,Pantry,After Opening,6,8,Months,,numeric_duration
+222,Flour,white,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,1,1,Years,,numeric_duration
+223,Flour,whole wheat,3,Baked Goods,Baking and Cooking,Pantry,DOP,3,6,Months,,numeric_duration
+223,Flour,whole wheat,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,6,8,Months,,numeric_duration
+224,Frosting or icing,,3,Baked Goods,Baking and Cooking,Pantry,DOP,10,12,Months,,numeric_duration
+224,Frosting or icing,,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,2,3,Weeks,,numeric_duration
+225,Gelatin,flavored,3,Baked Goods,Baking and Cooking,Pantry,DOP,10,12,Months,,numeric_duration
+225,Gelatin,flavored,3,Baked Goods,Baking and Cooking,Pantry,After Opening,3,4,Months,,numeric_duration
+226,Gelatin,unflavored,3,Baked Goods,Baking and Cooking,Pantry,DOP,3,3,Years,,numeric_duration
+227,Oils,olive or vegetable,3,Baked Goods,Baking and Cooking,Pantry,DOP,6,12,Months,,numeric_duration
+227,Oils,olive or vegetable,3,Baked Goods,Baking and Cooking,Pantry,After Opening,3,5,Months,,numeric_duration
+227,Oils,olive or vegetable,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,4,4,Months,,numeric_duration
+228,Nut oils,,3,Baked Goods,Baking and Cooking,Pantry,DOP,6,12,Months,,numeric_duration
+228,Nut oils,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,3,8,Months,,numeric_duration
+228,Nut oils,,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,6,8,Months,,numeric_duration
+229,Vegetable oil sprays,,3,Baked Goods,Baking and Cooking,Pantry,DOP,2,2,Years,,numeric_duration
+229,Vegetable oil sprays,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,1,1,Years,,numeric_duration
+230,Shortening,solid,3,Baked Goods,Baking and Cooking,Pantry,DOP,1,2,Years,,numeric_duration
+230,Shortening,solid,3,Baked Goods,Baking and Cooking,Pantry,After Opening,6,12,Months,,numeric_duration
+231,Tamarind paste,,3,Baked Goods,Baking and Cooking,Pantry,DOP,6,12,Months,,numeric_duration
+231,Tamarind paste,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,6,6,Months,,numeric_duration
+231,Tamarind paste,,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,2,3,Months,,numeric_duration
+232,Chili powder,,3,Baked Goods,Baking and Cooking,Pantry,DOP,2,2,Years,,numeric_duration
+232,Chili powder,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,2,2,Years,,numeric_duration
+233,Seasoning blends,,3,Baked Goods,Baking and Cooking,Pantry,DOP,1,2,Years,,numeric_duration
+233,Seasoning blends,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,1,2,Years,,numeric_duration
+234,Flavored or herb mixes,,3,Baked Goods,Baking and Cooking,Pantry,DOP,6,6,Months,,numeric_duration
+235,Garlic,"chopped, commercial jars",3,Baked Goods,Baking and Cooking,Pantry,DOP,8,12,Months,,numeric_duration
+236,Herbs,dried,3,Baked Goods,Baking and Cooking,Pantry,DOP,1,2,Years,,numeric_duration
+236,Herbs,dried,3,Baked Goods,Baking and Cooking,Pantry,After Opening,1,2,Years,,numeric_duration
+237,Spice/spices,whole,3,Baked Goods,Baking and Cooking,Pantry,DOP,3,4,Years,,numeric_duration
+237,Spice/spices,whole,3,Baked Goods,Baking and Cooking,Pantry,After Opening,3,4,Years,,numeric_duration
+238,Spice/spices,ground,3,Baked Goods,Baking and Cooking,Pantry,DOP,2,3,Years,,numeric_duration
+238,Spice/spices,ground,3,Baked Goods,Baking and Cooking,Pantry,After Opening,2,3,Years,,numeric_duration
+239,Sugar,brown,3,Baked Goods,Baking and Cooking,Pantry,After Opening,18,24,Months,,numeric_duration
+240,Sugar,granulated,3,Baked Goods,Baking and Cooking,Pantry,After Opening,18,24,Months,,numeric_duration
+241,Sugar,confectioners,3,Baked Goods,Baking and Cooking,Pantry,After Opening,18,24,Months,,numeric_duration
+242,Sugar substitutes,,3,Baked Goods,Baking and Cooking,Pantry,DOP,2,2,Years,,numeric_duration
+243,Tapiocas,,3,Baked Goods,Baking and Cooking,Pantry,DOP,12,12,Months,,numeric_duration
+243,Tapiocas,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,12,12,Months,,numeric_duration
+246,Ready-to-bake pie crust,,4,Baked Goods,Refrigerated Dough,Freeze,DOP,2,2,Months,,numeric_duration
+247,Cookie dough,,4,Baked Goods,Refrigerated Dough,Freeze,DOP,2,2,Months,,numeric_duration
+248,Apples,,18,Produce,Fresh Fruits,Pantry,DOP,3,3,Weeks,,numeric_duration
+248,Apples,,18,Produce,Fresh Fruits,Refrigerate,DOP,4,6,Weeks,,numeric_duration
+248,Apples,,18,Produce,Fresh Fruits,Freeze,Standard,8,8,Months,Freezing guidance applies to cooked product.,numeric_duration
+249,Apricots,,18,Produce,Fresh Fruits,Refrigerate,Standard,2,5,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+250,Avocados,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,4,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+251,Bananas,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,3,Days,Timeline for refrigerator applies to ripe fruit; skin will blacken.,numeric_duration
+251,Bananas,,18,Produce,Fresh Fruits,Freeze,Standard,2,3,Months,,numeric_duration
+252,Berries,"cherries, goose berries, lychee",18,Produce,Fresh Fruits,Refrigerate,DOP,7,7,Days,,numeric_duration
+252,Berries,"cherries, goose berries, lychee",18,Produce,Fresh Fruits,Freeze,Standard,12,12,Months,,numeric_duration
+253,Berries,"blackberries, boysenberries, currant",18,Produce,Fresh Fruits,Refrigerate,DOP,3,6,Days,,numeric_duration
+253,Berries,"blackberries, boysenberries, currant",18,Produce,Fresh Fruits,Freeze,Standard,12,12,Months,,numeric_duration
+254,Blueberries,,18,Produce,Fresh Fruits,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+254,Blueberries,,18,Produce,Fresh Fruits,Freeze,Standard,8,12,Months,,numeric_duration
+255,Cherimoya,,18,Produce,Fresh Fruits,Refrigerate,Standard,4,4,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+255,Cherimoya,,18,Produce,Fresh Fruits,Freeze,Standard,10,12,Months,,numeric_duration
+256,Citrus fruit,"lemon, lime, orange, grapefruit, tangerines, clementines",18,Produce,Fresh Fruits,Pantry,DOP,10,10,Days,,numeric_duration
+256,Citrus fruit,"lemon, lime, orange, grapefruit, tangerines, clementines",18,Produce,Fresh Fruits,Refrigerate,DOP,10,21,Days,,numeric_duration
+257,Coconut,shredded,18,Produce,Fresh Fruits,Pantry,DOP,1,1,Years,,numeric_duration
+257,Coconut,shredded,18,Produce,Fresh Fruits,Refrigerate,After Opening,8,8,Months,,numeric_duration
+257,Coconut,shredded,18,Produce,Fresh Fruits,Freeze,Standard,1,1,Years,,numeric_duration
+258,Coconuts,fresh,18,Produce,Fresh Fruits,Pantry,DOP,1,1,Weeks,,numeric_duration
+258,Coconuts,fresh,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Weeks,,numeric_duration
+259,Cranberries,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,2,Months,,numeric_duration
+259,Cranberries,,18,Produce,Fresh Fruits,Freeze,Standard,12,12,Months,,numeric_duration
+260,Dates,,18,Produce,Fresh Fruits,Pantry,DOP,2,2,Months,,numeric_duration
+260,Dates,,18,Produce,Fresh Fruits,Refrigerate,DOP,12,12,Months,,numeric_duration
+260,Dates,,18,Produce,Fresh Fruits,Freeze,Standard,1,2,Years,,numeric_duration
+261,Grapes,,18,Produce,Fresh Fruits,Pantry,DOP,1,1,Days,,numeric_duration
+261,Grapes,,18,Produce,Fresh Fruits,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+261,Grapes,,18,Produce,Fresh Fruits,Freeze,Standard,1,1,Months,Freezing guidance applies to whole grapes.,numeric_duration
+262,Guava,,18,Produce,Fresh Fruits,Refrigerate,Standard,2,4,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+263,Kiwi fruit,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,6,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+264,Melons,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+264,Melons,,18,Produce,Fresh Fruits,Refrigerate,After Opening,2,4,Days,,numeric_duration
+264,Melons,,18,Produce,Fresh Fruits,Freeze,Standard,1,1,Months,Freezing guidance applies to balled melon.,numeric_duration
+265,"Papaya, mango, feijoa, passionfruit, casaha melon",,18,Produce,Fresh Fruits,Pantry,DOP,3,5,Days,,numeric_duration
+265,"Papaya, mango, feijoa, passionfruit, casaha melon",,18,Produce,Fresh Fruits,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+265,"Papaya, mango, feijoa, passionfruit, casaha melon",,18,Produce,Fresh Fruits,Freeze,Standard,6,8,Months,,numeric_duration
+266,"Peaches, nectarines, plums, pears, sapote",,18,Produce,Fresh Fruits,Refrigerate,Standard,3,5,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+266,"Peaches, nectarines, plums, pears, sapote",,18,Produce,Fresh Fruits,Freeze,Standard,2,2,Months,"Freezing guidance applies to product when sliced, with lemon juice and sugar.",numeric_duration
+267,Pineapple,,18,Produce,Fresh Fruits,Refrigerate,Standard,5,7,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+267,Pineapple,,18,Produce,Fresh Fruits,Freeze,Standard,10,12,Months,,numeric_duration
+268,Plantains,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,5,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+268,Plantains,,18,Produce,Fresh Fruits,Freeze,Standard,10,12,Months,,numeric_duration
+269,Pomegranate,,18,Produce,Fresh Fruits,Pantry,DOP,2,5,Days,,numeric_duration
+269,Pomegranate,,18,Produce,Fresh Fruits,Refrigerate,DOP,1,3,Months,,numeric_duration
+269,Pomegranate,,18,Produce,Fresh Fruits,Freeze,Standard,10,12,Months,,numeric_duration
+270,"Artichokes, whole",,19,Produce,Fresh Vegetables,Pantry,DOP,1,2,Days,,numeric_duration
+270,"Artichokes, whole",,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+271,Asparagus,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,4,Days,,numeric_duration
+271,Asparagus,,19,Produce,Fresh Vegetables,Freeze,DOP,5,5,Months,,numeric_duration
+272,Bamboo shoots,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+272,Bamboo shoots,,19,Produce,Fresh Vegetables,Refrigerate,After Opening,5,5,Days,,numeric_duration
+273,Beans and peas,"green, fava, lima, soybean, wax, snow, sugar snap",19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration
+273,Beans and peas,"green, fava, lima, soybean, wax, snow, sugar snap",19,Produce,Fresh Vegetables,Freeze,DOP,8,8,Months,,numeric_duration
+274,Beets,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Days,,numeric_duration
+274,Beets,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+274,Beets,,19,Produce,Fresh Vegetables,Freeze,DOP,6,8,Months,,numeric_duration
+275,Bok choy,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Days,,numeric_duration
+275,Bok choy,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+276,Broccoli and broccoli raab (rapini),,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration
+276,Broccoli and broccoli raab (rapini),,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+277,Brussels sprouts,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration
+277,Brussels sprouts,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+278,Cabbage,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+278,Cabbage,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+279,"Carrots, parsnips",,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Weeks,,numeric_duration
+279,"Carrots, parsnips",,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+280,Cauliflower,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration
+280,Cauliflower,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+281,Celery,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+281,Celery,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+282,Corn on the cob,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Days,,numeric_duration
+282,Corn on the cob,,19,Produce,Fresh Vegetables,Freeze,DOP,8,8,Months,,numeric_duration
+283,Cucumbers,,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,6,Days,,numeric_duration
+284,Eggplant,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Days,,numeric_duration
+284,Eggplant,,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,7,Days,,numeric_duration
+284,Eggplant,,19,Produce,Fresh Vegetables,Freeze,DOP,6,8,Months,,numeric_duration
+285,Garlic,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Months,,numeric_duration
+285,Garlic,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,14,Days,,numeric_duration
+285,Garlic,,19,Produce,Fresh Vegetables,Freeze,DOP,1,1,Months,,numeric_duration
+286,Ginger root,,19,Produce,Fresh Vegetables,Pantry,DOP,2,5,Days,,numeric_duration
+286,Ginger root,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Weeks,,numeric_duration
+286,Ginger root,,19,Produce,Fresh Vegetables,Freeze,DOP,6,6,Months,,numeric_duration
+287,Greens,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,4,Days,,numeric_duration
+287,Greens,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+288,Herbs,,19,Produce,Fresh Vegetables,Refrigerate,DOP,7,10,Days,,numeric_duration
+288,Herbs,,19,Produce,Fresh Vegetables,Freeze,DOP,1,2,Months,,numeric_duration
+289,Leeks,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+289,Leeks,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+290,Lettuce,"iceberg, romaine",19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+291,Lettuce,"leaf, spinach",19,Produce,Fresh Vegetables,Refrigerate,DOP,3,7,Days,,numeric_duration
+292,Mushrooms,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,7,Days,,numeric_duration
+292,Mushrooms,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+293,Okra,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Days,,numeric_duration
+293,Okra,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Days,,numeric_duration
+293,Okra,,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+294,Onions,"yellow, white, red, etc.",19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Months,,numeric_duration
+294,Onions,"yellow, white, red, etc.",19,Produce,Fresh Vegetables,Refrigerate,DOP,2,2,Months,,numeric_duration
+294,Onions,"yellow, white, red, etc.",19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+295,Onions,spring or green,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Months,,numeric_duration
+295,Onions,spring or green,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+295,Onions,spring or green,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+296,Peppers,,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,14,Days,,numeric_duration
+296,Peppers,,19,Produce,Fresh Vegetables,Freeze,DOP,6,8,Months,,numeric_duration
+297,Potatoes,,19,Produce,Fresh Vegetables,Pantry,DOP,1,2,Months,,numeric_duration
+297,Potatoes,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+297,Potatoes,,19,Produce,Fresh Vegetables,Freeze,Standard,10,12,Months,Freezer timeline applies to cooked and mashed potatoes.,numeric_duration
+298,Pumpkins,,19,Produce,Fresh Vegetables,Pantry,DOP,2,3,Months,,numeric_duration
+298,Pumpkins,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Months,,numeric_duration
+299,Radishes,,19,Produce,Fresh Vegetables,Refrigerate,DOP,10,14,Days,,numeric_duration
+300,Rhubarb,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,7,Days,,numeric_duration
+301,Rutabagas,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Weeks,,numeric_duration
+301,Rutabagas,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Weeks,,numeric_duration
+301,Rutabagas,,19,Produce,Fresh Vegetables,Freeze,DOP,8,10,Months,,numeric_duration
+302,Squash,summer and zucchini,19,Produce,Fresh Vegetables,Pantry,DOP,1,5,Days,,numeric_duration
+302,Squash,summer and zucchini,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,5,Days,,numeric_duration
+302,Squash,summer and zucchini,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+303,Squash,winter,19,Produce,Fresh Vegetables,Pantry,DOP,2,6,Weeks,,numeric_duration
+303,Squash,winter,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,3,Months,,numeric_duration
+303,Squash,winter,19,Produce,Fresh Vegetables,Freeze,DOP,10,12,Months,,numeric_duration
+304,Tamarind,,19,Produce,Fresh Vegetables,Pantry,DOP,1,3,Weeks,,numeric_duration
+304,Tamarind,,19,Produce,Fresh Vegetables,Refrigerate,DOP,6,6,Months,,numeric_duration
+304,Tamarind,,19,Produce,Fresh Vegetables,Freeze,Standard,1,1,Years,Freezing guidelines apply to just the pulp.,numeric_duration
+305,Taro,,19,Produce,Fresh Vegetables,Pantry,DOP,7,7,Days,,numeric_duration
+305,Taro,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Days,,numeric_duration
+306,Tomatoes,,19,Produce,Fresh Vegetables,Freeze,DOP,2,2,Months,,numeric_duration
+307,Turnips,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+307,Turnips,,19,Produce,Fresh Vegetables,Freeze,DOP,8,10,Months,,numeric_duration
+308,Yuca/cassava,,19,Produce,Fresh Vegetables,Pantry,DOP,7,7,Days,,numeric_duration
+308,Yuca/cassava,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,3,Days,,numeric_duration
+308,Yuca/cassava,,19,Produce,Fresh Vegetables,Freeze,DOP,1,2,Months,,numeric_duration
+309,Dough,commercial (bread or cookie),8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+309,Dough,commercial (bread or cookie),8,Food Purchased Frozen,,Freeze,DOP,12,12,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+310,Egg substitutes,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+310,Egg substitutes,,8,Food Purchased Frozen,,Freeze,DOP,12,12,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+311,Fish,breaded,8,Food Purchased Frozen,,Freeze,DOP,18,18,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+312,Fish,raw but headed and gutted,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+312,Fish,raw but headed and gutted,8,Food Purchased Frozen,,Freeze,DOP,6,6,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+313,Frozen potato products,"fries, hashbrowns, tater tots",8,Food Purchased Frozen,,Freeze,DOP,12,12,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+314,Frozen pretzels,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+314,Frozen pretzels,,8,Food Purchased Frozen,,Freeze,DOP,9,9,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+315,Fruits,"such as berries, melons",8,Food Purchased Frozen,,Freeze,DOP,10,18,Months,,numeric_duration
+317,Ice cream,,8,Food Purchased Frozen,,Freeze,DOP,6,6,Months,,numeric_duration
+318,Ice pops,,8,Food Purchased Frozen,,Freeze,DOP,9,9,Months,,numeric_duration
+319,Juice concentrates,,8,Food Purchased Frozen,,Freeze,DOP,2,2,Years,,numeric_duration
+320,Lobster tails,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+320,Lobster tails,,8,Food Purchased Frozen,,Freeze,DOP,8,8,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+321,"Pancakes, waffles",,8,Food Purchased Frozen,,Freeze,DOP,3,3,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+322,Sausages,uncooked,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+322,Sausages,uncooked,8,Food Purchased Frozen,,Freeze,DOP,1,2,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+323,Sausages,precooked,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+323,Sausages,precooked,8,Food Purchased Frozen,,Freeze,DOP,1,2,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+324,"Sherbet, sorbet",,8,Food Purchased Frozen,,Freeze,DOP,9,9,Months,,numeric_duration
+325,"Shrimp, shellfish",,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+325,"Shrimp, shellfish",,8,Food Purchased Frozen,,Freeze,DOP,12,18,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+326,Soy crumbles and hot dogs,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+326,Soy crumbles and hot dogs,,8,Food Purchased Frozen,,Freeze,DOP,1,2,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+327,Soy meat substitutes,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+327,Soy meat substitutes,,8,Food Purchased Frozen,,Freeze,DOP,12,18,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+328,Tempeh,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+328,Tempeh,,8,Food Purchased Frozen,,Freeze,DOP,6,6,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+330,Frozen entrees,prepared meals,8,Food Purchased Frozen,,Freeze,DOP,12,12,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+331,Vegetables,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+331,Vegetables,,8,Food Purchased Frozen,,Freeze,DOP,10,18,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+332,Fresh pasta,,9,"Grains, Beans & Pasta",,Refrigerate,Standard,1,2,Days,,numeric_duration
+332,Fresh pasta,,9,"Grains, Beans & Pasta",,Freeze,Standard,2,2,Months,,numeric_duration
+333,Beans,dried,9,"Grains, Beans & Pasta",,Pantry,DOP,1,2,Years,,numeric_duration
+333,Beans,dried,9,"Grains, Beans & Pasta",,Pantry,After Opening,1,1,Years,,numeric_duration
+334,Lentils,dried,9,"Grains, Beans & Pasta",,Pantry,DOP,1,1,Years,,numeric_duration
+334,Lentils,dried,9,"Grains, Beans & Pasta",,Pantry,After Opening,1,1,Years,,numeric_duration
+335,Pasta,"dry, without eggs",9,"Grains, Beans & Pasta",,Pantry,DOP,2,2,Years,,numeric_duration
+335,Pasta,"dry, without eggs",9,"Grains, Beans & Pasta",,Pantry,After Opening,1,1,Years,,numeric_duration
+336,Dry egg noodles,,9,"Grains, Beans & Pasta",,Pantry,DOP,2,2,Years,,numeric_duration
+336,Dry egg noodles,,9,"Grains, Beans & Pasta",,Pantry,After Opening,1,2,Months,,numeric_duration
+337,Peas,dried split,9,"Grains, Beans & Pasta",,Pantry,DOP,1,1,Years,,numeric_duration
+337,Peas,dried split,9,"Grains, Beans & Pasta",,Pantry,After Opening,1,1,Years,,numeric_duration
+338,Rice,white or wild,9,"Grains, Beans & Pasta",,Pantry,DOP,2,2,Years,,numeric_duration
+338,Rice,white or wild,9,"Grains, Beans & Pasta",,Pantry,After Opening,1,1,Years,,numeric_duration
+338,Rice,white or wild,9,"Grains, Beans & Pasta",,Refrigerate,After Opening,6,6,Months,,numeric_duration
+339,Rice,brown,9,"Grains, Beans & Pasta",,Pantry,DOP,1,1,Years,,numeric_duration
+339,Rice,brown,9,"Grains, Beans & Pasta",,Pantry,After Opening,1,1,Years,,numeric_duration
+339,Rice,brown,9,"Grains, Beans & Pasta",,Refrigerate,After Opening,6,6,Months,,numeric_duration
+340,Barbecue sauce,bottled,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+340,Barbecue sauce,bottled,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,4,4,Months,,numeric_duration
+341,Chutney,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+341,Chutney,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,2,Months,,numeric_duration
+342,"Cream sauces, milk solids",,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,6,12,Months,,numeric_duration
+343,Dry gravy mixes,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,2,2,Years,,numeric_duration
+343,Dry gravy mixes,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,1,2,Days,Refrigeration time applies to prepared product.,numeric_duration
+344,Gravy,jars and cans,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,2,5,Years,,numeric_duration
+344,Gravy,jars and cans,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,2,Days,,numeric_duration
+345,Honey,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,2,2,Years,,numeric_duration
+346,Horseradish,in jar,6,"Condiments, Sauces & Canned Goods",,Refrigerate,DOP,12,12,Months,,numeric_duration
+346,Horseradish,in jar,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Months,,numeric_duration
+347,"Jams, jellies, and preserves",,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,6,18,Months,,numeric_duration
+347,"Jams, jellies, and preserves",,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,6,12,Months,,numeric_duration
+348,"Ketchup, cocktail, or chili sauce",,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+348,"Ketchup, cocktail, or chili sauce",,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,6,6,Months,,numeric_duration
+349,Marinades,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+349,Marinades,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,6,6,Months,,numeric_duration
+350,Mayonnaise,commercial,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,3,6,Months,,numeric_duration
+350,Mayonnaise,commercial,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,2,2,Months,,numeric_duration
+351,Mustard,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,2,Years,,numeric_duration
+351,Mustard,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,1,Years,,numeric_duration
+352,Olives,black and green,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,12,18,Months,,numeric_duration
+352,Olives,black and green,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,2,2,Weeks,,numeric_duration
+353,Pickles,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+353,Pickles,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,3,Months,,numeric_duration
+354,Pesto,jarred,6,"Condiments, Sauces & Canned Goods",,Refrigerate,DOP,6,6,Months,,numeric_duration
+354,Pesto,jarred,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,3,Days,,numeric_duration
+354,Pesto,jarred,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,1,1,Months,,numeric_duration
+356,Salad dressings,"commercial, bottled",6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,10,12,Months,,numeric_duration
+356,Salad dressings,"commercial, bottled",6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,3,Months,,numeric_duration
+357,Salsa,picante and taco sauces,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+357,Salsa,picante and taco sauces,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,1,Months,,numeric_duration
+358,Sauce mixes,"nondairy (spaghetti, taco, etc.)",6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,2,2,Years,,numeric_duration
+359,Spaghetti sauce,in jars,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,18,18,Months,,numeric_duration
+359,Spaghetti sauce,in jars,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,4,4,Days,,numeric_duration
+360,Soy sauce or teriyaki sauce,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,3,3,Years,,numeric_duration
+360,Soy sauce or teriyaki sauce,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,1,Months,,numeric_duration
+361,Vinegar,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,2,2,Years,,numeric_duration
+362,Worcestershire sauce,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+363,Jars or pouches,,1,Baby Food,,Refrigerate,After Opening,2,3,Days,,numeric_duration
+364,Fruit,,1,Baby Food,,Refrigerate,After Opening,3,3,Days,,numeric_duration
+365,Vegetables,,1,Baby Food,,Refrigerate,After Opening,2,2,Days,,numeric_duration
+366,Dinners,,1,Baby Food,,Refrigerate,After Opening,2,2,Days,,numeric_duration
+367,"Cereal, dry mixes",,1,Baby Food,,Pantry,After Opening,1,1,Months,,numeric_duration
+368,Formula,prepared,1,Baby Food,,Pantry,After Opening,1,1,Hours,,numeric_duration
+368,Formula,prepared,1,Baby Food,,Refrigerate,After Opening,1,1,Days,,numeric_duration
+369,Liquid concentrate or ready-to-feed formula,,1,Baby Food,,Refrigerate,After Opening,2,2,Days,,numeric_duration
+370,Applesauce,commercial,23,Shelf Stable Foods,,Pantry,DOP,12,18,Months,,numeric_duration
+370,Applesauce,commercial,23,Shelf Stable Foods,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+371,Bacon bits,imitation,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+372,Canned goods,"low acid (such as meat, poultry, fish, gravy, stew, soups, beans, carrots, corn, pasta, peas, potatoes, spinach)",23,Shelf Stable Foods,,Pantry,DOP,2,5,Years,,numeric_duration
+372,Canned goods,"low acid (such as meat, poultry, fish, gravy, stew, soups, beans, carrots, corn, pasta, peas, potatoes, spinach)",23,Shelf Stable Foods,,Refrigerate,After Opening,3,4,Days,,numeric_duration
+373,Canned goods,"high acid (such as juices, fruit, pickles, sauerkraut, tomato soup, and foods in vinegar-based sauce)",23,Shelf Stable Foods,,Pantry,DOP,12,18,Months,,numeric_duration
+373,Canned goods,"high acid (such as juices, fruit, pickles, sauerkraut, tomato soup, and foods in vinegar-based sauce)",23,Shelf Stable Foods,,Refrigerate,After Opening,5,7,Days,,numeric_duration
+374,Cereal,ready-to-eat,23,Shelf Stable Foods,,Pantry,DOP,6,12,Months,,numeric_duration
+374,Cereal,ready-to-eat,23,Shelf Stable Foods,,Pantry,After Opening,2,3,Months,,numeric_duration
+375,Cereal,"cook before eating (oatmeal, etc.)",23,Shelf Stable Foods,,Pantry,DOP,12,12,Months,,numeric_duration
+375,Cereal,"cook before eating (oatmeal, etc.)",23,Shelf Stable Foods,,Pantry,After Opening,6,12,Months,,numeric_duration
+376,Chocolate syrup,,23,Shelf Stable Foods,,Pantry,DOP,2,2,Years,,numeric_duration
+376,Chocolate syrup,,23,Shelf Stable Foods,,Refrigerate,After Opening,6,6,Months,,numeric_duration
+377,Crackers,,23,Shelf Stable Foods,,Pantry,DOP,8,8,Months,,numeric_duration
+377,Crackers,,23,Shelf Stable Foods,,Pantry,After Opening,1,1,Months,,numeric_duration
+377,Crackers,,23,Shelf Stable Foods,,Refrigerate,After Opening,3,4,Months,,numeric_duration
+377,Crackers,,23,Shelf Stable Foods,,Freeze,Standard,3,4,Months,,numeric_duration
+378,Graham cracker/animal cracker,,23,Shelf Stable Foods,,Pantry,DOP,6,9,Months,,numeric_duration
+379,"Fruits, dried","raisins, apricots, mangoes, cranberries, etc.",23,Shelf Stable Foods,,Pantry,DOP,6,6,Months,,numeric_duration
+379,"Fruits, dried","raisins, apricots, mangoes, cranberries, etc.",23,Shelf Stable Foods,,Pantry,After Opening,1,1,Months,,numeric_duration
+379,"Fruits, dried","raisins, apricots, mangoes, cranberries, etc.",23,Shelf Stable Foods,,Refrigerate,After Opening,6,6,Months,,numeric_duration
+380,Gummy (fruit) snacks,,23,Shelf Stable Foods,,Pantry,DOP,6,9,Months,,numeric_duration
+381,Marshmallows,,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+381,Marshmallows,,23,Shelf Stable Foods,,Pantry,After Opening,1,1,Months,,numeric_duration
+382,Marshmallow crème,,23,Shelf Stable Foods,,Pantry,DOP,2,5,Months,,numeric_duration
+382,Marshmallow crème,,23,Shelf Stable Foods,,Pantry,After Opening,1,1,Months,,numeric_duration
+383,Milk,canned evaporated or condensed,23,Shelf Stable Foods,,Pantry,DOP,12,12,Months,,numeric_duration
+383,Milk,canned evaporated or condensed,23,Shelf Stable Foods,,Refrigerate,After Opening,4,5,Days,,numeric_duration
+384,Molasses,,23,Shelf Stable Foods,,Pantry,DOP,1,2,Years,,numeric_duration
+384,Molasses,,23,Shelf Stable Foods,,Pantry,After Opening,6,6,Months,,numeric_duration
+385,Mushrooms,dried,23,Shelf Stable Foods,,Pantry,DOP,1,2,Years,,numeric_duration
+385,Mushrooms,dried,23,Shelf Stable Foods,,Pantry,After Opening,3,3,Months,,numeric_duration
+386,Nuts,jars or cans,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+386,Nuts,jars or cans,23,Shelf Stable Foods,,Pantry,After Opening,2,9,Months,,numeric_duration
+386,Nuts,jars or cans,23,Shelf Stable Foods,,Refrigerate,After Opening,4,6,Months,,numeric_duration
+386,Nuts,jars or cans,23,Shelf Stable Foods,,Freeze,Standard,6,12,Months,,numeric_duration
+387,Peanut butter,commercial,23,Shelf Stable Foods,,Pantry,DOP,6,24,Months,,numeric_duration
+387,Peanut butter,commercial,23,Shelf Stable Foods,,Pantry,After Opening,2,3,Months,,numeric_duration
+388,Pectin,,23,Shelf Stable Foods,,Pantry,After Opening,1,1,Months,,numeric_duration
+389,Popcorn,dry kernels in jar,23,Shelf Stable Foods,,Pantry,DOP,2,2,Years,,numeric_duration
+389,Popcorn,dry kernels in jar,23,Shelf Stable Foods,,Pantry,After Opening,1,1,Years,,numeric_duration
+390,Popcorn,commercially popped in bags,23,Shelf Stable Foods,,Pantry,DOP,2,3,Months,,numeric_duration
+390,Popcorn,commercially popped in bags,23,Shelf Stable Foods,,Pantry,After Opening,1,2,Weeks,,numeric_duration
+391,Popcorn,microwave packets,23,Shelf Stable Foods,,Pantry,DOP,6,12,Months,,numeric_duration
+391,Popcorn,microwave packets,23,Shelf Stable Foods,,Pantry,After Opening,1,2,Days,,numeric_duration
+392,Potato chips,,23,Shelf Stable Foods,,Pantry,DOP,2,2,Months,,numeric_duration
+392,Potato chips,,23,Shelf Stable Foods,,Pantry,After Opening,1,2,Weeks,,numeric_duration
+393,Potatoes,instant,23,Shelf Stable Foods,,Pantry,DOP,10,15,Months,,numeric_duration
+393,Potatoes,instant,23,Shelf Stable Foods,,Pantry,After Opening,6,12,Months,,numeric_duration
+394,Pretzels,,23,Shelf Stable Foods,,Pantry,DOP,4,9,Months,,numeric_duration
+394,Pretzels,,23,Shelf Stable Foods,,Pantry,After Opening,3,3,Weeks,,numeric_duration
+395,Pudding mixes,,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+395,Pudding mixes,,23,Shelf Stable Foods,,Pantry,After Opening,3,4,Months,,numeric_duration
+396,Soup mixes,dry bouillon,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+396,Soup mixes,dry bouillon,23,Shelf Stable Foods,,Pantry,After Opening,1,1,Years,,numeric_duration
+397,Sun dried tomatoes,jar,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+397,Sun dried tomatoes,jar,23,Shelf Stable Foods,,Pantry,After Opening,3,6,Months,,numeric_duration
+397,Sun dried tomatoes,jar,23,Shelf Stable Foods,,Refrigerate,After Opening,3,6,Months,,numeric_duration
+398,Syrup,,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+398,Syrup,,23,Shelf Stable Foods,,Refrigerate,After Opening,6,6,Months,,numeric_duration
+399,Toaster pastries,,23,Shelf Stable Foods,,Pantry,DOP,6,12,Months,,numeric_duration
+399,Toaster pastries,,23,Shelf Stable Foods,,Pantry,After Opening,1,2,Weeks,,numeric_duration
+400,Coffee,whole beans,5,Beverages,,Pantry,DOP,3,5,Months,,numeric_duration
+400,Coffee,whole beans,5,Beverages,,Pantry,After Opening,3,5,Months,,numeric_duration
+400,Coffee,whole beans,5,Beverages,,Refrigerate,After Opening,3,4,Months,,numeric_duration
+401,Coffee,"home ground, non-vacuum",5,Beverages,,Pantry,DOP,3,5,Months,,numeric_duration
+401,Coffee,"home ground, non-vacuum",5,Beverages,,Pantry,After Opening,3,5,Weeks,,numeric_duration
+401,Coffee,"home ground, non-vacuum",5,Beverages,,Freeze,Standard,1,2,Years,,numeric_duration
+402,Coffee,instant,5,Beverages,,Pantry,DOP,1,1,Years,,numeric_duration
+402,Coffee,instant,5,Beverages,,Pantry,After Opening,2,3,Months,,numeric_duration
+403,Diet powder mixes and drink mixes,,5,Beverages,,Pantry,DOP,18,24,Months,,numeric_duration
+403,Diet powder mixes and drink mixes,,5,Beverages,,Pantry,After Opening,1,3,Months,,numeric_duration
+404,"Fruit Juice in cartons, fruit drinks, punch",,5,Beverages,,Pantry,DOP,3,3,Weeks,,numeric_duration
+404,"Fruit Juice in cartons, fruit drinks, punch",,5,Beverages,,Pantry,After Opening,7,12,Days,,numeric_duration
+404,"Fruit Juice in cartons, fruit drinks, punch",,5,Beverages,,Refrigerate,After Opening,8,12,Days,,numeric_duration
+405,"Juice, boxes",,5,Beverages,,Refrigerate,After Opening,8,12,Days,,numeric_duration
+406,Nectar,"papaya, mango, guava, or guavabana",5,Beverages,,Pantry,DOP,12,18,Months,,numeric_duration
+407,Soda,"carbonated cola drinks, mixers, diet sodas; bottles or cans",5,Beverages,,Refrigerate,After Opening,2,3,Days,,numeric_duration
+408,Soy or rice beverage,,5,Beverages,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+410,Tea,bags,5,Beverages,,Pantry,DOP,18,36,Months,,numeric_duration
+410,Tea,bags,5,Beverages,,Pantry,After Opening,6,12,Months,,numeric_duration
+411,Tea,instant,5,Beverages,,Pantry,DOP,2,3,Years,,numeric_duration
+411,Tea,instant,5,Beverages,,Pantry,After Opening,6,12,Months,,numeric_duration
+412,Tea,loose,5,Beverages,,Pantry,DOP,2,2,Years,,numeric_duration
+412,Tea,loose,5,Beverages,,Pantry,After Opening,6,12,Months,,numeric_duration
+414,Kumquats,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,3,Weeks,Timeline for refrigerator applies to ripe fruit.,numeric_duration
+415,Bagged greens,"leaf, spinach, lettuce, etc.",19,Produce,Fresh Vegetables,Refrigerate,Standard,3,5,Days,Unopened product will last 3 - 5 days after date on bag; after opening it will last 2 days.,numeric_duration
+415,Bagged greens,"leaf, spinach, lettuce, etc.",19,Produce,Fresh Vegetables,Refrigerate,After Opening,2,2,Days,,numeric_duration
+416,Tahini,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,1,1,Years,,numeric_duration
+416,Tahini,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,3,Weeks,,numeric_duration
+190,Egg salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+191,Potato salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration
+417,Seafood salads,"(tuna salad, shrimp salad, salmon salad, mixed seafood salad, etc.)",25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+418,Chicken salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+419,Ham salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+420,Pasta salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration
+421,Soy milk,,7,Dairy Products & Eggs,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+422,Yams/sweet potatoes,,19,Produce,Fresh Vegetables,Pantry,DOP,2,3,Weeks,,numeric_duration
+423,Kale,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration
+423,Kale,,19,Produce,Fresh Vegetables,Freeze,DOP,8,12,Months,,numeric_duration
+425,Quinoa,uncooked,9,"Grains, Beans & Pasta",,Pantry,DOP,2,3,Years,,numeric_duration
+426,Quinoa,cooked,9,"Grains, Beans & Pasta",,Refrigerate,Standard,6,7,Days,,numeric_duration
+426,Quinoa,cooked,9,"Grains, Beans & Pasta",,Freeze,Standard,6,12,Months,,numeric_duration
+427,Almond milk,,7,Dairy Products & Eggs,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+428,Rice milk,,7,Dairy Products & Eggs,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+429,Coconut milk,,7,Dairy Products & Eggs,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+430,Coffee creamer,powdered,7,Dairy Products & Eggs,,Pantry,DOP,2,2,Years,,numeric_duration
+430,Coffee creamer,powdered,7,Dairy Products & Eggs,,Pantry,After Opening,2,3,Months,,numeric_duration
+431,Turkey bacon,,14,Poultry,Cooked or Processed,Refrigerate,DOP,2,2,Weeks,Unopened.,numeric_duration
+431,Turkey bacon,,14,Poultry,Cooked or Processed,Refrigerate,After Opening,7,7,Days,,numeric_duration
+431,Turkey bacon,,14,Poultry,Cooked or Processed,Freeze,DOP,2,4,Months,,numeric_duration
+433,Black bean sauce,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,18,24,Months,,numeric_duration
+433,Black bean sauce,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,6,Months,,numeric_duration
+434,Oyster sauce,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,18,24,Months,,numeric_duration
+434,Oyster sauce,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,6,Months,,numeric_duration
+435,Hoisin sauce,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,18,24,Months,,numeric_duration
+435,Hoisin sauce,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,6,Months,,numeric_duration
+436,Pork roll,,12,Meat,Smoked or Processed,Refrigerate,After Opening,7,7,Days,,numeric_duration
+437,Almonds,shell,23,Shelf Stable Foods,,Pantry,DOP,6,6,Months,,numeric_duration
+437,Almonds,shell,23,Shelf Stable Foods,,Refrigerate,DOP,16,16,Months,,numeric_duration
+437,Almonds,shell,23,Shelf Stable Foods,,Freeze,DOP,20,20,Months,,numeric_duration
+438,Almonds,no shell,23,Shelf Stable Foods,,Pantry,DOP,4,4,Months,,numeric_duration
+438,Almonds,no shell,23,Shelf Stable Foods,,Refrigerate,DOP,8,8,Months,,numeric_duration
+438,Almonds,no shell,23,Shelf Stable Foods,,Freeze,DOP,10,10,Months,,numeric_duration
+439,Cashews,no shell,23,Shelf Stable Foods,,Pantry,DOP,2,4,Weeks,,numeric_duration
+439,Cashews,no shell,23,Shelf Stable Foods,,Refrigerate,DOP,6,6,Months,,numeric_duration
+439,Cashews,no shell,23,Shelf Stable Foods,,Freeze,DOP,12,12,Months,,numeric_duration
+440,Macadamias,no shell,23,Shelf Stable Foods,,Pantry,DOP,2,4,Weeks,,numeric_duration
+440,Macadamias,no shell,23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,,numeric_duration
+440,Macadamias,no shell,23,Shelf Stable Foods,,Freeze,DOP,24,24,Months,,numeric_duration
+441,Peanuts,shell,23,Shelf Stable Foods,,Pantry,DOP,4,4,Months,,numeric_duration
+441,Peanuts,shell,23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,,numeric_duration
+441,Peanuts,shell,23,Shelf Stable Foods,,Freeze,DOP,24,24,Months,,numeric_duration
+442,Peanuts,no shell,23,Shelf Stable Foods,,Pantry,DOP,4,4,Weeks,,numeric_duration
+442,Peanuts,no shell,23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,,numeric_duration
+442,Peanuts,no shell,23,Shelf Stable Foods,,Freeze,DOP,24,24,Months,,numeric_duration
+443,Pecans,shell,23,Shelf Stable Foods,,Pantry,DOP,2,4,Weeks,,numeric_duration
+443,Pecans,shell,23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,,numeric_duration
+443,Pecans,shell,23,Shelf Stable Foods,,Freeze,DOP,24,24,Months,,numeric_duration
+444,Pecans,no shell,23,Shelf Stable Foods,,Pantry,DOP,2,4,Weeks,,numeric_duration
+444,Pecans,no shell,23,Shelf Stable Foods,,Refrigerate,DOP,9,9,Months,,numeric_duration
+444,Pecans,no shell,23,Shelf Stable Foods,,Freeze,DOP,24,24,Months,,numeric_duration
+445,Pistachios,shell or no shell,23,Shelf Stable Foods,,Pantry,DOP,3,3,Weeks,,numeric_duration
+445,Pistachios,shell or no shell,23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,Refrigeration of this item provides no benefit.,numeric_duration
+445,Pistachios,shell or no shell,23,Shelf Stable Foods,,Freeze,DOP,24,24,Months,Freezing of this item provides no benefit.,numeric_duration
+446,Walnuts,shell or no shell,23,Shelf Stable Foods,,Pantry,DOP,2,4,Weeks,,numeric_duration
+446,Walnuts,shell or no shell,23,Shelf Stable Foods,,Refrigerate,DOP,9,12,Months,,numeric_duration
+446,Walnuts,shell or no shell,23,Shelf Stable Foods,,Freeze,DOP,24,24,Months,,numeric_duration
+447,Lime juice,,5,Beverages,,Pantry,DOP,12,18,Months,,numeric_duration
+447,Lime juice,,5,Beverages,,Refrigerate,After Opening,2,2,Months,,numeric_duration
+448,Lemon juice,,5,Beverages,,Pantry,DOP,12,18,Months,,numeric_duration
+448,Lemon juice,,5,Beverages,,Refrigerate,After Opening,2,2,Months,,numeric_duration
+449,Bagel,fresh baked,2,Baked Goods,Bakery,Pantry,Standard,1,2,Days,,numeric_duration
+449,Bagel,fresh baked,2,Baked Goods,Bakery,Freeze,Standard,3,3,Months,,numeric_duration
+450,Bagel,commercially frozen,2,Baked Goods,Bakery,Freeze,Standard,3,3,Months,,numeric_duration
+451,Muffin,"homemade - including bran, blueberry, banana, corn, chocolate chip",2,Baked Goods,Bakery,Pantry,Standard,3,7,Days,,numeric_duration
+451,Muffin,"homemade - including bran, blueberry, banana, corn, chocolate chip",2,Baked Goods,Bakery,Freeze,Standard,2,3,Months,,numeric_duration
+452,Muffin,commercially packaged,2,Baked Goods,Bakery,Pantry,Standard,3,7,Days,,numeric_duration
+452,Muffin,commercially packaged,2,Baked Goods,Bakery,Freeze,Standard,3,3,Months,,numeric_duration
+453,Muffin,"mix, dry, commercially packaged",2,Baked Goods,Bakery,Pantry,Standard,9,9,Months,,numeric_duration
+454,Coconut oil,,23,Shelf Stable Foods,,Pantry,Standard,3,3,Years,,numeric_duration
+455,Orange juice,commercially packaged carton,5,Beverages,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+455,Orange juice,commercially packaged carton,5,Beverages,,Freeze,DOP,8,12,Months,,numeric_duration
+456,Orange juice,commercially frozen concentrate,5,Beverages,,Freeze,DOP,12,12,Months,,numeric_duration
+457,Orange juice,freshly squeezed,5,Beverages,,Refrigerate,Standard,2,3,Days,,numeric_duration
+457,Orange juice,freshly squeezed,5,Beverages,,Freeze,Standard,2,3,Weeks,,numeric_duration
+458,Roasted red peppers,jar,23,Shelf Stable Foods,,Refrigerate,Standard,4,6,Months,,numeric_duration
+459,Whole wheat flour,,3,Baked Goods,Baking and Cooking,Pantry,Standard,12,12,Months,,numeric_duration
+459,Whole wheat flour,,3,Baked Goods,Baking and Cooking,Refrigerate,Standard,2,2,Years,,numeric_duration
+459,Whole wheat flour,,3,Baked Goods,Baking and Cooking,Freeze,Standard,2,2,Years,,numeric_duration
+460,Whole wheat bread,homemade,9,"Grains, Beans & Pasta",,Pantry,Standard,3,5,Days,May have shorter shelf life due to lack of preservatives.,numeric_duration
+460,Whole wheat bread,homemade,9,"Grains, Beans & Pasta",,Freeze,Standard,3,3,Months,,numeric_duration
+461,Whole wheat bread,commercially baked & pre-sliced,9,"Grains, Beans & Pasta",,Pantry,Standard,3,5,Days,,numeric_duration
+461,Whole wheat bread,commercially baked & pre-sliced,9,"Grains, Beans & Pasta",,Freeze,Standard,3,3,Months,,numeric_duration
+462,Red wine,,5,Beverages,,Pantry,Standard,3,5,Years,"Dark, away from direct heat or sunlight.",numeric_duration
+462,Red wine,,5,Beverages,,Refrigerate,After Opening,1,3,Days,,numeric_duration
+463,White wine,,5,Beverages,,Pantry,Standard,1,2,Years,"Dark, away from direct heat or sunlight.",numeric_duration
+463,White wine,,5,Beverages,,Refrigerate,After Opening,1,3,Days,,numeric_duration
+464,Dry stuffing mix,commercially packaged,23,Shelf Stable Foods,,Pantry,Standard,9,12,Months,Do not refrigerate.,numeric_duration
+465,Powdered milk,,7,Dairy Products & Eggs,,Pantry,Standard,3,5,Years,"3 - 5 year timetable based on cool temperatures, dark storage. May spoil as quickly as 3 months in hot temperatures.",numeric_duration
+465,Powdered milk,,7,Dairy Products & Eggs,,Pantry,After Opening,3,3,Months,,numeric_duration
+466,Almond butter,,23,Shelf Stable Foods,,Pantry,Standard,1,1,Years,"When stored in the pantry, almond butter may become hard and the natural oil may separate and float to the top; this is perfectly normal. To reincorporate the natural almond oils into the almond butter, simply mix it manually or with a hand mixer.",numeric_duration
+467,Cashew butter,,23,Shelf Stable Foods,,Pantry,Standard,3,3,Months,Does not need to be refrigerated.,numeric_duration
+469,Black pepper,"ground, dried, commercially bottled or purchased in bulk",23,Shelf Stable Foods,,Pantry,DOP,2,2,Years,,numeric_duration
+470,Black pepper,"cracked, dried, commercially bottled or purchased in bulk",23,Shelf Stable Foods,,Pantry,DOP,2,3,Years,,numeric_duration
+471,Cajun seasoning blend,"ground, dried, commercially bottled or purchased in bulk",23,Shelf Stable Foods,,Pantry,DOP,1,2,Years,,numeric_duration
+472,Cinnamon,"ground, dried, commercially bottled or purchased in bulk",23,Shelf Stable Foods,,Pantry,DOP,3,4,Years,,numeric_duration
+473,Cumin,"ground, dried, commercially bottled or purchased in bulk, opened or unopened",23,Shelf Stable Foods,,Pantry,DOP,3,4,Years,,numeric_duration
+474,Garlic powder,"dried, commercially bottled or purchased in bulk",23,Shelf Stable Foods,,Pantry,DOP,3,4,Years,,numeric_duration
+475,Onion powder,"dried, commercially bottled or purchased in bulk",23,Shelf Stable Foods,,Pantry,DOP,3,4,Years,,numeric_duration
+476,Nutmeg,"ground, dried, commercially bottled or purchased in bulk",23,Shelf Stable Foods,,Pantry,DOP,3,4,Years,,numeric_duration
+477,Nacho cheese,store bought,7,Dairy Products & Eggs,,Pantry,DOP,2,2,Years,,numeric_duration
+477,Nacho cheese,store bought,7,Dairy Products & Eggs,,Refrigerate,After Opening,2,2,Weeks,,numeric_duration
+477,Nacho cheese,store bought,7,Dairy Products & Eggs,,Freeze,DOP,3,3,Months,,numeric_duration
+478,Star fruit,,18,Produce,Fresh Fruits,Pantry,Standard,1,1,Weeks,"Or until ripe. Ripe is when this item is tender, fully developed and ready to eat.",numeric_duration
+478,Star fruit,,18,Produce,Fresh Fruits,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+478,Star fruit,,18,Produce,Fresh Fruits,Freeze,Standard,10,12,Months,,numeric_duration
+479,Prickly pear,,18,Produce,Fresh Fruits,Pantry,Standard,2,5,Days,"Or until ripe. Ripe is when this item is tender, fully developed and ready to eat.",numeric_duration
+479,Prickly pear,,18,Produce,Fresh Fruits,Refrigerate,DOP,1,2,Weeks,,numeric_duration
+479,Prickly pear,,18,Produce,Fresh Fruits,Freeze,Standard,10,12,Months,,numeric_duration
+480,Pitaya/dragon fruit,,18,Produce,Fresh Fruits,Pantry,Standard,2,5,Days,"Or until ripe. Ripe is when this item is tender, fully developed and ready to eat.",numeric_duration
+480,Pitaya/dragon fruit,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Weeks,,numeric_duration
+480,Pitaya/dragon fruit,,18,Produce,Fresh Fruits,Freeze,Standard,10,12,Months,,numeric_duration
+481,Strawberries,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Days,,numeric_duration
+481,Strawberries,,18,Produce,Fresh Fruits,Freeze,Standard,8,12,Months,,numeric_duration
+482,Raspberries,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Days,,numeric_duration
+482,Raspberries,,18,Produce,Fresh Fruits,Freeze,Standard,8,12,Months,,numeric_duration
+483,Cherries,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Days,,numeric_duration
+483,Cherries,,18,Produce,Fresh Fruits,Freeze,Standard,8,12,Months,,numeric_duration
+484,Broth,homemade,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,3,4,Days,,numeric_duration
+484,Broth,homemade,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,2,3,Months,,numeric_duration
+485,Beef broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,7,7,Days,,numeric_duration
+485,Beef broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration
+485,Beef broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,2,3,Months,,numeric_duration
+486,Chicken broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,7,7,Days,,numeric_duration
+486,Chicken broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration
+486,Chicken broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,2,3,Months,,numeric_duration
+487,Vegetable stock/broth,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,7,7,Days,,numeric_duration
+487,Vegetable stock/broth,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration
+487,Vegetable stock/broth,commercially produced,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,2,3,Months,,numeric_duration
+488,Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers",23,Shelf Stable Foods,,Pantry,DOP,6,9,Months,,numeric_duration
+488,Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers",23,Shelf Stable Foods,,Pantry,After Opening,2,3,Months,,numeric_duration
+488,Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers",23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,,numeric_duration
+488,Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers",23,Shelf Stable Foods,,Refrigerate,After Opening,3,4,Months,,numeric_duration
+489,Peanut butter,natural,23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,"Or package use-by date, whichever comes first.",numeric_duration
+489,Peanut butter,natural,23,Shelf Stable Foods,,Refrigerate,After Opening,3,4,Months,,numeric_duration
+490,Ricotta,,7,Dairy Products & Eggs,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+490,Ricotta,,7,Dairy Products & Eggs,,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+491,Baby carrots,,19,Produce,Fresh Vegetables,Pantry,DOP,4,4,Days,,numeric_duration
+491,Baby carrots,,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,4,Weeks,,numeric_duration
+491,Baby carrots,,19,Produce,Fresh Vegetables,Freeze,Standard,3,3,Months,Blanch before freezing.,numeric_duration
+492,Jicama,fresh,19,Produce,Fresh Vegetables,Pantry,DOP,4,4,Months,1-2 weeks if inappropriately handled.,numeric_duration
+492,Jicama,fresh,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Weeks,"Free from moisture; chilling injury causes decay, discoloration or loss of texture may occur.",numeric_duration
+493,Kimchi,,19,Produce,Fresh Vegetables,Refrigerate,DOP,6,12,Months,,numeric_duration
+494,Kohlrabi,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,1,Weeks,,numeric_duration
+494,Kohlrabi,,19,Produce,Fresh Vegetables,Freeze,Standard,8,12,Months,,numeric_duration
+495,Watermelon,,18,Produce,Fresh Fruits,Pantry,DOP,1,2,Days,Or until ripe.,numeric_duration
+495,Watermelon,,18,Produce,Fresh Fruits,Refrigerate,DOP,3,4,Days,,numeric_duration
+495,Watermelon,,18,Produce,Fresh Fruits,Freeze,Standard,12,12,Months,,numeric_duration
+496,Cantaloupe,,18,Produce,Fresh Fruits,Pantry,DOP,2,4,Days,Or until ripe.,numeric_duration
+496,Cantaloupe,,18,Produce,Fresh Fruits,Refrigerate,DOP,5,15,Days,,numeric_duration
+496,Cantaloupe,,18,Produce,Fresh Fruits,Freeze,Standard,12,12,Months,,numeric_duration
+497,Honeydew,,18,Produce,Fresh Fruits,Pantry,DOP,2,7,Days,,numeric_duration
+497,Honeydew,,18,Produce,Fresh Fruits,Refrigerate,DOP,3,4,Days,,numeric_duration
+497,Honeydew,,18,Produce,Fresh Fruits,Freeze,Standard,12,12,Months,,numeric_duration
+498,Peanuts,"boiled, shelled",9,"Grains, Beans & Pasta",,Pantry,DOP,3,3,Years,,numeric_duration
+498,Peanuts,"boiled, shelled",9,"Grains, Beans & Pasta",,Refrigerate,After Opening,7,7,Days,,numeric_duration
+499,Refried beans,,9,"Grains, Beans & Pasta",,Pantry,DOP,3,3,Years,,numeric_duration
+499,Refried beans,,9,"Grains, Beans & Pasta",,Refrigerate,After Opening,2,3,Days,,numeric_duration
+500,Relish,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,30,30,Months,,numeric_duration
+500,Relish,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,DOP,9,9,Months,,numeric_duration
+501,Tomato paste,,23,Shelf Stable Foods,,Pantry,DOP,27,27,Months,,numeric_duration
+501,Tomato paste,,23,Shelf Stable Foods,,Refrigerate,After Opening,5,5,Days,,numeric_duration
+501,Tomato paste,,23,Shelf Stable Foods,,Freeze,Standard,2,3,Months,,numeric_duration
+502,Tapenade,,23,Shelf Stable Foods,,Pantry,DOP,9,9,Months,,numeric_duration
+502,Tapenade,,23,Shelf Stable Foods,,Refrigerate,DOP,9,9,Months,"Not necessary, but flavor will enhance.",numeric_duration
+503,Flaxseed,whole seed,23,Shelf Stable Foods,,Pantry,DOP,2,2,Years,,numeric_duration
+504,Flaxseed,ground,23,Shelf Stable Foods,,Refrigerate,DOP,12,12,Months,,numeric_duration
+504,Flaxseed,ground,23,Shelf Stable Foods,,Freeze,Standard,12,12,Months,,numeric_duration
+505,Lemongrass,,19,Produce,Fresh Vegetables,Refrigerate,DOP,7,9,Days,,numeric_duration
+505,Lemongrass,,19,Produce,Fresh Vegetables,Freeze,DOP,6,6,Months,,numeric_duration
+506,Cilantro,,19,Produce,Fresh Vegetables,Pantry,Standard,1,2,Weeks,,numeric_duration
+506,Cilantro,,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+507,Mint,,19,Produce,Fresh Vegetables,Pantry,Standard,1,2,Weeks,,numeric_duration
+507,Mint,,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+508,Basil,dried,19,Produce,Fresh Vegetables,Pantry,Standard,12,12,Months,,numeric_duration
+509,Basil,fresh,19,Produce,Fresh Vegetables,Pantry,Standard,5,5,Days,Keep stems in water.,numeric_duration
+509,Basil,fresh,19,Produce,Fresh Vegetables,Refrigerate,Standard,10,10,Days,Will start to discolor.,numeric_duration
+510,Oregano,,19,Produce,Fresh Vegetables,Pantry,Standard,1,2,Weeks,,numeric_duration
+510,Oregano,,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+511,Rosemary,,19,Produce,Fresh Vegetables,Pantry,Standard,1,2,Weeks,,numeric_duration
+511,Rosemary,,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+512,Chives,,19,Produce,Fresh Vegetables,Pantry,Standard,1,2,Weeks,,numeric_duration
+512,Chives,,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+513,Thyme,,19,Produce,Fresh Vegetables,Pantry,Standard,1,2,Weeks,,numeric_duration
+513,Thyme,,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+514,Turkey,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+514,Turkey,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration
+514,Turkey,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Freeze,DOP,1,2,Months,,numeric_duration
+515,Ham,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+515,Ham,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration
+515,Ham,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Freeze,DOP,1,2,Months,,numeric_duration
+516,Salami,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+516,Salami,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration
+516,Salami,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Freeze,DOP,1,2,Months,,numeric_duration
+517,Chicken,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,DOP,2,2,Weeks,,numeric_duration
+517,Chicken,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration
+517,Chicken,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Freeze,DOP,1,2,Months,,numeric_duration
+518,Canadian bacon,whole,25,Deli & Prepared Foods,,Refrigerate,Standard,2,2,Weeks,,numeric_duration
+518,Canadian bacon,whole,25,Deli & Prepared Foods,,Freeze,Standard,2,2,Months,,numeric_duration
+519,Canadian bacon,sliced,25,Deli & Prepared Foods,,Refrigerate,Standard,10,10,Days,,numeric_duration
+519,Canadian bacon,sliced,25,Deli & Prepared Foods,,Refrigerate,DOP,80,80,Days,,numeric_duration
+519,Canadian bacon,sliced,25,Deli & Prepared Foods,,Freeze,Standard,12,12,Months,,numeric_duration
+520,Canola oil,,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+521,Almond oil,,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+521,Almond oil,,23,Shelf Stable Foods,,Refrigerate,DOP,2,2,Years,,numeric_duration
+522,Sunflower oil,,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+523,Grapeseed oil,,23,Shelf Stable Foods,,Pantry,DOP,1,1,Years,,numeric_duration
+524,Duck fat,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,30,30,Days,,numeric_duration
+525,Bacon grease,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,6,6,Months,,numeric_duration
+525,Bacon grease,,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,12,12,Months,,numeric_duration
+526,Frying oil,re-used,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,1,1,Months,,numeric_duration
+526,Frying oil,re-used,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,6,9,Months,,numeric_duration
+527,Almond extract,,3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Years,,numeric_duration
+527,Almond extract,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,12,12,Months,,numeric_duration
+528,Cinnamon extract,,3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Years,,numeric_duration
+528,Cinnamon extract,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,12,12,Months,,numeric_duration
+529,Lemon extract,,3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Years,,numeric_duration
+529,Lemon extract,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,12,12,Months,,numeric_duration
+530,Pure vanilla extract,,3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Years,,numeric_duration
+530,Pure vanilla extract,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,12,12,Months,,numeric_duration
+531,Butter flavor,,3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Years,,numeric_duration
+531,Butter flavor,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,12,12,Months,,numeric_duration
+532,Coconut flavor,,3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Years,,numeric_duration
+532,Coconut flavor,,3,Baked Goods,Baking and Cooking,Pantry,After Opening,12,12,Months,,numeric_duration
+533,"""Genuine"" Maple syrup","unopened, glass",23,Shelf Stable Foods,,Pantry,Standard,4,4,Years,,numeric_duration
+534,"""Genuine"" Maple syrup","unopened, plastic",23,Shelf Stable Foods,,Pantry,Standard,2,2,Years,,numeric_duration
+534,"""Genuine"" Maple syrup","unopened, plastic",23,Shelf Stable Foods,,Refrigerate,Standard,18,24,Months,,numeric_duration
+536,Lemon juice,fresh squeezed,5,Beverages,,Refrigerate,Standard,6,6,Days,,numeric_duration
+536,Lemon juice,fresh squeezed,5,Beverages,,Freeze,Standard,12,12,Months,,numeric_duration
+537,Apple juice,fresh squeezed,5,Beverages,,Refrigerate,Standard,6,6,Days,,numeric_duration
+537,Apple juice,fresh squeezed,5,Beverages,,Freeze,Standard,12,12,Months,,numeric_duration
+538,Carrot juice,fresh squeezed,5,Beverages,,Refrigerate,Standard,6,6,Days,,numeric_duration
+538,Carrot juice,fresh squeezed,5,Beverages,,Freeze,Standard,12,12,Months,,numeric_duration
+540,Cream liquors,unopened,5,Beverages,,Pantry,Standard,6,8,Months,,numeric_duration
+541,Coffee,"commercial ground, non-vacuum",5,Beverages,,Pantry,DOP,2,2,Years,,numeric_duration
+541,Coffee,"commercial ground, non-vacuum",5,Beverages,,Pantry,After Opening,2,2,Weeks,,numeric_duration
+541,Coffee,"commercial ground, non-vacuum",5,Beverages,,Refrigerate,After Opening,1,1,Months,,numeric_duration
+541,Coffee,"commercial ground, non-vacuum",5,Beverages,,Freeze,Standard,6,12,Months,Do not return to freezer once taken out.,numeric_duration
+542,Macaroons,french,2,Baked Goods,Bakery,Pantry,Standard,1,2,Days,Store in refrigerator if not eaten right away.,numeric_duration
+542,Macaroons,french,2,Baked Goods,Bakery,Freeze,Standard,3,3,Months,,numeric_duration
+543,Milk,lactose-free,7,Dairy Products & Eggs,,Refrigerate,After Opening,1,1,Weeks,,numeric_duration
+544,String Cheese,,7,Dairy Products & Eggs,,Refrigerate,DOP,5,5,Months,,numeric_duration
+545,Vegan Cheddar Cheese,,7,Dairy Products & Eggs,,Refrigerate,DOP,4,4,Months,,numeric_duration
+545,Vegan Cheddar Cheese,,7,Dairy Products & Eggs,,Refrigerate,After Opening,3,7,Days,,numeric_duration
+546,Quark,fresh cheese,7,Dairy Products & Eggs,,Refrigerate,Standard,7,10,Days,,numeric_duration
+547,Zucchini,"fresh, whole",19,Produce,Fresh Vegetables,Refrigerate,Standard,1,1,Weeks,,numeric_duration
+547,Zucchini,"fresh, whole",19,Produce,Fresh Vegetables,Freeze,Standard,10,10,Months,,numeric_duration
+548,Hot peppers,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,1,Weeks,Fresh whole peppers will last longer if kept dry.,numeric_duration
+548,Hot peppers,,19,Produce,Fresh Vegetables,Freeze,Standard,9,9,Months,Peppers lose their crispness when frozen and thawed.,numeric_duration
+549,Bean sprouts,,19,Produce,Fresh Vegetables,Refrigerate,DOP,5,10,Days,,numeric_duration
+550,Swiss chard,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Weeks,Keep them in a plastic bag to retain moisture.,numeric_duration
+551,Puff pastry,,4,Baked Goods,Refrigerated Dough,Freeze,Standard,12,12,Months,,numeric_duration
+553,Tortillas,corn,9,"Grains, Beans & Pasta",,Pantry,DOP,25,45,Days,,numeric_duration
+553,Tortillas,corn,9,"Grains, Beans & Pasta",,Refrigerate,DOP,60,90,Days,,numeric_duration
+554,Pie crust,refrigerated,4,Baked Goods,Refrigerated Dough,Freeze,Standard,2,2,Months,,numeric_duration
+555,Granola,,23,Shelf Stable Foods,,Pantry,Standard,6,9,Months,,numeric_duration
+556,Pork rinds,,23,Shelf Stable Foods,,Pantry,Standard,4,4,Months,From date of manufacturer.,numeric_duration
+558,Nutrition supplement drinks,canned,5,Beverages,,Pantry,DOP,2,5,Years,,numeric_duration
+558,Nutrition supplement drinks,canned,5,Beverages,,Refrigerate,After Opening,2,2,Days,,numeric_duration
+559,Hot sauce,,6,"Condiments, Sauces & Canned Goods",,Pantry,Standard,6,6,Months,Will stay fresher longer if refrigerated.,numeric_duration
+560,Thai red curry paste,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,2,2,Years,,numeric_duration
+560,Thai red curry paste,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,5,5,Days,,numeric_duration
+561,Yeast,packaged,3,Baked Goods,Baking and Cooking,Pantry,DOP,2,2,Years,"Store in cool, dry place. Must be refrigerated or frozen once opened.",numeric_duration
+561,Yeast,packaged,3,Baked Goods,Baking and Cooking,Refrigerate,After Opening,4,4,Months,,numeric_duration
+561,Yeast,packaged,3,Baked Goods,Baking and Cooking,Freeze,Standard,6,6,Months,,numeric_duration
+562,Applesauce,homemade,18,Produce,Fresh Fruits,Refrigerate,Standard,3,3,Weeks,,numeric_duration
+562,Applesauce,homemade,18,Produce,Fresh Fruits,Freeze,Standard,8,12,Months,,numeric_duration
+563,Pate,meat,12,Meat,Smoked or Processed,Refrigerate,Standard,7,7,Days,Left over pâtés should be wrapped in plastic film.,numeric_duration
+564,Pate,poultry,14,Poultry,Cooked or Processed,Refrigerate,Standard,7,7,Days,Left over pâtés should be wrapped in plastic film.,numeric_duration
+565,Cranberry sauce,canned,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,2,2,Years,,numeric_duration
+565,Cranberry sauce,canned,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,2,Weeks,,numeric_duration
+566,Cranberry sauce,homemade,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,7,10,Days,,numeric_duration
+567,Vegetable juice,shelf-stable,5,Beverages,,Pantry,DOP,18,18,Months,,numeric_duration
+568,Vegetable juice,"commercial, sold refrigerated",5,Beverages,,Refrigerate,Standard,1,1,Months,,numeric_duration
+569,Vegetable juice,homemade,5,Beverages,,Refrigerate,After Opening,3,5,Days,,numeric_duration
+570,Marinated vegetables,in oil,19,Produce,Fresh Vegetables,Refrigerate,Standard,3,4,Days,,numeric_duration
+571,Pizza,frozen,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration
+571,Pizza,frozen,8,Food Purchased Frozen,,Freeze,Standard,12,12,Months,"Keep frozen. For safety, cook as directed.",numeric_duration
+572,Salsa,fresh,25,Deli & Prepared Foods,,Refrigerate,Standard,4,7,Days,,numeric_duration
+573,Chia seeds,,23,Shelf Stable Foods,,Pantry,Standard,18,18,Months,,numeric_duration
+574,Bread,homemade,2,Baked Goods,Bakery,Pantry,Standard,3,5,Days,May have shorter shelf life due to lack of preservatives.,numeric_duration
+574,Bread,homemade,2,Baked Goods,Bakery,Refrigerate,Standard,2,3,Months,,numeric_duration
+575,Amaranth,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,4,4,Months,,numeric_duration
+575,Amaranth,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,8,8,Months,,numeric_duration
+576,Amaranth,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Months,,numeric_duration
+576,Amaranth,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,4,4,Months,,numeric_duration
+577,Barley,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,6,6,Months,,numeric_duration
+577,Barley,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,12,12,Months,,numeric_duration
+578,Barley,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,3,3,Months,,numeric_duration
+578,Barley,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,6,6,Months,,numeric_duration
+579,Buckwheat,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,2,2,Months,,numeric_duration
+579,Buckwheat,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,4,4,Months,,numeric_duration
+580,Buckwheat,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,1,1,Months,,numeric_duration
+580,Buckwheat,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,2,2,Months,,numeric_duration
+581,Farro,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,6,6,Months,Benefits from being stored in airtight containers and out of direct light.,numeric_duration
+581,Farro,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,12,12,Months,,numeric_duration
+582,Farro,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,3,3,Months,,numeric_duration
+582,Farro,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,6,6,Months,,numeric_duration
+583,Millet,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,2,2,Months,,numeric_duration
+583,Millet,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,4,4,Months,,numeric_duration
+584,Millet,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,1,1,Months,,numeric_duration
+584,Millet,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,2,2,Months,,numeric_duration
+585,Oats,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,4,4,Months,,numeric_duration
+585,Oats,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,8,8,Months,,numeric_duration
+586,Oats,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Months,,numeric_duration
+586,Oats,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,4,4,Months,,numeric_duration
+587,Rye,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,6,6,Months,,numeric_duration
+587,Rye,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,12,12,Months,,numeric_duration
+588,Rye,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,3,3,Months,,numeric_duration
+588,Rye,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,6,6,Months,,numeric_duration
+589,Sorghum,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,4,4,Months,,numeric_duration
+589,Sorghum,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,8,8,Months,,numeric_duration
+590,Sorghum,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Months,,numeric_duration
+590,Sorghum,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,4,4,Months,,numeric_duration
+591,Spelt,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,6,6,Months,,numeric_duration
+591,Spelt,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,12,12,Months,,numeric_duration
+592,Spelt,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,3,3,Months,,numeric_duration
+592,Spelt,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,6,6,Months,,numeric_duration
+593,Teff,whole grain,9,"Grains, Beans & Pasta",,Pantry,Standard,4,4,Months,,numeric_duration
+593,Teff,whole grain,9,"Grains, Beans & Pasta",,Freeze,Standard,8,8,Months,,numeric_duration
+594,Teff,"flour, meal",3,Baked Goods,Baking and Cooking,Pantry,Standard,2,2,Months,,numeric_duration
+594,Teff,"flour, meal",3,Baked Goods,Baking and Cooking,Freeze,Standard,4,4,Months,,numeric_duration
+595,Rabbit,"whole, fresh",10,Meat,Fresh,Refrigerate,Standard,2,2,Days,,numeric_duration
+595,Rabbit,"whole, fresh",10,Meat,Fresh,Freeze,Standard,9,9,Months,,numeric_duration
+596,Spaghetti squash,whole,19,Produce,Fresh Vegetables,Pantry,Standard,2,2,Months,,numeric_duration
+596,Spaghetti squash,whole,19,Produce,Fresh Vegetables,Refrigerate,Standard,1,2,Weeks,Storage temperatures below 50 degrees (as in a refrigerator) will cause the squash to spoil more rapidly.,numeric_duration
+597,Spaghetti squash,cut,19,Produce,Fresh Vegetables,Refrigerate,Standard,4,5,Days,,numeric_duration
+598,Garam masala,,3,Baked Goods,Baking and Cooking,Pantry,Standard,1,1,Years,,numeric_duration
+599,Tomato sauce,"spaghetti, pizza",6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,5,Days,,numeric_duration
+600,Cherry tomatoes,,19,Produce,Fresh Vegetables,Pantry,Standard,10,10,Days,,numeric_duration
+600,Cherry tomatoes,,19,Produce,Fresh Vegetables,Refrigerate,Standard,5,5,Days,,numeric_duration
+601,Coconut cream,canned,23,Shelf Stable Foods,,Pantry,DOP,2,5,Years,,numeric_duration
+601,Coconut cream,canned,23,Shelf Stable Foods,,Refrigerate,After Opening,4,4,Days,,numeric_duration
+601,Coconut cream,canned,23,Shelf Stable Foods,,Freeze,Standard,3,3,Months,,numeric_duration
+602,Coconut milk,canned,23,Shelf Stable Foods,,Pantry,DOP,2,5,Years,,numeric_duration
+602,Coconut milk,canned,23,Shelf Stable Foods,,Refrigerate,After Opening,4,4,Days,,numeric_duration
+602,Coconut milk,canned,23,Shelf Stable Foods,,Freeze,Standard,3,3,Months,,numeric_duration
+603,Coleslaw,"homemade, prepared",25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration
+604,Pumpkin seeds,"raw, no shell",23,Shelf Stable Foods,,Pantry,Standard,6,6,Months,,numeric_duration
+604,Pumpkin seeds,"raw, no shell",23,Shelf Stable Foods,,Refrigerate,Standard,6,6,Months,,numeric_duration
+605,Pumpkin seeds,"raw, in-shell",23,Shelf Stable Foods,,Pantry,Standard,6,6,Months,,numeric_duration
+606,Pumpkin seeds,"roasted, no-shell",23,Shelf Stable Foods,,Pantry,Standard,6,6,Months,,numeric_duration
+607,Pumpkin seeds,"roasted, in-shell",23,Shelf Stable Foods,,Pantry,Standard,6,6,Months,,numeric_duration
+608,Sunflower seeds,"raw, unsalted, no shell",23,Shelf Stable Foods,,Pantry,Standard,12,12,Months,,numeric_duration
+609,Sunflower seeds,"roasted, no shell",23,Shelf Stable Foods,,Pantry,DOP,12,12,Months,The (roasted) seeds will become rancid if stored at room temperature for long periods of time.,numeric_duration
+609,Sunflower seeds,"roasted, no shell",23,Shelf Stable Foods,,Pantry,After Opening,3,4,Months,,numeric_duration
+609,Sunflower seeds,"roasted, no shell",23,Shelf Stable Foods,,Refrigerate,After Opening,7,8,Months,,numeric_duration
+611,Parsley,fresh,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Days,,numeric_duration
+611,Parsley,fresh,19,Produce,Fresh Vegetables,Freeze,Standard,3,4,Months,,numeric_duration
+612,Sesame oil,,23,Shelf Stable Foods,,Pantry,DOP,2,2,Years,,numeric_duration
+612,Sesame oil,,23,Shelf Stable Foods,,Pantry,After Opening,6,6,Months,,numeric_duration
+613,Sesame seeds,,23,Shelf Stable Foods,,Pantry,Standard,5,5,Years,,numeric_duration
+616,"Roasted nuts (peanuts, cashews, almonds)",,23,Shelf Stable Foods,,Pantry,After Opening,1,2,Weeks,,numeric_duration
+616,"Roasted nuts (peanuts, cashews, almonds)",,23,Shelf Stable Foods,,Refrigerate,After Opening,4,4,Weeks,,numeric_duration
+617,Tuna,packet,23,Shelf Stable Foods,,Pantry,DOP,18,18,Months,,numeric_duration
+617,Tuna,packet,23,Shelf Stable Foods,,Refrigerate,After Opening,3,4,Days,,numeric_duration
+618,Tuna,canned,23,Shelf Stable Foods,,Pantry,Standard,3,3,Years,,numeric_duration
+619,Seafood,canned,23,Shelf Stable Foods,,Pantry,Standard,1,1,Years,,numeric_duration
+619,Seafood,canned,23,Shelf Stable Foods,,Refrigerate,After Opening,1,2,Days,,numeric_duration
+620,Pimento cheese,packaged,7,Dairy Products & Eggs,,Refrigerate,After Opening,4,4,Weeks,,numeric_duration
+621,Bison,whole,10,Meat,Fresh,Refrigerate,Standard,3,5,Days,,numeric_duration
+621,Bison,whole,10,Meat,Fresh,Freeze,Standard,6,9,Months,,numeric_duration
+622,Bison,ground,10,Meat,Fresh,Refrigerate,Standard,1,2,Days,,numeric_duration
+622,Bison,ground,10,Meat,Fresh,Freeze,Standard,3,4,Months,,numeric_duration
+623,Salad dressing,creamy,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,6,6,Months,,numeric_duration
+623,Salad dressing,creamy,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Weeks,,numeric_duration
+624,Salad dressing,"vinaigrette,homemade",6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+625,Salad dressing,vinaigrette,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,6,6,Months,,numeric_duration
+625,Salad dressing,vinaigrette,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,4,4,Weeks,,numeric_duration
+626,Salad dressing,"dry,packaged",6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,4,4,Weeks,,numeric_duration
+627,Grits,boxed,23,Shelf Stable Foods,,Pantry,DOP,12,12,Months,,numeric_duration
+628,Cheese Curds,"fresh, unaged",7,Dairy Products & Eggs,,Refrigerate,Standard,2,2,Weeks,,numeric_duration
+628,Cheese Curds,"fresh, unaged",7,Dairy Products & Eggs,,Freeze,Standard,4,4,Months,,numeric_duration
+629,Vegetable soup,homemade,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+629,Vegetable soup,homemade,25,Deli & Prepared Foods,,Freeze,Standard,3,3,Months,,numeric_duration
+630,Chorizo,fresh,10,Meat,Fresh,Refrigerate,Standard,1,2,Days,,numeric_duration
+630,Chorizo,fresh,10,Meat,Fresh,Freeze,Standard,1,2,Months,,numeric_duration
+631,Chorizo,"smoked and processed, uncooked",12,Meat,Smoked or Processed,Refrigerate,Standard,1,1,Weeks,,numeric_duration
+631,Chorizo,"smoked and processed, uncooked",12,Meat,Smoked or Processed,Freeze,Standard,1,2,Months,,numeric_duration
+632,Chorizo,"smoked and processed, cooked",12,Meat,Smoked or Processed,Pantry,Standard,1,1,Years,,numeric_duration
+632,Chorizo,"smoked and processed, cooked",12,Meat,Smoked or Processed,Refrigerate,After Opening,1,1,Months,,numeric_duration
+632,Chorizo,"smoked and processed, cooked",12,Meat,Smoked or Processed,Freeze,Standard,6,6,Months,,numeric_duration
+633,Beets,pickled,23,Shelf Stable Foods,,Pantry,Standard,1,1,Years,,numeric_duration
+633,Beets,pickled,23,Shelf Stable Foods,,Refrigerate,After Opening,1,2,Months,,numeric_duration
+635,Cinnamon rolls,baked,3,Baked Goods,Baking and Cooking,Pantry,Standard,1,3,Days,,numeric_duration
+635,Cinnamon rolls,baked,3,Baked Goods,Baking and Cooking,Freeze,Standard,3,3,Months,,numeric_duration
+637,Bulgur,,9,"Grains, Beans & Pasta",,Pantry,Standard,6,12,Months,,numeric_duration
+638,Bratwurst,fresh,10,Meat,Fresh,Refrigerate,Standard,2,3,Days,,numeric_duration
+638,Bratwurst,fresh,10,Meat,Fresh,Freeze,Standard,2,3,Months,,numeric_duration
+639,Bratwurst,smoked and processed,12,Meat,Smoked or Processed,Refrigerate,Standard,5,7,Days,,numeric_duration
+639,Bratwurst,smoked and processed,12,Meat,Smoked or Processed,Freeze,Standard,2,3,Months,,numeric_duration
+640,Edamame,fresh,19,Produce,Fresh Vegetables,Refrigerate,Standard,4,5,Days,,numeric_duration
+641,Edamame,frozen,8,Food Purchased Frozen,,Refrigerate,After Thawing,1,1,Weeks,,numeric_duration
+641,Edamame,frozen,8,Food Purchased Frozen,,Freeze,DOP,2,2,Years,,numeric_duration
+642,Edamame,"salted, dry roasted, out of pod",23,Shelf Stable Foods,,Pantry,Standard,12,12,Months,,numeric_duration
+642,Edamame,"salted, dry roasted, out of pod",23,Shelf Stable Foods,,Refrigerate,Standard,6,6,Months,,numeric_duration
+643,Breadcrumbs,commercial,23,Shelf Stable Foods,,Pantry,Standard,6,6,Months,,numeric_duration
+644,Milk,shelf-stable,23,Shelf Stable Foods,,Pantry,DOP,6,12,Months,,numeric_duration
+644,Milk,shelf-stable,23,Shelf Stable Foods,,Refrigerate,After Opening,5,7,Days,,numeric_duration
+645,Salsa,"homemade, fresh",25,Deli & Prepared Foods,,Refrigerate,Standard,5,7,Days,,numeric_duration
+645,Salsa,"homemade, fresh",25,Deli & Prepared Foods,,Freeze,Standard,12,12,Months,,numeric_duration
+646,Salsa,"homemade, canned",6,"Condiments, Sauces & Canned Goods",,Pantry,Standard,9,12,Months,,numeric_duration
+647,Tomato Sauce,"homemade, canned",6,"Condiments, Sauces & Canned Goods",,Pantry,Standard,9,12,Months,,numeric_duration
+648,Barbecue Sauce,"homemade, canned",6,"Condiments, Sauces & Canned Goods",,Pantry,Standard,9,12,Months,,numeric_duration
+649,Ghee,,7,Dairy Products & Eggs,,Pantry,Standard,6,8,Months,,numeric_duration
+649,Ghee,,7,Dairy Products & Eggs,,Refrigerate,Standard,1,2,Years,,numeric_duration
+650,Corn syrup,,23,Shelf Stable Foods,,Pantry,Standard,3,3,Years,Keep tightly covered; refrigerate to extend storage life.,numeric_duration
+652,Instant breakfast drinks,bottled,23,Shelf Stable Foods,,Pantry,Standard,6,6,Months,,numeric_duration
+653,Pine nuts,,23,Shelf Stable Foods,,Pantry,Standard,2,3,Weeks,,numeric_duration
+653,Pine nuts,,23,Shelf Stable Foods,,Refrigerate,Standard,3,3,Months,,numeric_duration
+653,Pine nuts,,23,Shelf Stable Foods,,Freeze,Standard,9,9,Months,Store in a plastic bag within an airtight container.,numeric_duration
+654,Coconut flour,,3,Baked Goods,Baking and Cooking,Refrigerate,Standard,9,12,Months,Store in an airtight container.,numeric_duration
+654,Coconut flour,,3,Baked Goods,Baking and Cooking,Freeze,Standard,9,12,Months,,numeric_duration
+655,Pecans,chopped,23,Shelf Stable Foods,,Refrigerate,Standard,12,12,Months,,numeric_duration
+655,Pecans,chopped,23,Shelf Stable Foods,,Freeze,Standard,2,2,Years,,numeric_duration
+656,Polenta,shelf-stable,23,Shelf Stable Foods,,Refrigerate,After Opening,5,7,Days,,numeric_duration
+657,Polenta,frozen,8,Food Purchased Frozen,,Refrigerate,After Thawing,5,5,Days,,numeric_duration
+657,Polenta,frozen,8,Food Purchased Frozen,,Freeze,Standard,12,12,Months,,numeric_duration
+658,Cereal or granola bars,,23,Shelf Stable Foods,,Pantry,Standard,6,12,Months,,numeric_duration
+659,Milk,ultra-pasteurized,23,Shelf Stable Foods,,Refrigerate,Standard,1,3,Months,,numeric_duration
+659,Milk,ultra-pasteurized,23,Shelf Stable Foods,,Refrigerate,After Opening,7,10,Days,,numeric_duration
+660,Coconut water,,5,Beverages,,Pantry,DOP,12,12,Months,,numeric_duration
+660,Coconut water,,5,Beverages,,Refrigerate,After Opening,1,2,Days,,numeric_duration
+661,Celery root,,19,Produce,Fresh Vegetables,Refrigerate,Standard,1,1,Weeks,,numeric_duration
+662,Apple cider,fresh,5,Beverages,,Pantry,Standard,2,3,Days,,numeric_duration
+662,Apple cider,fresh,5,Beverages,,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+663,Yuzu juice,,5,Beverages,,Pantry,DOP,4,6,Months,,numeric_duration
+663,Yuzu juice,,5,Beverages,,Refrigerate,DOP,9,12,Months,,numeric_duration
+663,Yuzu juice,,5,Beverages,,Refrigerate,After Opening,3,4,Months,,numeric_duration
+663,Yuzu juice,,5,Beverages,,Freeze,Standard,1,2,Years,,numeric_duration
+664,Yuzu,"fruit, fresh",5,Beverages,,Refrigerate,Standard,5,7,Days,Store fresh yuzu wrapped in plastic in your refrigerator.,numeric_duration
+665,Pastrami,,12,Meat,Smoked or Processed,Refrigerate,Standard,40,40,Days,,numeric_duration
+666,Kugel,commercial,8,Food Purchased Frozen,,Freeze,Standard,1,1,Years,,numeric_duration
+667,Kugel,homemade,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration
+667,Kugel,homemade,25,Deli & Prepared Foods,,Freeze,Standard,1,1,Months,,numeric_duration
+668,Avocado Oil,,23,Shelf Stable Foods,,Pantry,DOP,2,2,Years,,numeric_duration
+668,Avocado Oil,,23,Shelf Stable Foods,,Pantry,After Opening,6,6,Months,,numeric_duration
+669,Balsamic vinegar,,6,"Condiments, Sauces & Canned Goods",,Pantry,DOP,3,5,Years,,numeric_duration
+669,Balsamic vinegar,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,18,18,Months,,numeric_duration
+670,Aioli,homemade,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,3,4,Days,,numeric_duration
+671,Salad dressing,homemade,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,2,2,Weeks,,numeric_duration
+673,Anchovies,canned,6,"Condiments, Sauces & Canned Goods",,Pantry,Standard,5,5,Years,,numeric_duration
+673,Anchovies,canned,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration
+673,Anchovies,canned,6,"Condiments, Sauces & Canned Goods",,Freeze,Standard,2,2,Months,Remove from can before freezing.,numeric_duration
+674,Radicchio,,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Weeks,,numeric_duration
+675,Prosciutto,,12,Meat,Smoked or Processed,Refrigerate,Standard,2,3,Months,,numeric_duration
+675,Prosciutto,,12,Meat,Smoked or Processed,Freeze,Standard,1,1,Months,,numeric_duration
+676,Ham,"uncured, fresh, cooked",12,Meat,Smoked or Processed,Refrigerate,Standard,3,4,Days,,numeric_duration
+676,Ham,"uncured, fresh, cooked",12,Meat,Smoked or Processed,Freeze,Standard,3,4,Months,,numeric_duration
+677,Ham,"uncured, fresh, uncooked",10,Meat,Fresh,Refrigerate,Standard,3,5,Days,,numeric_duration
+677,Ham,"uncured, fresh, uncooked",10,Meat,Fresh,Freeze,Standard,6,6,Months,,numeric_duration
+678,Arugula,,19,Produce,Fresh Vegetables,Refrigerate,Standard,3,7,Days,,numeric_duration
+679,Mung bean,sprouts,9,"Grains, Beans & Pasta",,Refrigerate,Standard,4,6,Weeks,Never refrigerate wet sprouts. Transfer to a plastic bag or use a glass or plastic container.,numeric_duration
+680,Mung bean,"dry, food-grade bags",9,"Grains, Beans & Pasta",,Pantry,Standard,1,1,Years,Keep the beans in an airtight container as it’s imperative that they remain dry.,numeric_duration
+680,Mung bean,"dry, food-grade bags",9,"Grains, Beans & Pasta",,Refrigerate,Standard,1,1,Years,,numeric_duration
+680,Mung bean,"dry, food-grade bags",9,"Grains, Beans & Pasta",,Freeze,Standard,1,1,Years,,numeric_duration
+681,Mung bean,"dry, vacuum-sealed",9,"Grains, Beans & Pasta",,Pantry,Standard,8,10,Years,,numeric_duration
+682,Croutons,,23,Shelf Stable Foods,,Pantry,Standard,5,6,Months,,numeric_duration
+682,Croutons,,23,Shelf Stable Foods,,Refrigerate,Standard,5,6,Months,,numeric_duration
+682,Croutons,,23,Shelf Stable Foods,,Freeze,Standard,11,12,Months,,numeric_duration
+683,Bacon,uncured,12,Meat,Smoked or Processed,Refrigerate,Standard,4,7,Days,,numeric_duration
+683,Bacon,uncured,12,Meat,Smoked or Processed,Freeze,Standard,3,4,Weeks,,numeric_duration
+684,Mustard,"dried, ground",23,Shelf Stable Foods,,Pantry,Standard,6,6,Months,,numeric_duration
+684,Mustard,"dried, ground",23,Shelf Stable Foods,,Freeze,Standard,1,2,Years,,numeric_duration

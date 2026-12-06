@@ -1,0 +1,23 @@
+﻿conditional_candidate_rank,candidate_rank,recipe_id,recipe_name,category,country,distinct_short_duration_ingredients,matched_ingredient_occurrences,matched_ingredient_names,matched_foodkeeper_product_ids,equipment_feasibility
+1,12,53373,Air Fryer Egg Rolls,Side,China,2,2,ginger; ground pork,286; 73,hot_plate_alternative
+2,26,52951,General Tsos Chicken,Chicken,China,2,2,chicken stock; ginger,286; 486,conditional_hot_plate
+3,68,52855,Banana Pancakes,Dessert,United States,1,1,raspberries,482,conditional_hot_plate
+4,83,52979,Bitterballen (Dutch meatballs),Beef,Netherlands,1,1,parsley,611,conditional_hot_plate
+5,99,52831,Chicken Karaage,Chicken,Japan,1,1,ginger,286,conditional_hot_plate
+6,102,53459,Chicken and Potato Roti,Chicken,Barbados,1,1,parsley,611,conditional_hot_plate
+7,111,53153,Churros,Dessert,Spain,1,1,bread,574,conditional_hot_plate
+8,122,53419,Crispy fried fish with ginger and fermented soybeans (trey chien chuon),Seafood,Cambodia,1,1,ginger,286,conditional_hot_plate
+9,123,53058,Croatian Bean Stew,Beef,Croatia,1,1,parsley,611,hot_plate_alternative
+10,135,52895,English Breakfast,Breakfast,United Kingdom,1,1,bread,574,conditional_hot_plate
+11,149,53178,Fried calamari,Seafood,Spain,1,1,squid,152,conditional_hot_plate
+12,152,52896,Full English Breakfast,Breakfast,United Kingdom,1,1,bread,574,conditional_hot_plate
+13,157,53274,Griddled aubergines with sesame dressing,Vegetarian,Turkey,1,1,parsley,611,hot_plate_alternative
+14,187,53223,Mutabbaq,Miscellaneous,Saudi Arabia,1,1,ginger,286,conditional_hot_plate
+15,189,53051,Nasi lemak,Seafood,Malaysia,1,1,ginger,286,conditional_hot_plate
+16,194,53417,Pa Amb Tomaquet (Bread with Tomato),Vegetarian,Andorra,1,1,bread,574,toaster_alternative
+17,206,53044,Portuguese barbecued pork (Febras assadas),Pork,Portugal,1,1,white wine,463,conditional_hot_plate
+18,212,53108,Quick salt & pepper squid,Seafood,Australia,1,1,squid,152,hot_plate_alternative
+19,216,53204,Red curry chicken kebabs,Chicken,Thailand,1,1,thai red curry paste,560,hot_plate_alternative
+20,223,53233,Salt & pepper squid,Seafood,Vietnam,1,1,squid,152,conditional_hot_plate
+21,246,52935,Steak Diane,Beef,France,1,1,parsley,611,conditional_hot_plate
+22,284,52948,Wontons,Pork,China,1,1,ginger,286,conditional_hot_plate

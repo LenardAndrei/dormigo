@@ -1,0 +1,86 @@
+DORMIGO DATA SCIENCE
+CONSOLIDATED DATA QUALITY REPORT
+=======================================================
+
+THEMEALDB
+-------------------------------------------------------
+
+File: recipes.csv
+Total records: 790
+Missing values: None
+
+File: ingredients.csv
+Total records: 946
+Missing values: None
+
+File: recipe_ingredient.csv
+Total records: 8152
+Missing values:
+  measurement: 30
+
+FOODKEEPER
+-------------------------------------------------------
+
+File: foods.csv
+Total records: 661
+Missing values:
+  subtitle: 263
+  keywords: 1
+
+File: food_categories.csv
+Total records: 25
+Missing values:
+  subcategory_name: 9
+
+File: shelf_life.csv
+Total records: 1412
+Missing values:
+  min_duration: 190
+  max_duration: 192
+  duration_unit: 65
+  storage_tips: 1222
+
+File: cooking_tips.csv
+Total records: 93
+Missing values:
+  tips: 39
+  safe_minimum_temperature: 11
+  rest_time: 50
+  rest_time_metric: 50
+
+File: cooking_methods.csv
+Total records: 89
+Missing values:
+  measure_from: 14
+  measure_to: 14
+  size_metric: 14
+  cooking_temperature: 28
+  timing_from: 1
+  timing_to: 1
+  timing_metric: 1
+  timing_per: 48
+
+THEMEALDB VALIDATION
+-------------------------------------------------------
+Invalid recipe references: 0
+Invalid ingredient references: 0
+Repeated recipe-ingredient groups: 279
+Exact duplicate groups: 51
+Groups with different measurements: 228
+
+FOODKEEPER VALIDATION
+-------------------------------------------------------
+Invalid category references: 0
+Unmatched shelf-life references: 0
+Unmatched cooking tip references: 2
+Unmatched cooking method references: 1
+
+NOTES
+-------------------------------------------------------
+1. Missing source values were preserved as blank.
+2. Special FoodKeeper duration values were preserved.
+3. Three unmatched cooking references were retained.
+4. Repeated TheMealDB ingredient entries were preserved.
+5. Raw source files were not modified.
+
+END OF REPORT

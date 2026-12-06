@@ -1,0 +1,155 @@
+﻿dorm_candidate_rank,candidate_rank,recipe_id,recipe_name,category,country,distinct_short_duration_ingredients,matched_ingredient_occurrences,matched_ingredient_names,matched_foodkeeper_product_ids,equipment_feasibility
+1,2,53161,Chicken & chorizo rice pot,Chicken,Spain,3,3,chicken stock; parsley; white wine,463; 486; 611,hot_plate_candidate
+2,4,52832,Coq au vin,Chicken,France,3,3,chicken stock; parsley; red wine,462; 486; 611,hot_plate_candidate
+3,5,53188,Fašírky,Pork,Slovakia,3,3,bread; ground pork; parsley,574; 611; 73,hot_plate_candidate
+4,7,53152,"Pan-fried hake, white bean & chorizo broth",Seafood,Spain,3,3,bread; chicken stock; parsley,486; 574; 611,hot_plate_candidate
+5,8,53183,"Spanish meatballs with clams, chorizo & squid",Miscellaneous,Spain,3,3,parsley; squid; white wine,152; 463; 611,hot_plate_candidate
+6,9,52889,Summer Pudding,Dessert,United Kingdom,3,3,bread; raspberries; strawberries,481; 482; 574,hot_plate_candidate
+7,10,53205,Thai prawn curry,Seafood,Thailand,3,3,coconut cream; ginger; thai red curry paste,286; 560; 601,hot_plate_candidate
+8,11,53444,Tirolean Dumplings,Pork,Austria,2,3,bread; parsley,574; 611,hot_plate_candidate
+9,13,53147,Arroz con gambas y calamar,Seafood,Spain,2,2,squid; white wine,152; 463,hot_plate_candidate
+10,16,52796,Chicken Alfredo Primavera,Chicken,Italy,2,2,parsley; white wine,463; 611,hot_plate_candidate
+11,17,52850,Chicken Couscous,Chicken,Morocco,2,2,chicken stock; ginger,286; 486,hot_plate_candidate
+12,18,52818,Chicken Fajita Mac and Cheese,Chicken,United States,2,2,chicken stock; parsley,486; 611,hot_plate_candidate
+13,21,52839,Chilli prawn linguine,Pasta,Italy,2,2,bread; cherry tomatoes,574; 600,hot_plate_candidate
+14,22,53431,"Corn on the cob with lime, green chilli and coconut butter",Side,Antigua and Barbuda,2,2,corn on the cob; parsley,282; 611,hot_plate_candidate
+15,23,53530,Creamy Mustard Chicken,Chicken,Colombia,2,2,chicken stock; parsley,486; 611,hot_plate_candidate
+16,28,53445,Kaspressknödel - Cheese Dumplings,Vegetarian,Austria,2,2,bread; parsley,574; 611,hot_plate_candidate
+17,29,52843,Lamb Tagine,Lamb,Morocco,2,2,ginger; parsley,286; 611,hot_plate_candidate
+18,32,53151,Paella,Seafood,Spain,2,2,parsley; squid,152; 611,hot_plate_candidate
+19,34,53297,Pomegranate salad,Vegetarian,Poland,2,2,cherry tomatoes; pomegranate,269; 600,no_cooking_required
+20,40,53234,Salmon noodle soup,Seafood,Vietnam,2,2,chicken stock; thai red curry paste,486; 560,hot_plate_candidate
+21,41,53498,Samlar Kari – Khmer Red Curry,Chicken,Cambodia,2,2,chicken stock; ginger,286; 486,hot_plate_candidate
+22,42,53374,Sichuan Eggplant,Vegetarian,China,2,2,chicken stock; ginger,286; 486,hot_plate_candidate
+23,43,53484,Simple heart of palm & tomato salad,Starter,Brazil,2,2,cherry tomatoes; parsley,600; 611,no_cooking_required
+24,44,52964,Smoked Haddock Kedgeree,Breakfast,India,2,2,chicken stock; parsley,486; 611,hot_plate_candidate
+25,47,53102,"Squid, chickpea & chorizo salad",Seafood,Australia,2,2,parsley; squid,152; 611,hot_plate_candidate
+26,48,52817,"Stovetop Eggplant With Harissa, Chickpeas, and Cumin Yogurt",Vegetarian,United States,2,2,cherry tomatoes; parsley,600; 611,hot_plate_candidate
+27,51,53208,Thai coconut & veg broth,Vegetarian,Thailand,2,2,cherry tomatoes; thai red curry paste,560; 600,hot_plate_candidate
+28,53,53213,Thai-style fish broth with greens,Seafood,Thailand,2,2,chicken stock; thai red curry paste,486; 560,hot_plate_candidate
+29,55,53458,Breadfruit in Butter Sauce,Side,Barbados,1,2,parsley,611,hot_plate_candidate
+30,56,53454,Breadfruit in Butter Sauce Recipe,Dessert,Barbados,1,2,parsley,611,hot_plate_candidate
+31,57,53126,Brun Lapskaus (Norwegian Beef Vegetable Stew),Beef,Norway,1,2,parsley,611,hot_plate_candidate
+32,58,53042,Portuguese prego with green piri-piri,Beef,Portugal,1,2,parsley,611,hot_plate_candidate
+33,60,53281,Algerian Kefta (Meatballs),Beef,Algeria,1,1,parsley,611,hot_plate_candidate
+34,61,53495,Amok Trey – Cambodian Fish Curry,Seafood,Cambodia,1,1,chicken stock,486,hot_plate_candidate
+35,66,53421,BEEF LOK LAK (Lok Lak Sach Ko),Beef,Cambodia,1,1,white wine,463,hot_plate_candidate
+36,72,52952,Beef Lo Mein,Beef,China,1,1,ginger,286,hot_plate_candidate
+37,74,53366,Beef and Broccoli Stir-Fry,Beef,China,1,1,chicken stock,486,hot_plate_candidate
+38,76,53238,Beef pho,Beef,Vietnam,1,1,ginger,286,hot_plate_candidate
+39,77,52834,Beef stroganoff,Beef,Russia,1,1,parsley,611,hot_plate_candidate
+40,79,53463,Belgian Meatballs in Liège Syrup Sauce,Beef,Belgium,1,1,parsley,611,hot_plate_candidate
+41,80,53468,Belgian Stoemp,Pork,Belgium,1,1,parsley,611,hot_plate_candidate
+42,82,53300,Bigos (Polish hunter's stew),Beef,Poland,1,1,red wine,462,hot_plate_candidate
+43,88,53533,Breaded Steak Recipe (Lomo de Res Apanado),Beef,Colombia,1,1,parsley,611,hot_plate_candidate
+44,89,52965,Breakfast Potatoes,Breakfast,Canada,1,1,parsley,611,hot_plate_candidate
+45,90,53492,Bulgarian Green Salad,Side,Bulgaria,1,1,parsley,611,no_cooking_required
+46,91,53488,Cabbage with Ground Beef,Beef,Bulgaria,1,1,parsley,611,hot_plate_candidate
+47,92,52939,Callaloo Jamaican Style,Miscellaneous,Jamaica,1,1,kale,423,hot_plate_candidate
+48,94,53510,Cayman-Style Lobster,Seafood,Cayman Islands,1,1,chicken stock,486,hot_plate_candidate
+49,95,53055,Cevapi Sausages,Beef,Croatia,1,1,parsley,611,hot_plate_candidate
+50,98,52956,Chicken Congee,Chicken,China,1,1,ginger,286,hot_plate_candidate
+51,100,52920,Chicken Marengo,Chicken,France,1,1,parsley,611,hot_plate_candidate
+52,101,53549,Chicken Salad With Mushrooms and Bacon,Chicken,Denmark,1,1,parsley,611,hot_plate_candidate
+53,103,53531,Chicken in Orange Sauce Recipe (Pollo a la Naranja),Chicken,Colombia,1,1,chicken stock,486,hot_plate_candidate
+54,106,53063,Chivito uruguayo,Beef,Uruguay,1,1,bread,574,hot_plate_candidate
+55,108,53168,Chorizo & chickpea soup,Pork,Spain,1,1,chicken stock,486,hot_plate_candidate
+56,109,53157,Chorizo & soft-boiled egg salad,Pork,Spain,1,1,parsley,611,hot_plate_candidate
+57,110,53159,"Chorizo, potato & cheese omelette",Pork,Spain,1,1,parsley,611,hot_plate_candidate
+58,112,52840,Clam chowder,Starter,United States,1,1,parsley,611,hot_plate_candidate
+59,113,53154,"Clam, chorizo & white bean stew",Seafood,Spain,1,1,parsley,611,hot_plate_candidate
+60,114,53555,Classic Potato Salad,Side,Denmark,1,1,asparagus,271,hot_plate_candidate
+61,116,53446,Clear Soup with Semolina Dumplings,Miscellaneous,Austria,1,1,parsley,611,hot_plate_candidate
+62,117,53037,Coddled pork with cider,Pork,Ireland,1,1,chicken stock,486,hot_plate_candidate
+63,118,53096,Corned Beef Hash,Beef,United Kingdom,1,1,corned beef,81,hot_plate_candidate
+64,119,53350,Corned Beef and Cabbage – Jamaican Style,Beef,Jamaica,1,1,corned beef,81,hot_plate_candidate
+65,120,53490,Cottage Cheese And Feta Stuffed Peppers,Vegetarian,Bulgaria,1,1,parsley,611,no_cooking_required
+66,126,52785,Dal fry,Vegetarian,India,1,1,ginger,286,hot_plate_candidate
+67,127,53411,Dolma Japrak Stuffed Vine Leaves,Side,Albania,1,1,parsley,611,hot_plate_candidate
+68,131,53486,Easy White Bean Soup,Vegetarian,Bulgaria,1,1,parsley,611,hot_plate_candidate
+69,133,52955,Egg Drop Soup,Vegetarian,China,1,1,chicken stock,486,hot_plate_candidate
+70,134,53073,Eggplant Adobo,Vegetarian,Philippines,1,1,ground pork,73,hot_plate_candidate
+71,136,52944,Escovitch Fish,Seafood,Jamaica,1,1,ginger,286,hot_plate_candidate
+72,139,53266,Falafel,Vegetarian,Turkey,1,1,parsley,611,hot_plate_candidate
+73,140,53064,Fettuccine Alfredo,Pasta,Italy,1,1,parsley,611,hot_plate_candidate
+74,141,52835,Fettucine alfredo,Pasta,Italy,1,1,parsley,611,hot_plate_candidate
+75,142,53342,Figgy Duff,Dessert,Canada,1,1,ginger,286,hot_plate_candidate
+76,143,52918,Fish Stew with Rouille,Seafood,France,1,1,bread,574,hot_plate_candidate
+77,144,53043,Fish fofos,Seafood,Portugal,1,1,ginger,286,hot_plate_candidate
+78,146,53464,Flemish Hutsepot,Pork,Belgium,1,1,chicken stock,486,hot_plate_candidate
+79,147,52915,French Omelette,Miscellaneous,France,1,1,parsley,611,hot_plate_candidate
+80,150,53465,Frog Legs Recipe in Garlic Butter,Miscellaneous,Belgium,1,1,parsley,611,hot_plate_candidate
+81,151,53025,Ful Medames,Vegetarian,Egypt,1,1,parsley,611,hot_plate_candidate
+82,153,53144,Gambas al ajillo,Seafood,Spain,1,1,parsley,611,hot_plate_candidate
+83,154,52764,Garides Saganaki,Seafood,Greece,1,1,white wine,463,hot_plate_candidate
+84,155,53180,Garlicky prawns with sherry,Seafood,Spain,1,1,parsley,611,hot_plate_candidate
+85,158,52829,Grilled Mac and Cheese Sandwich,Pasta,United States,1,1,bread,574,hot_plate_candidate
+86,162,52954,Hot and Sour Soup,Pork,China,1,1,chicken stock,486,hot_plate_candidate
+87,165,52820,Katsu Chicken curry,Chicken,Japan,1,1,chicken stock,486,hot_plate_candidate
+88,166,52887,Kedgeree,Seafood,United Kingdom,1,1,parsley,611,hot_plate_candidate
+89,167,52974,Keleya Zaara,Lamb,Tunisia,1,1,parsley,611,hot_plate_candidate
+90,168,52868,Kidney Bean Curry,Vegetarian,India,1,1,ginger,286,hot_plate_candidate
+91,169,52946,Kung Po Prawns,Seafood,China,1,1,ginger,286,hot_plate_candidate
+92,170,52821,Laksa King Prawn Noodles,Seafood,Malaysia,1,1,thai red curry paste,560,hot_plate_candidate
+93,171,53083,Lamb Pilaf (Plov),Lamb,Russia,1,1,parsley,611,hot_plate_candidate
+94,173,52782,Lamb tomato and sweet spices,Lamb,Morocco,1,1,ginger,286,hot_plate_candidate
+95,176,52987,Lasagna Sandwiches,Pasta,United States,1,1,bread,574,hot_plate_candidate
+96,179,53467,Liegeoise Salad,Vegetarian,Belgium,1,1,parsley,611,hot_plate_candidate
+97,180,52947,Ma Po Tofu,Beef,China,1,1,ginger,286,hot_plate_candidate
+98,182,52865,Matar Paneer,Vegetarian,India,1,1,ginger,286,hot_plate_candidate
+99,183,53086,Migas,Miscellaneous,Spain,1,1,bread,574,hot_plate_candidate
+100,184,53135,Milanesa,Beef,Argentina,1,1,parsley,611,hot_plate_candidate
+101,186,53059,Mushroom soup with buckwheat,Side,Croatia,1,1,parsley,611,hot_plate_candidate
+102,188,53377,Napa Cabbage with Dried Shrimp,Seafood,China,1,1,ginger,286,hot_plate_candidate
+103,190,53245,Noodle bowl salad,Seafood,Vietnam,1,1,ginger,286,kettle_candidate
+104,192,53331,Oatmeal pancakes,Breakfast,Venezuela,1,1,strawberries,481,hot_plate_candidate
+105,195,52854,Pancakes,Dessert,United States,1,1,raspberries,482,hot_plate_candidate
+106,196,53573,Papaya salad,Vegetarian,Dominica,1,1,cherry tomatoes,600,no_cooking_required
+107,202,53160,Pisto con huevos,Vegetarian,Spain,1,1,parsley,611,hot_plate_candidate
+108,204,53306,Pork rib bortsch,Pork,Poland,1,1,parsley,611,hot_plate_candidate
+109,205,53521,Porotos Granados (Chilean Bean Stew),Miscellaneous,Chile,1,1,chicken stock,486,hot_plate_candidate
+110,207,53045,Portuguese fish stew (Caldeirada de peixe),Seafood,Portugal,1,1,squid,152,hot_plate_candidate
+111,209,53499,Prahok Ktis – Pork and Coconut Dip,Pork,Cambodia,1,1,ground pork,73,hot_plate_candidate
+112,210,53200,Prawn stir-fry,Seafood,Thailand,1,1,ginger,286,hot_plate_candidate
+113,218,52783,Rigatoni with fennel sausage sauce,Lamb,Italy,1,1,red wine,462,hot_plate_candidate
+114,222,53020,Rosol (Polish Chicken Soup),Chicken,Poland,1,1,parsley,611,hot_plate_candidate
+115,224,53511,Salt Beef and Beans,Beef,Cayman Islands,1,1,corned beef,81,hot_plate_candidate
+116,225,53171,Salt cod tortilla,Seafood,Spain,1,1,parsley,611,hot_plate_candidate
+117,226,53503,Samlar Machu Kreung – Cambodian Sour Stew,Chicken,Cambodia,1,1,cherry tomatoes,600,hot_plate_candidate
+118,227,53247,"Sea bass with sizzled ginger, chilli & spring onions",Seafood,Vietnam,1,1,ginger,286,hot_plate_candidate
+119,228,52836,Seafood fideuà,Seafood,Spain,1,1,parsley,611,hot_plate_candidate
+120,229,53054,Seri muka kuih,Dessert,Malaysia,1,1,coconut cream,601,hot_plate_candidate
+121,230,52963,Shakshuka,Vegetarian,Egypt,1,1,cherry tomatoes,600,hot_plate_candidate
+122,231,53491,Shopska Salad,Vegetarian,Bulgaria,1,1,parsley,611,no_cooking_required
+123,232,52953,Shrimp Chow Fun,Seafood,China,1,1,ginger,286,hot_plate_candidate
+124,233,53375,Shrimp With Snow Peas,Seafood,China,1,1,chicken stock,486,hot_plate_candidate
+125,238,53177,Spaghetti with Spanish flavours,Pork,Spain,1,1,parsley,611,hot_plate_candidate
+126,239,52872,Spanish Tortilla,Vegetarian,Spain,1,1,parsley,611,hot_plate_candidate
+127,240,53181,Spanish beans with chicken & chorizo,Chicken,Spain,1,1,parsley,611,hot_plate_candidate
+128,241,53182,Spanish seafood rice,Seafood,Spain,1,1,parsley,611,hot_plate_candidate
+129,242,53142,Spiced tortilla,Vegetarian,Spain,1,1,cherry tomatoes,600,hot_plate_candidate
+130,243,53209,Spicy Thai prawn noodles,Seafood,Thailand,1,1,ginger,286,hot_plate_candidate
+131,245,52980,Stamppot,Pork,Netherlands,1,1,kale,423,hot_plate_candidate
+132,249,53435,Stuffed Grape Leaves,Side,Armenia,1,1,chicken stock,486,hot_plate_candidate
+133,251,53113,Sukuma Wiki,Vegetarian,Kenya,1,1,kale,423,hot_plate_candidate
+134,252,53376,Sweet and Sour Chicken,Chicken,China,1,1,ginger,286,hot_plate_candidate
+135,253,53095,Syrian Rice with Meat,Miscellaneous,Syria,1,1,chicken stock,486,hot_plate_candidate
+136,254,52950,Szechuan Beef,Beef,China,1,1,ginger,286,hot_plate_candidate
+137,255,53447,Tafelspitz,Beef,Austria,1,1,parsley,611,hot_plate_candidate
+138,256,52869,Tahini Lentils,Vegetarian,Morocco,1,1,kale,423,hot_plate_candidate
+139,260,53206,Thai chicken cakes with sweet chilli sauce,Chicken,Thailand,1,1,ginger,286,hot_plate_candidate
+140,263,53197,Thai pork & peanut curry,Pork,Thailand,1,1,thai red curry paste,560,hot_plate_candidate
+141,264,53203,Thai rice noodle salad,Vegetarian,Thailand,1,1,ginger,286,hot_plate_candidate
+142,265,53202,Thai-style steamed fish,Seafood,Thailand,1,1,ginger,286,hot_plate_candidate
+143,267,53207,Tom kha gai,Chicken,Thailand,1,1,chicken stock,486,hot_plate_candidate
+144,268,53196,Tom yum (hot & sour) soup with prawns,Seafood,Thailand,1,1,chicken stock,486,hot_plate_candidate
+145,269,53165,Torrijas with sherry,Breakfast,Spain,1,1,bread,574,hot_plate_candidate
+146,270,53057,Traditional Croatian Goulash,Beef,Croatia,1,1,red wine,462,hot_plate_candidate
+147,271,53416,"Trinxat (Potato, Cabbage and Bacon Hash)",Pork,Andorra,1,1,parsley,611,hot_plate_candidate
+148,272,52972,Tunisian Lamb Soup,Lamb,Tunisia,1,1,chicken stock,486,hot_plate_candidate
+149,275,53252,Turkish rice (vermicelli rice),Miscellaneous,Turkey,1,1,chicken stock,486,hot_plate_candidate
+150,278,53222,Vegetarian Shakshuka,Vegetarian,Saudi Arabia,1,1,parsley,611,hot_plate_candidate
+151,279,52838,Venetian Duck Ragu,Pasta,Italy,1,1,red wine,462,hot_plate_candidate
+152,280,53228,Vietnamese caramel trout,Seafood,Vietnam,1,1,ginger,286,hot_plate_candidate
+153,282,53236,Vietnamese-style veggie hotpot,Vegetarian,Vietnam,1,1,ginger,286,hot_plate_candidate
+154,285,53566,plantain rolls,Side,Dominica,1,1,parsley,611,hot_plate_candidate

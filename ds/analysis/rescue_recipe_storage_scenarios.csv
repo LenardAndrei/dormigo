@@ -1,0 +1,409 @@
+﻿recipe_id,recipe_name,ingredient_id,ingredient_name,product_id,guidance_food_name,storage_method,storage_condition,min_duration,max_duration,duration_unit,urgency_band,subtitle,category_id,category_name,subcategory_name,storage_tips,shelf_life_classification,max_duration_days_equivalent
+53483,Acaraje black-eyed pea fritters with shrimp filling,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53373,Air Fryer Egg Rolls,ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+53373,Air Fryer Egg Rolls,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53281,Algerian Kefta (Meatballs),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53495,Amok Trey – Cambodian Fish Curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53495,Amok Trey – Cambodian Fish Curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53156,Arroz al horno (baked rice),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53156,Arroz al horno (baked rice),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53147,Arroz con gambas y calamar,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53147,Arroz con gambas y calamar,ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+53278,Aubergine & hummus grills,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53278,Aubergine & hummus grills,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53278,Aubergine & hummus grills,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53267,Aubergine couscous salad,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53050,Ayam Percik,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53094,Baba Ghanoush,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52959,Baked salmon with fennel & tomatoes,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52959,Baked salmon with fennel & tomatoes,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52855,Banana Pancakes,ING0232,raspberries,482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53242,Barbecue pork buns,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52995,BBQ Pork Sloppy Joes,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53366,Beef and Broccoli Stir-Fry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53366,Beef and Broccoli Stir-Fry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52874,Beef and Mustard Pie,ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52904,Beef Bourguignon,ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52873,Beef Dumpling Stew,ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52873,Beef Dumpling Stew,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53317,Beef Empanadas,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52952,Beef Lo Mein,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53421,BEEF LOK LAK (Lok Lak Sach Ko),ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53238,Beef pho,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53053,Beef Rendang,ING0309,coconut cream,601,Coconut cream,Refrigerate,After Opening,4,4,Days,over_3_to_7_days,canned,23,Shelf Stable Foods,,,numeric_duration,4.0
+52834,Beef stroganoff,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53313,Beetroot latkes,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53463,Belgian Meatballs in Liège Syrup Sauce,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53468,Belgian Stoemp,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53018,Bigos (Hunters Stew),ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53300,Bigos (Polish hunter's stew),ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52979,Bitterballen (Dutch meatballs),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53546,Black Bean soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53546,Black Bean soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53036,Boxty Breakfast,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52792,Bread and Butter Pudding,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53076,Bread omelette,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53533,Breaded Steak Recipe (Lomo de Res Apanado),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53458,Breadfruit in Butter Sauce,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53458,Breadfruit in Butter Sauce,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53454,Breadfruit in Butter Sauce Recipe,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53454,Breadfruit in Butter Sauce Recipe,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52965,Breakfast Potatoes,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53126,Brun Lapskaus (Norwegian Beef Vegetable Stew),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53126,Brun Lapskaus (Norwegian Beef Vegetable Stew),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53492,Bulgarian Green Salad,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53488,Cabbage with Ground Beef,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52939,Callaloo Jamaican Style,ING0398,kale,423,Kale,Refrigerate,DOP,3,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53576,Carrot and Bean Fritters,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53510,Cayman-Style Lobster,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53510,Cayman-Style Lobster,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53055,Cevapi Sausages,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53290,Cheese Borek,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53161,Chicken & chorizo rice pot,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53161,Chicken & chorizo rice pot,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53161,Chicken & chorizo rice pot,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53161,Chicken & chorizo rice pot,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52796,Chicken Alfredo Primavera,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52796,Chicken Alfredo Primavera,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53459,Chicken and Potato Roti,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52934,Chicken Basquaise,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52934,Chicken Basquaise,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52956,Chicken Congee,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52850,Chicken Couscous,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52850,Chicken Couscous,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52850,Chicken Couscous,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52818,Chicken Fajita Mac and Cheese,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52818,Chicken Fajita Mac and Cheese,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52818,Chicken Fajita Mac and Cheese,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52875,Chicken Ham and Leek Pie,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52875,Chicken Ham and Leek Pie,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52875,Chicken Ham and Leek Pie,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53531,Chicken in Orange Sauce Recipe (Pollo a la Naranja),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53531,Chicken in Orange Sauce Recipe (Pollo a la Naranja),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52831,Chicken Karaage,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52920,Chicken Marengo,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52879,Chicken Parmentier,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52879,Chicken Parmentier,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52879,Chicken Parmentier,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52879,Chicken Parmentier,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53549,Chicken Salad With Mushrooms and Bacon,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53186,"Chicken with saffron, raisins & pine nuts",ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53186,"Chicken with saffron, raisins & pine nuts",ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53186,"Chicken with saffron, raisins & pine nuts",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53514,Chilean Empanada,ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+53265,Chilli ginger lamb chops,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52839,Chilli prawn linguine,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52839,Chilli prawn linguine,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53063,Chivito uruguayo,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+52860,Chocolate Raspberry Brownies,ING0232,raspberries,482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53168,Chorizo & chickpea soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53168,Chorizo & chickpea soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53157,Chorizo & soft-boiled egg salad,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53159,"Chorizo, potato & cheese omelette",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53153,Churros,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+52840,Clam chowder,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53154,"Clam, chorizo & white bean stew",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53555,Classic Potato Salad,ING0510,asparagus,271,Asparagus,Refrigerate,DOP,3,4,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,4.0
+53343,Classic Tourtière,ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+53446,Clear Soup with Semolina Dumplings,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53037,Coddled pork with cider,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53037,Coddled pork with cider,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52832,Coq au vin,ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52832,Coq au vin,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52832,Coq au vin,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52832,Coq au vin,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53431,"Corn on the cob with lime, green chilli and coconut butter",ING0520,corn on the cob,282,Corn on the cob,Refrigerate,DOP,1,2,Days,over_1_to_3_days,,19,Produce,Fresh Vegetables,,numeric_duration,2.0
+53431,"Corn on the cob with lime, green chilli and coconut butter",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53350,Corned Beef and Cabbage – Jamaican Style,ING0522,corned beef,81,Corned beef,Refrigerate,DOP,5,7,Days,over_3_to_7_days,in pouch with pickling juices,12,Meat,Smoked or Processed,,numeric_duration,7.0
+53096,Corned Beef Hash,ING0522,corned beef,81,Corned beef,Refrigerate,DOP,5,7,Days,over_3_to_7_days,in pouch with pickling juices,12,Meat,Smoked or Processed,,numeric_duration,7.0
+53490,Cottage Cheese And Feta Stuffed Peppers,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53532,Creamy Corn Soup Recipe,ING0520,corn on the cob,282,Corn on the cob,Refrigerate,DOP,1,2,Days,over_1_to_3_days,,19,Produce,Fresh Vegetables,,numeric_duration,2.0
+53530,Creamy Mustard Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53530,Creamy Mustard Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53530,Creamy Mustard Chicken,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53419,Crispy fried fish with ginger and fermented soybeans (trey chien chuon),ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52999,Crispy Sausages and Greens,ING0398,kale,423,Kale,Refrigerate,DOP,3,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52999,Crispy Sausages and Greens,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52999,Crispy Sausages and Greens,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53058,Croatian Bean Stew,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53056,Croatian lamb peka,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52830,Crock Pot Chicken Baked Tacos,ING0536,refried beans,499,Refried beans,Refrigerate,After Opening,2,3,Days,over_1_to_3_days,,9,"Grains, Beans & Pasta",,,numeric_duration,3.0
+52785,Dal fry,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53411,Dolma Japrak Stuffed Vine Leaves,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52907,Duck Confit,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53387,Dutch Spiced Breakfast Cake (Ontbijtkoek),ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53143,Easy Spanish chicken,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53486,Easy White Bean Soup,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52888,Eccles Cakes,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52955,Egg Drop Soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52955,Egg Drop Soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53073,Eggplant Adobo,ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+52895,English Breakfast,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+52944,Escovitch Fish,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52791,Eton Mess,ING0579,strawberries,481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53254,Ezme,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53266,Falafel,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53188,Fašírky,ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+53188,Fašírky,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53188,Fašírky,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53064,Fettuccine Alfredo,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52835,Fettucine alfredo,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53342,Figgy Duff,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53043,Fish fofos,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52802,Fish pie,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52918,Fish Stew with Rouille,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53464,Flemish Hutsepot,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53464,Flemish Hutsepot,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52915,French Omelette,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52903,French Onion Soup,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53178,Fried calamari,ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+53465,Frog Legs Recipe in Garlic Butter,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52957,Fruit and Cream Cheese Breakfast Pastries,ING0579,strawberries,481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+52957,Fruit and Cream Cheese Breakfast Pastries,ING0232,raspberries,482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53025,Ful Medames,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52896,Full English Breakfast,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53144,Gambas al ajillo,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52764,Garides Saganaki,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53180,Garlicky prawns with sherry,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52951,General Tsos Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52951,General Tsos Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52951,General Tsos Chicken,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53021,Golabki (cabbage roll),ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+53274,Griddled aubergines with sesame dressing,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53255,Grilled aubergines with spicy chickpeas & walnut sauce,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53478,Grilled corn with garlic mayo & grated cheese,ING0520,corn on the cob,282,Corn on the cob,Refrigerate,DOP,1,2,Days,over_1_to_3_days,,19,Produce,Fresh Vegetables,,numeric_duration,2.0
+52829,Grilled Mac and Cheese Sandwich,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+52993,Honey Balsamic Chicken with Crispy Broccoli & Potatoes,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52993,Honey Balsamic Chicken with Crispy Broccoli & Potatoes,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52954,Hot and Sour Soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52954,Hot and Sour Soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53253,Imam bayildi with BBQ lamb & tzatziki,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52781,Irish stew,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52781,Irish stew,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52781,Irish stew,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52937,Jerk chicken with rice & peas,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53445,Kaspressknödel - Cheese Dumplings,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53445,Kaspressknödel - Cheese Dumplings,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52820,Katsu Chicken curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52820,Katsu Chicken curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52887,Kedgeree,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52974,Keleya Zaara,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52868,Kidney Bean Curry,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52946,Kung Po Prawns,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52821,Laksa King Prawn Noodles,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+53083,Lamb Pilaf (Plov),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52808,Lamb Rogan josh,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52843,Lamb Tagine,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52843,Lamb Tagine,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52782,Lamb tomato and sweet spices,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52884,Lancashire hotpot,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52884,Lancashire hotpot,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53424,Laos Plantain Coconut Bake (Flourless Muffin),ING0309,coconut cream,601,Coconut cream,Refrigerate,After Opening,4,4,Days,over_3_to_7_days,canned,23,Shelf Stable Foods,,,numeric_duration,4.0
+52987,Lasagna Sandwiches,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53437,Leg of Lamb Armenian-Style,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53211,Lemongrass beef stew with noodles,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53467,Liegeoise Salad,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52947,Ma Po Tofu,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52827,Massaman Beef curry,ING0309,coconut cream,601,Coconut cream,Refrigerate,After Opening,4,4,Days,over_3_to_7_days,canned,23,Shelf Stable Foods,,,numeric_duration,4.0
+52865,Matar Paneer,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53086,Migas,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53135,Milanesa,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52864,Mushroom & Chestnut Rotolo,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53059,Mushroom soup with buckwheat,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53223,Mutabbaq,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53377,Napa Cabbage with Dried Shrimp,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53051,Nasi lemak,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53245,Noodle bowl salad,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53117,Nordic smørrebrød with asparagus and horseradish cream,ING0510,asparagus,271,Asparagus,Refrigerate,DOP,3,4,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,4.0
+53422,Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream),ING0743,taro,305,Taro,Pantry,DOP,7,7,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,7.0
+53422,Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream),ING0743,taro,305,Taro,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53422,Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream),ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53422,Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream),ING0309,coconut cream,601,Coconut cream,Refrigerate,After Opening,4,4,Days,over_3_to_7_days,canned,23,Shelf Stable Foods,,,numeric_duration,4.0
+52851,Nutty Chicken Curry,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52851,Nutty Chicken Curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52851,Nutty Chicken Curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53331,Oatmeal pancakes,ING0579,strawberries,481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+52810,Osso Buco alla Milanese,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52810,Osso Buco alla Milanese,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52810,Osso Buco alla Milanese,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52943,Oxtail with broad beans,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53417,Pa Amb Tomaquet (Bread with Tomato),ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53151,Paella,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53151,Paella,ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+53152,"Pan-fried hake, white bean & chorizo broth",ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53152,"Pan-fried hake, white bean & chorizo broth",ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53152,"Pan-fried hake, white bean & chorizo broth",ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53152,"Pan-fried hake, white bean & chorizo broth",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52854,Pancakes,ING0232,raspberries,482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53573,Papaya salad,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53517,Pastel de Papas (Chilean Potato Pie),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53172,Patatas bravas,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52930,Pate Chinois,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53039,Piri-piri chicken and slaw,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53293,Pistachio cake,ING0232,raspberries,482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53160,Pisto con huevos,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53566,plantain rolls,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53162,Pollo en pepitoria,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53162,Pollo en pepitoria,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53162,Pollo en pepitoria,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53540,Pollo en Salsa,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53540,Pollo en Salsa,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53297,Pomegranate salad,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53297,Pomegranate salad,ING0794,pomegranate,269,Pomegranate,Pantry,DOP,2,5,Days,over_3_to_7_days,,18,Produce,Fresh Fruits,,numeric_duration,5.0
+52847,Pork Cassoulet,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52847,Pork Cassoulet,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53306,Pork rib bortsch,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53521,Porotos Granados (Chilean Bean Stew),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53521,Porotos Granados (Chilean Bean Stew),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53044,Portuguese barbecued pork (Febras assadas),ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53045,Portuguese fish stew (Caldeirada de peixe),ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+53042,Portuguese prego with green piri-piri,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53042,Portuguese prego with green piri-piri,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52780,Potato Gratin with Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52780,Potato Gratin with Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53499,Prahok Ktis – Pork and Coconut Dip,ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+53200,Prawn stir-fry,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53174,Prawns with Romesco sauce,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53174,Prawns with Romesco sauce,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53574,Quark and Rhubarb Pie,ING0811,rhubarb,300,Rhubarb,Refrigerate,DOP,3,7,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,7.0
+53108,Quick salt & pepper squid,ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+52933,Rappie Pie,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52933,Rappie Pie,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53303,Raspberry mousse,ING0232,raspberries,482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+52809,Recheado Masala Fish,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53204,Red curry chicken kebabs,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+52811,Ribollita,ING0398,kale,423,Kale,Refrigerate,DOP,3,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53227,Rice paper dumplings,ING0023,ground pork,73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,ground,10,Meat,Fresh,,numeric_duration,2.0
+53227,Rice paper dumplings,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52783,Rigatoni with fennel sausage sauce,ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53273,Roast aubergine with goat's cheese & toasted flatbread,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52942,Roast fennel and aubergine paella,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52942,Roast fennel and aubergine paella,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53268,Roasted chicken with creamy walnut sauce,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53268,Roasted chicken with creamy walnut sauce,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52816,"Roasted Eggplant With Tahini, Pine Nuts, and Lentils",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53020,Rosol (Polish Chicken Soup),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53234,Salmon noodle soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53234,Salmon noodle soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53234,Salmon noodle soup,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+52823,Salmon Prawn Risotto,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52823,Salmon Prawn Risotto,ING0510,asparagus,271,Asparagus,Refrigerate,DOP,3,4,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,4.0
+53233,Salt & pepper squid,ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+53511,Salt Beef and Beans,ING0522,corned beef,81,Corned beef,Refrigerate,DOP,5,7,Days,over_3_to_7_days,in pouch with pickling juices,12,Meat,Smoked or Processed,,numeric_duration,7.0
+53171,Salt cod tortilla,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53498,Samlar Kari – Khmer Red Curry,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53498,Samlar Kari – Khmer Red Curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53498,Samlar Kari – Khmer Red Curry,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53503,Samlar Machu Kreung – Cambodian Sour Stew,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53247,"Sea bass with sizzled ginger, chilli & spring onions",ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52836,Seafood fideuà,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53054,Seri muka kuih,ING0309,coconut cream,601,Coconut cream,Refrigerate,After Opening,4,4,Days,over_3_to_7_days,canned,23,Shelf Stable Foods,,,numeric_duration,4.0
+52963,Shakshuka,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53491,Shopska Salad,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52953,Shrimp Chow Fun,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53375,Shrimp With Snow Peas,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53375,Shrimp With Snow Peas,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53374,Sichuan Eggplant,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53374,Sichuan Eggplant,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53374,Sichuan Eggplant,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53484,Simple heart of palm & tomato salad,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53484,Simple heart of palm & tomato salad,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52994,Skillet Apple Pork Chops with Roasted Sweet Potatoes & Zucchini,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52994,Skillet Apple Pork Chops with Roasted Sweet Potatoes & Zucchini,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53432,"Slow-cooked, Wadadli-spiced Cubano pork belly",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52964,Smoked Haddock Kedgeree,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52964,Smoked Haddock Kedgeree,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52964,Smoked Haddock Kedgeree,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53479,Smoky tomato pepper salsa,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52992,Soy-Glazed Meatloaves with Wasabi Mashed Potatoes & Roasted Carrots,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53177,Spaghetti with Spanish flavours,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53181,Spanish beans with chicken & chorizo,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53164,Spanish Chicken,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53164,Spanish Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53164,Spanish Chicken,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53183,"Spanish meatballs with clams, chorizo & squid",ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+53183,"Spanish meatballs with clams, chorizo & squid",ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53183,"Spanish meatballs with clams, chorizo & squid",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53182,Spanish seafood rice,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52872,Spanish Tortilla,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53175,Spanish-style slow-cooked lamb shoulder & beans,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53175,Spanish-style slow-cooked lamb shoulder & beans,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53175,Spanish-style slow-cooked lamb shoulder & beans,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53142,Spiced tortilla,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53209,Spicy Thai prawn noodles,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52925,Split Pea Soup,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53102,"Squid, chickpea & chorizo salad",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53102,"Squid, chickpea & chorizo salad",ING0155,squid,152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,,21,Seafood,Shellfish,,numeric_duration,3.0
+52980,Stamppot,ING0398,kale,423,Kale,Refrigerate,DOP,3,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52935,Steak Diane,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52817,"Stovetop Eggplant With Harissa, Chickpeas, and Cumin Yogurt",ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52817,"Stovetop Eggplant With Harissa, Chickpeas, and Cumin Yogurt",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53082,Strawberries Romanoff,ING0579,strawberries,481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53005,Strawberry Rhubarb Pie,ING0811,rhubarb,300,Rhubarb,Refrigerate,DOP,3,7,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,7.0
+53005,Strawberry Rhubarb Pie,ING0579,strawberries,481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53550,Strawberry tart,ING0579,strawberries,481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+53435,Stuffed Grape Leaves,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53435,Stuffed Grape Leaves,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53008,Stuffed Lamb Tomatoes,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53008,Stuffed Lamb Tomatoes,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53113,Sukuma Wiki,ING0398,kale,423,Kale,Refrigerate,DOP,3,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52889,Summer Pudding,ING0579,strawberries,481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+52889,Summer Pudding,ING0232,raspberries,482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,,18,Produce,Fresh Fruits,,numeric_duration,3.0
+52889,Summer Pudding,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53376,Sweet and Sour Chicken,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53095,Syrian Rice with Meat,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53095,Syrian Rice with Meat,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52950,Szechuan Beef,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53447,Tafelspitz,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52869,Tahini Lentils,ING0398,kale,423,Kale,Refrigerate,DOP,3,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53287,Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine),ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53287,Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53287,Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53026,Tamiya,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52806,Tandoori chicken,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53405,Tavë me Presh ska Mish Meatless Leek Bake,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53206,Thai chicken cakes with sweet chilli sauce,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53208,Thai coconut & veg broth,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+53208,Thai coconut & veg broth,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53212,Thai drumsticks,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+53214,Thai green chicken soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53214,Thai green chicken soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53197,Thai pork & peanut curry,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+53205,Thai prawn curry,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53205,Thai prawn curry,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+53205,Thai prawn curry,ING0309,coconut cream,601,Coconut cream,Refrigerate,After Opening,4,4,Days,over_3_to_7_days,canned,23,Shelf Stable Foods,,,numeric_duration,4.0
+53210,Thai pumpkin soup,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53210,Thai pumpkin soup,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+53203,Thai rice noodle salad,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53213,Thai-style fish broth with greens,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53213,Thai-style fish broth with greens,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53213,Thai-style fish broth with greens,ING0676,thai red curry paste,560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,5.0
+53202,Thai-style steamed fish,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+52882,Three Fish Pie,ING0153,white wine,463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+52882,Three Fish Pie,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53444,Tirolean Dumplings,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53444,Tirolean Dumplings,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53444,Tirolean Dumplings,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52822,Toad In The Hole,ING0164,cherry tomatoes,600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53207,Tom kha gai,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53207,Tom kha gai,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53196,Tom yum (hot & sour) soup with prawns,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53196,Tom yum (hot & sour) soup with prawns,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53165,Torrijas with sherry,ING0162,bread,574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,homemade,2,Baked Goods,Bakery,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0
+53057,Traditional Croatian Goulash,ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53416,"Trinxat (Potato, Cabbage and Bacon Hash)",ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52972,Tunisian Lamb Soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+52972,Tunisian Lamb Soup,ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+52845,Turkey Meatloaf,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53251,Turkish lahmacun,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53252,Turkish rice (vermicelli rice),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,7.0
+53252,Turkish rice (vermicelli rice),ING0082,chicken stock,486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,commercially produced,6,"Condiments, Sauces & Canned Goods",,,numeric_duration,4.0
+53250,Vegan banh mi,ING0916,tempeh,328,Tempeh,Refrigerate,Standard,3,4,Days,over_3_to_7_days,,8,Food Purchased Frozen,,Recommendation is for storage after cooking.,numeric_duration,4.0
+53000,Vegetable Shepherds Pie,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+53222,Vegetarian Shakshuka,ING0071,parsley,611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,fresh,19,Produce,Fresh Vegetables,,numeric_duration,3.0
+52838,Venetian Duck Ragu,ING0266,red wine,462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,,5,Beverages,,,numeric_duration,3.0
+53228,Vietnamese caramel trout,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53231,Vietnamese lamb shanks with sweet potatoes,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53236,Vietnamese-style veggie hotpot,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0
+53106,Warm roast asparagus salad,ING0510,asparagus,271,Asparagus,Refrigerate,DOP,3,4,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,4.0
+52948,Wontons,ING0010,ginger,286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,,19,Produce,Fresh Vegetables,,numeric_duration,5.0

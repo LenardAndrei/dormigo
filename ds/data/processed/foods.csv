@@ -1,0 +1,662 @@
+﻿product_id,name,subtitle,keywords,category_id
+1,Butter,,Butter,7
+2,Buttermilk,,Buttermilk,7
+3,Cheese,"hard such as cheddar, swiss, block parmesan","Cheese,cheddar, swiss,parmesan",7
+4,Cheese,parmesan; shredded or grated,"Cheese,parmesan,shredded,grated",7
+5,Cheese,"shredded; cheddar, mozzarella, etc.","Cheese,shredded,cheddar,mozzarella",7
+6,Cheese,processed slices,"Cheese,processed slices,slices,slice",7
+7,Cheese,"soft such as brie, bel paese, goat","Cheese,brie, bel paese, goat",7
+8,Coffee creamer,liquid refrigerated,"Coffee creamer,Coffee, creamer,liquid refrigerated",7
+9,Cottage cheese,,"Cottage cheese,cheese",7
+10,Cream cheese,,,7
+11,Cream,"whipping, ultrapasteurized","Cream,whipping,ultrapasteurized",7
+12,Cream,"whipped, sweetened","Cream,whipped, sweetened",7
+13,Cream,half and half,"Cream,half",7
+14,Cream,heavy,"Cream,heavy",7
+15,Cream,light,"Cream,light",7
+16,Dips,sour cream based,"Dips,sour cream based,sour,cream based,cream,dip",7
+17,Egg substitutes,liquid,"Egg substitutes,liquid,egg,substitutes,substitute",7
+20,Eggnog,commercial,"Eggnog,commercial,egg,nog",7
+21,Eggs,in shell,"Eggs,in shell,egg,shell",7
+22,Eggs,"raw whites, yolks","Eggs,raw whites, yolks,egg,whites",7
+23,Eggs,hard boiled cooked,"Eggs,egg,hard boiled cooked,boiled,hard boiled",7
+24,Egg dishes,,"Egg dishes,egg,dishes",7
+25,Kefir,fermented milk,"Kefir,fermented milk,milk,fermented",7
+26,Margarine,,Margarine,7
+27,Milk,plain or flavored,"Milk,plain,flavored,flavor",7
+28,Pudding,,Pudding,7
+29,Sour cream,,"Sour cream,cream,sour",7
+30,Whipped cream,aerosol can,"Whipped cream,cream,aerosol can,can",7
+31,Whipped topping,aerosol can,"Whipped topping,topping,aerosol can,can,whipped",7
+32,Whipped topping,tub,"Whipped topping,topping,tub,whipped",7
+33,Yogurt,,Yogurt,7
+34,Beef,"rib roast, bone-in","Beef,rib roast,bone-in,roast,bone,rib",10
+35,Beef,"rib roast; boneless, rolled","Beef,rib roast,boneless,rolled,roast,rib",10
+36,Beef,round or rump roast,"Beef,round,rump roast,roast",10
+37,Beef,"tenderloin, whole","Beef,tenderloin,whole",10
+38,Beef,"tenderloin, half","Beef,tenderloin,half",10
+39,Beef,"chuck roast, brisket","Beef,chuck roast,roast,brisket",10
+40,Beef,steaks,"Beef,steaks,steak",10
+41,Beef,"stew, cubes","Beef,stew, cubes,cube",10
+42,Beef,short ribs,"Beef,short ribs,ribs,rib",10
+43,Beef,ground,"Beef,ground",10
+44,Lamb,"leg, bone-in - small","Lamb,leg,bone-in - small,bone-in,bone",10
+45,Lamb,"leg, bone-in - large","Lamb,leg,bone-in - large,bone-in,bone",10
+46,Lamb,"leg; boneless, rolled","Lamb,leg,boneless,rolled,bone",10
+47,Lamb,crown roast,"Lamb,crown roast,roast",10
+48,Lamb,shoulder roast or shank leg half,"Lamb,shoulder roast,roast,shoulder,shank leg half,half,shank,shank leg,leg",10
+49,Lamb,cubes for kabobs,"Lamb,cubes,kabobs,cube,kabob",10
+50,Lamb,ground,"Lamb,ground",10
+51,Lamb,"chops, ribs, or loin","Lamb,chops,ribs,loin,rib",10
+52,Lamb,leg steaks,"Lamb,leg steaks,steaks,steak,leg",10
+53,Lamb,"stew meat, pieces","Lamb,stew,pieces,stew meat,meat,piece",10
+54,Lamb,shanks,"Lamb,shanks,shank",10
+55,Lamb,"breast, rolled","Lamb,breast,rolled",10
+56,Veal,"shoulder roast, boneless","Veal,shoulder,boneless,shoulder roast,roast",10
+57,Veal,"leg rump or round roast, boneless","Veal,leg rump,rump,leg,round,round roast,roast,boneless",10
+58,Veal,"loin roast, bone-in","Veal,loin roast,bone-in,roast,bone,loin",10
+59,Veal,ground,"Veal,ground",10
+60,Pork,"loin roast, bone-in","Pork,loin roast,bone-in,roast,bone,loin",10
+61,Pork,"loin roast, boneless","Pork,loin,boneless,loin roast,roast",10
+63,Pork,"loin chops, bone-in","Pork,loin chops,bone-in,chops,bone,loin",10
+64,Pork,"loin chops, boneless","Pork,loin,boneless,loin chops,chops",10
+65,Pork,crown roast - small,"Pork,roast,crown,crown roast - small,small,crown roast",10
+66,Pork,crown roast - large,"Pork,roast,crown,crown roast - large,large,crown roast",10
+67,Pork,tenderloin,"Pork,tenderloin",10
+69,Pork,tenderloin medallions or loin cubes,"Pork,tenderloin,tenderloin medallions,loin cubes,medallion,loin cube,loin,medallions,cube,cubes",10
+70,Goat,"tender whole cuts (legs, ribs, shoulder, loin)","Goat,tender whole cuts,legs,ribs,shoulder,loin,tender,whole cuts,leg,rib",10
+71,Goat,"less tender whole cuts (stew meat, riblets, shanks)","Goat,less tender whole cuts,stew meat,stew,meat,riblets,shanks,whole cuts,tender,less tender",10
+72,Pork,ribs,"Pork,ribs,rib",10
+73,Pork,ground,"Pork,ground",10
+74,Pork,shoulder,"Pork,shoulder",10
+75,Pork,"loin, cubes","Pork,loin,cubes,cube",10
+76,Venison,"round, rump, loin, or rib roast","Venison,rump,round,loin,rib,rib roast,roast",10
+77,Variety meats,"liver, tongue, chitterlings, etc.","Variety meats,liver,tongue,chitterlings,meats,meat,chitterling",10
+78,Goat,ground,"Goat,ground",10
+79,Bacon,,Bacon,12
+81,Corned beef,in pouch with pickling juices,"Corned beef,pouch,pickling juices,juices,juice",12
+82,Ham,canned (“keep refrigerated” label),"Ham,canned,keep refrigerated,label,refrigerated",12
+83,Ham,"fully cooked, bone-in, whole","Ham,fully cooked,bone-in,whole,cooked,bone",12
+84,Ham,"fully cooked, bone-in, half","Ham,fully cooked,bone-in,half,cooked,bone",12
+85,Ham,"fully cooked, slices, half, or spiral cut","Ham,fully cooked,slices,half,spiral cut,cooked,slice",12
+86,Ham,"fully cooked, arm picnic shoulder, boneless","Ham,fully cooked,cooked,arm picnic shoulder,boneless,shoulder,arm picnic",12
+87,Ham,"fully cooked, canned, boneless (refrigerated)","Ham,fully cooked,cooked,canned,boneless,refrigerated",12
+88,Ham,"fully cooked, vacuum packed, boneless","Ham,fully cooked,cooked,vacuum packed,boneless",12
+89,Ham,"fresh, cook-before-eating, bone-in, whole","Ham,fresh,cook-before-eating,bone-in,whole,bone",12
+90,Ham,"fresh, cook-before-eating, bone-in, half","Ham,fresh,cook-before-eating,bone-in,half,bone",12
+91,Ham,"fresh, cook-before-eating, shank or butt portion, bone-in","Ham,fresh,cook-before-eating,shank,butt portion,bone-in,bone",12
+92,Ham,"fresh, cook-before-eating, arm picnic shoulder, boneless","Ham,fresh,cook-before-eating,before-eating,arm picnic shoulder,boneless,arm picnic,shoulder",12
+93,Ham,"fresh, cook-before-eating, shoulder roll (butt), boneless","Ham,fresh,cook-before-eating,before-eating,shoulder roll,butt,boneless,roll",12
+94,Ham,"fresh, uncooked, whole leg, bone-in","Ham,fresh,uncooked,whole leg,bone-in,cooked,leg,bone",12
+95,Ham,"fresh, uncooked, whole leg, boneless","Ham,fresh,uncooked,whole leg,boneless,cooked,leg,bone",12
+96,Ham,"fresh, uncooked, half leg, bone-in","Ham,fresh,uncooked,half leg,bone-in,bone,leg,cooked",12
+97,Ham,country ham (whole or half),"Ham,country ham,whole,half",12
+98,Hot dogs,,"Hot dogs,hot",12
+102,Sausage,raw bulk type or patties,"Sausage,raw bulk type,patties,raw,patty",12
+103,Sausage,"fully cooked smoked links, kielbasa","Sausage,fully cooked smoked links,kielbasa,smoked links,links,fully cooked,link",12
+104,Sausage,"hard, dry (pepperoni), sliced","Sausage,hard,dry,pepperoni,sliced,slice,dry pepperoni",12
+105,"Stuffed, raw pork chops",,"Stuffed,raw pork chops,chops,raw pork,pork",13
+106,Raw kabobs with vegetables,,"Raw kabobs,vegetables,kabobs,kabob",13
+107,Bacon,fully cooked,"Bacon,fully cooked,cooked",11
+108,Ham,shelf-stable cans,"Ham,shelf stable cans,cans,shelf stable,shelf,stable,can",11
+109,Jerky,commercially dried,"Jerky,commercially dried,dried",11
+110,Jerky,homemade,"Jerky,homemade",11
+111,Meat products,canned,"Meat products,products,canned,meat,product",11
+112,Retort pouches or boxes,,"Retort pouches,boxes,box,retort,pouch",11
+113,Chicken,whole,"Chicken,whole",15
+114,Turkey,whole,"Turkey,whole",15
+115,Ground turkey or chicken,,"Ground turkey,chicken,turkey",15
+116,Chicken parts,"breast halves, bone-in","Chicken parts,breast halves,bone-in,halves,bone,breast,chicken,half",15
+117,Chicken parts,"breast halves, boneless","Chicken parts,breast halves,boneless,chicken,breast,halves,half,bone",15
+118,Chicken parts,legs or thighs,"Chicken parts,legs,thighs,chicken,leg,thigh",15
+119,Turkey parts,"breast halves, bone-in","Turkey parts,breast halves,bone-in,halves,bone,breast,half,turkey",15
+120,Turkey parts,"breast halves, boneless","Turkey parts,breast,boneless,bone,turkey",15
+121,Turkey parts,legs or thighs,"Turkey parts,legs,thighs,turkey,leg,thigh",15
+123,Duckling,"domestic or wild, whole","Duckling,domestic,wild,whole",15
+125,Goose,"domestic or wild, whole","Goose,domestic,wild,whole",15
+126,Pheasant,"young, whole","Pheasant,young,whole",15
+127,Quail,whole,"Quail,whole",15
+128,Capon,whole,"Capon,whole",15
+129,Cornish Hens,whole,"Cornish Hens,Hens,whole,Hen",15
+130,Giblets,,"Giblets,giblet",15
+131,"Stuffed, raw chicken breasts",,"Stuffed,raw chicken breasts,breast,chicken,chicken breasts",17
+132,Raw kabobs with vegetables,,"Raw kabobs,vegetables,kabobs,kabob,vegetable",17
+133,Turducken,,Turducken,17
+134,"Chicken nuggets, patties",,"Chicken nuggets, patties,chicken,nuggets,nugget,patty",14
+135,Cooked poultry dishes,,"Cooked poultry dishes,poultry dishes,poultry",14
+136,Fried chicken,,"Fried chicken,chicken",14
+140,Poultry pieces,covered with gravy or broth,"Poultry pieces,gravy,broth,poultry,pieces,piece",25
+141,Rotisserie chicken,,"Rotisserie chicken,chicken,Rotisserie",14
+142,Canned chicken,,"Canned chicken,chicken,canned,can",16
+143,Retort pouches or boxes,,"Retort pouches,boxes,box,retort,pouch",16
+144,Lean fish,"cod, flounder, haddock, halibut, sole, etc.","Lean fish,cod, flounder,haddock,halibut,sole,fish",20
+145,Lean fish,"pollock, ocean perch, rockfish, sea trout.","Lean fish,pollock,ocean,rockfish, sea,sea trout,fish,ocean perch,perch,trout,rock",20
+146,Fatty fish,"bluefish, catfish, mackerel, mullet, salmon, tuna, etc.","Fatty fish,bluefish,catfish,mackerel,mullet,salmon,tuna,fish,fatty,blue,cat",20
+147,Caviar,"fresh, in jar","Caviar,fresh,jar",20
+148,Cooked fish,all,"Cooked fish,fish,all",20
+149,Surimi seafood,,"Surimi seafood,surimi,sea,food",20
+150,Scallops,,"Scallops,scallop",21
+151,"Shrimp, crayfish",,"Shrimp,crayfish,cray,fish",21
+152,Squid,,Squid,21
+153,"Shucked clams, mussels, and oysters",,"Shucked clams,mussels,oysters,clams,clam,mussels,mussel,oyster",21
+154,Crab meat,fresh,"Crab meat,meat,fresh,crab",21
+155,Crab meat,pasteurized,"Crab meat,meat,pasteurized,crab",21
+156,Crab legs,"king, dungeness, snow","Crab legs,king,dungeness,snow,crab,legs,leg",21
+157,"Live clams, mussels, crab, and oysters",,"Live clams,mussels,crab,oysters,clams,clam,mussel,oyster",21
+158,Fresh whole lobster,live,"Fresh whole lobster,lobster,live,whole lobster",21
+159,Fresh lobster tails,cooked,"Fresh lobster tails,tails,cooked,lobster tails,tail",21
+160,"Fresh clams, mussels, oysters",,"Fresh clams,clams,oysters,clam,mussels,mussel,oyster",21
+161,Fresh whole lobster,frozen,"Fresh whole lobster,lobster,frozen,whole lobster",21
+162,Cooked shellfish,all,"Cooked shellfish,shellfish,fish,cooked",21
+163,Herring,"glass packed, in wine sauce","Herring,glass packed,wine sauce,packed,glass,wine,sauce",22
+164,Fish,"hot smoked, air pack","Fish,hot smoked,air pack,hot,smoked,pack",22
+165,Fish,"hot smoked, vacuum pack","Fish,hot smoked,vacuum pack,hot,smoked,vacuum,pack",22
+166,Fish,"cold smoked, air pack","Fish,cold smoked,air pack,cold,smoked,pack",22
+167,Fish,"cold smoked, vacuum pack","Fish,cold smoked,vacuum pack,cold,smoked,vacuum,pack",22
+168,Tofu,,Tofu,24
+169,Miso,,Miso,24
+170,Soy flour,full-fat,"Soy flour,full fat,soy,flour,fat",24
+171,Textured soy protein,(TSP),"Textured soy protein,protein,TSP,soy protein,soy",24
+172,Re-hydrated textured soy protein,(TSP),"Re hydrated textured soy protein,protein,TSP,soy,soy protein,textured soy protein,Re hydrated",24
+173,Leftovers,"with meat, fish, poultry, or egg","Leftovers,meat,fish,poultry,egg,leftover",25
+174,Leftovers,"without meat, fish, poultry, or egg (such as cooked vegitables, rice, or potatoes)","leftover,leftovers,without meat,fish,poultry,egg,cooked vegetables,rice,potatoes,meat,vegetables,potato,vegetable",25
+175,Leftovers,pizza,"Leftovers,pizza",25
+176,Commercial brand vacuum-packed dinners,with USDA seal,"Commercial brand vacuum-packed dinners,brand vacuum packed dinners,USDA seal,USDA,seal,dinners,dinner,vacuum packed,vacuum packed dinner,packed dinner,packed",25
+177,Cooked pasta,,"Cooked pasta,pasta",25
+178,Cooked rice,,"Cooked rice,rice",25
+179,"Fruit, cut",,"Fruit,cut",25
+180,Guacamole,,Guacamole,25
+181,Hummus,"commercial (pasteurized, with preservatives)","Hummus,commercial,pasteurized,preservatives,preservative",25
+183,Hummus,"traditional (no preservatives, not pasteurized)","Hummus,traditional,no preservatives,not pasteurized,no preservative,preservatives,preservative,pasteurized",25
+184,Luncheon meat or poultry,store-sliced,"Luncheon meat,poultry,store sliced,meat,luncheon,store,sliced",25
+185,Main dishes or meals,hot or refrigerated,"Main dishes,meals,hot,refrigerated,dishes,dish,meal",25
+186,Meats,covered with gravy or broth,"Meats,gravy,broth,meat",25
+187,Olives,from olive bar,"Olives,bar,olive",25
+188,Pate,,Pate,25
+192,Luncheon meat or poultry,pre-packaged,"Luncheon meat,luncheon,meat,poultry,packaged,pre packaged",25
+193,"Soup, stews",,"Soup,stews,stew",25
+194,Casseroles,,"Casseroles,Casserole",25
+195,Commercial bread products,"including pan breads, flat breads, rolls, and buns","Commercial bread products,pan breads,flat breads,rolls,buns,bread products,bread,products,product,pan,breads,bread,flat,roll,bun",2
+196,Tortillas,flour,"Tortillas,Tortilla",9
+197,Commercial cakes and muffins,,"Commercial cakes,cake,muffin,muffins",2
+198,Cheesecake,,"Cheesecake,cake,cheese",2
+199,Cookies,soft,"Cookies,soft,cookie",2
+200,Cookies,crispy,"Cookies,crispy,cookie",2
+201,Dairy filled eclairs,,"Dairy filled eclairs,dairy filled,eclairs,éclair,dairy",2
+202,Doughnuts,,"Doughnuts,doughnut,dough,nut",2
+203,Fruit cake,,"Fruit cake,fruit,cake",2
+204,"Pastries, danish",,"Pastries,danish,pastry",2
+205,Cream pies,"banana cream, coconut cream, butterscotch","Pies,cream,pie, banana, banana cream,coconut,coconut cream,butterscotch",2
+206,Chiffon pies,"chocolate, lemon","Pies,chiffon,pie,chocolate,lemon,chocolate pie,lemon pie",2
+207,Fruit pies,"apple, peach, blueberry, apricot, cherry, blackberry","Pies,fruit,pie,apple,apple pie,peach,peach pie,blueberry,blueberry pie,cherry,cherry pie,apricot,apricot pie,blackberry,blackberry pie",2
+208,Pies,mincemeat,"Pies,mincemeat,pie,meat,mince",2
+209,Pies,pecan,"Pies,Pie,pecan",2
+210,Pies,pumpkin,"Pies,Pie,pumpkin",2
+211,Quiche,,Quiche,2
+212,Baking powder,,"Baking powder,baking,powder",3
+213,Baking soda,,"Baking soda,soda,baking",3
+214,Biscuit or pancake mix,,"Biscuit,pancake mix,pancake,mix,cake",3
+215,"Cake, brownie, bread mixes",,"Cake,brownie,bread mixes,bread,mixes,mix",3
+216,Chocolate,"unsweetened and semi-sweet, solid","Chocolate,unsweetened,semi sweet,solid,sweet",3
+217,Cocoa and cocoa mixes,,"Cocoa,cocoa mixes,mixes,mix",3
+218,Cornmeal,"regular, degerminated","Cornmeal,regular,degerminated,germinated,germinate,corn,meal",3
+219,Cornmeal,stone ground or blue,"Cornmeal,stone ground,blue,ground,stone,corn,meal",3
+220,Cornstarch,,"Cornstarch,corn,starch",3
+222,Flour,white,"Flour,white",3
+223,Flour,whole wheat,"Flour,whole wheat,wheat",3
+224,Frosting or icing,,"Frosting,icing,frost,ice",3
+225,Gelatin,flavored,"Gelatin,flavor,flavored",3
+226,Gelatin,unflavored,"Gelatin,unflavor,unflavored",3
+227,Oils,olive or vegetable,"Oils,olive,vegetable,oil",3
+228,Nut oils,,"Nut oils,nut,oils,oil",3
+229,Vegetable oil sprays,,"Vegetable oil sprays,sprays,oil,vegetable,vegetable oil",3
+230,Shortening,solid,"Shortening,solid",3
+231,Tamarind paste,,"Tamarind paste,paste,tamarind",3
+232,Chili powder,,"Chili powder,powder,chili",3
+233,Seasoning blends,,"Seasoning blends,blends,seasoning,blend",3
+234,Flavored or herb mixes,,"Flavored,herb mixes,herb,flavor,mixes,mix",3
+235,Garlic,"chopped, commercial jars","Garlic,chopped,jars,commercial jars,jar",3
+236,Herbs,dried,"Herbs,dried,herb",3
+237,Spice/spices,whole,"Spice,spices,whole",3
+238,Spice/spices,ground,"Spice,spices,ground",3
+239,Sugar,brown,"Sugar,brown",3
+240,Sugar,granulated,"Sugar,granulated",3
+241,Sugar,confectioners,"Sugar,confectioners,confectioner",3
+242,Sugar substitutes,,"Sugar substitutes,sugar,substitutes,substitute",3
+243,Tapiocas,,"Tapiocas,Tapioca",3
+245,Tube cans,"of biscuits, rolls, pizza dough, etc.","Tube cans,biscuits,biscuit,rolls,roll,pizza,pizza dough,dough,tube can,can,tube",4
+246,Ready-to-bake pie crust,,"Ready to bake pie crust,pie,crust,bake,ready",4
+247,Cookie dough,,"Cookie dough,cookie,dough",4
+248,Apples,,"Apples,apple",18
+249,Apricots,,"Apricots,Apricot",18
+250,Avocados,,"Avocados,Avocado",18
+251,Bananas,,"Bananas,banana",18
+252,Berries,"cherries, goose berries, lychee","Berries,berry,cherries,cherry,goose berries,goose berry,lychee,gooseberries",18
+253,Berries,"blackberries, boysenberries, currant","Berries,berry,blackberries,blackberry,boysenberries,boysenberry,currant",18
+254,Blueberries,,"Blueberries,blueberry,berries,berry",18
+255,Cherimoya,,Cherimoya,18
+256,Citrus fruit,"lemon, lime, orange, grapefruit, tangerines, clementines","Citrus fruit,fruit,citrus,lemon,lime,orange,grape,grapefruit,tangerines,tangerine,clementines,clementine",18
+257,Coconut,shredded,"Coconut,shredded",18
+258,Coconuts,fresh,"Coconuts,Coconut,fresh",18
+259,Cranberries,,"Cranberries,cranberry",18
+260,Dates,,Dates,18
+261,Grapes,,"Grapes,grape",18
+262,Guava,,Guava,18
+263,Kiwi fruit,,"Kiwi fruit,kiwi,fruit",18
+264,Melons,,"Melons,melon",18
+265,"Papaya, mango, feijoa, passionfruit, casaha melon",,"Papaya,mango,feijoa,passionfruit,casaha melon,melon,fruit,passion",18
+266,"Peaches, nectarines, plums, pears, sapote",,"Peaches,nectarines,plums,pears,sapote,peach,nectarine,plum,pear",18
+267,Pineapple,,Pineapple,18
+268,Plantains,,"Plantains,plantain",18
+269,Pomegranate,,Pomegranate,18
+270,"Artichokes, whole",,"Artichokes,artichoke,whole",19
+271,Asparagus,,Asparagus,19
+272,Bamboo shoots,,"Bamboo shoots,bamboo,shoots,shoot",19
+273,Beans and peas,"green, fava, lima, soybean, wax, snow, sugar snap","Beans,peas,green,fava,lima,soybean,wax,snow,sugar snap,sugar,pea,soya",19
+274,Beets,,Beets,19
+275,Bok choy,,Bok choy,19
+276,Broccoli and broccoli raab (rapini),,"Broccoli,broccoli raab,rapini,raab",19
+277,Brussels sprouts,,"Brussels sprouts,brussels,sprouts,sprout,brussel",19
+278,Cabbage,,Cabbage,19
+279,"Carrots, parsnips",,"Carrots,parsnips,carrot,parsnip",19
+280,Cauliflower,,Cauliflower,19
+281,Celery,,Celery,19
+282,Corn on the cob,,"Corn,cob",19
+283,Cucumbers,,"Cucumbers,cucumber",19
+284,Eggplant,,"Eggplant,egg",19
+285,Garlic,,Garlic,19
+286,Ginger root,,"Ginger root,ginger,root",19
+287,Greens,,"Greens,green",19
+288,Herbs,,"Herbs,herb",19
+289,Leeks,,"Leeks,leek",19
+290,Lettuce,"iceberg, romaine","Lettuce,iceberg,romaine",19
+291,Lettuce,"leaf, spinach","Lettuce,leaf,spinach",19
+292,Mushrooms,,"Mushroom,mushrooms",19
+293,Okra,,Okra,19
+294,Onions,"yellow, white, red, etc.","Onions,yellow,white,red,onion",19
+295,Onions,spring or green,"Onions,spring,green,onion",19
+296,Peppers,,"Peppers,pepper",19
+297,Potatoes,,"Potatoes,potato",19
+298,Pumpkins,,"Pumpkins,pumpkin",19
+299,Radishes,,"Radishes,radish",19
+300,Rhubarb,,Rhubarb,19
+301,Rutabagas,,Rutabagas,19
+302,Squash,summer and zucchini,"Squash,summer,zucchini",19
+303,Squash,winter,"Squash,winter",19
+304,Tamarind,,Tamarind,19
+305,Taro,,Taro,19
+306,Tomatoes,,"Tomatoes,tomato",19
+307,Turnips,,"Turnips,turnip",19
+308,Yuca/cassava,,"Yuca,cassava",19
+309,Dough,commercial (bread or cookie),"Dough,commercial,bread,cookie",8
+310,Egg substitutes,,"Egg substitutes,egg,substitute,Egg substitute",8
+311,Fish,breaded,"Fish,breaded,bread",8
+312,Fish,raw but headed and gutted,"Fish,raw,headed,gutted",8
+313,Frozen potato products,"fries, hashbrowns, tater tots","Frozen potato products,fries,hashbrowns,tater tots,potato products,products,product,frozen potato,hashbrown,tater tot",8
+314,Frozen pretzels,,"Frozen pretzels,frozen,pretzels,pretzel",8
+315,Fruits,"such as berries, melons","Fruits,berries,melons,berry,melon",8
+317,Ice cream,,"Ice cream,ice,cream",8
+318,Ice pops,,"Ice pops,ice,pops,pop",8
+319,Juice concentrates,,"Juice concentrates,juice,concentrate",8
+320,Lobster tails,,"Lobster tails,tail,lobster,Lobster tail",8
+321,"Pancakes, waffles",,"Pancakes,waffles,pancake",8
+322,Sausages,uncooked,"Sausages,Sausage,uncooked,cooked",8
+323,Sausages,precooked,"Sausages,Sausage,precooked,cooked",8
+324,"Sherbet, sorbet",,"Sherbet,sorbet",8
+325,"Shrimp, shellfish",,"Shrimp,shellfish,fish",8
+326,Soy crumbles and hot dogs,,"Soy crumbles,hot dogs,hot dog,soy,soy crumble",8
+327,Soy meat substitutes,,"Soy meat substitutes,soy,meat,soy meat,meat substitutes,substitutes,substitute",8
+328,Tempeh,,Tempeh,8
+330,Frozen entrees,prepared meals,"TV dinners,entrees,breakfast,dinners,dinner,entry,TV",8
+331,Vegetables,,"Vegetables,vegetable",8
+332,Fresh pasta,,"Fresh pasta,pasta",9
+333,Beans,dried,"Beans,dried",9
+334,Lentils,dried,"Lentils,dried",9
+335,Pasta,"dry, without eggs","Pasta,dry,eggs,egg,without egg,without eggs",9
+336,Dry egg noodles,,"Dry egg noodles,egg noodles,egg,noodles,noodle,dry",9
+337,Peas,dried split,"Peas,Pea,dried split,split",9
+338,Rice,white or wild,"Rice,white,wild",9
+339,Rice,brown,"Rice,brown",9
+340,Barbecue sauce,bottled,"Barbecue sauce,sauce,bottled,Barbecue",6
+341,Chutney,,Chutney,6
+342,"Cream sauces, milk solids",,"Cream sauces,milk solids,sauce,solids,cream,sauces,milk,solid",6
+343,Dry gravy mixes,,"Dry gravy mixes,gravy,mixes,mix,dry",6
+344,Gravy,jars and cans,"Gravy,jars,cans,jar,can",6
+345,Honey,,Honey,6
+346,Horseradish,in jar,"Horseradish,jar",6
+347,"Jams, jellies, and preserves",,"Jams,jellies,preserves,jam,jelly,preserve",6
+348,"Ketchup, cocktail, or chili sauce",,"Ketchup,cocktail,chili sauce,sauce,chili",6
+349,Marinades,,"Marinades,marinade",6
+350,Mayonnaise,commercial,"Mayonnaise,commercial",6
+351,Mustard,,Mustard,6
+352,Olives,black and green,"Olives,black,green,olive",6
+353,Pickles,,"Pickles,pickle",6
+354,Pesto,jarred,"Pesto,jarred,jar",6
+356,Salad dressings,"commercial, bottled","Salad dressings,dressings,dressing,commercial,bottled,bottle,salad",6
+357,Salsa,picante and taco sauces,"Salsa,picante,taco sauces,taco,sauces,sauce",6
+358,Sauce mixes,"nondairy (spaghetti, taco, etc.)","Sauce mixes,sauce,mixes,mix,nondairy,dairy,spaghetti,taco",6
+359,Spaghetti sauce,in jars,"Spaghetti sauce,sauce,in jars,jars,jar,spaghetti",6
+360,Soy sauce or teriyaki sauce,,"Soy sauce,teriyaki sauce,sauce,soy,teriyaki",6
+361,Vinegar,,Vinegar,6
+362,Worcestershire sauce,,"Worcestershire sauce,Worcestershire,sauce",6
+363,Jars or pouches,,"Jars,pouches,jar,pouch",1
+364,Fruit,,Fruit,1
+365,Vegetables,,"Vegetables,vegetable",1
+366,Dinners,,"Dinners,dinner",1
+367,"Cereal, dry mixes",,"Cereal,dry mixes,mixes,mix,dry",1
+368,Formula,prepared,"Formula,prepared,prepare",1
+369,Liquid concentrate or ready-to-feed formula,,"Liquid concentrate,ready to feed formula,concentrate,liquid,formula,feed,ready to feed,feed formula",1
+370,Applesauce,commercial,"Applesauce,Apple,sauce,commercial",23
+371,Bacon bits,imitation,"Bacon bits,bits,imitation,bacon,bit",23
+372,Canned goods,"low acid (such as meat, poultry, fish, gravy, stew, soups, beans, carrots, corn, pasta, peas, potatoes, spinach)","Canned goods,canned,can,goods,low acid,low,meat,poultry,fish,gravy,stew,soups,soup,beans,bean,carrots,carrot,corn,pasta,peas,pea,potatoes,potato,spinach",23
+373,Canned goods,"high acid (such as juices, fruit, pickles, sauerkraut, tomato soup, and foods in vinegar-based sauce)","Canned goods,canned,can,goods,high acid,high,juices,juice,fruit,fruits,pickles,pickle,sauerkraut,tomato soup,soup,tomato,foods in vinegar based sauce,sauce,foods,food,vinegar based,vinegar",23
+374,Cereal,ready-to-eat,"Cereal,ready,eat",23
+375,Cereal,"cook before eating (oatmeal, etc.)","Cereal,cook before eating,oatmeal,oats,oat,meal",23
+376,Chocolate syrup,,"Chocolate syrup,Chocolate,syrup",23
+377,Crackers,,"Crackers,cracker",23
+378,Graham cracker/animal cracker,,"Graham cracker,animal cracker,Graham,cracker,animal",23
+379,"Fruits, dried","raisins, apricots, mangoes, cranberries, etc.","Fruits,fruit,dried,raisins,raisin,apricots,apricot,mangoes,mangoe,cranberries,cranberry",23
+380,Gummy (fruit) snacks,,"fruit snack,gummy,fruit,snacks,snack,gummy snacks,fruit snacks,gummy snack",23
+381,Marshmallows,,"Marshmallows,Marshmallow",23
+382,Marshmallow crème,,"Marshmallow crème,Marshmallow,crème",23
+383,Milk,canned evaporated or condensed,"Milk,can,canned,evaporated,condensed,evaporate,condense",23
+384,Molasses,,Molasses,23
+385,Mushrooms,dried,"Mushrooms,Mushroom,dried",23
+386,Nuts,jars or cans,"Nuts,nut,jar,jars,cans,can",23
+387,Peanut butter,commercial,"Peanut butter,butter,commercial,peanut",23
+388,Pectin,,Pectin,23
+389,Popcorn,dry kernels in jar,"Popcorn,dry kernels in jar,jar,dry kernels,kernels,in jar,kernel,chips,chip",23
+390,Popcorn,commercially popped in bags,"Popcorn,commercially,popped in bags,bags,bag,in bags",23
+391,Popcorn,microwave packets,"Popcorn,microwave packets,packets,microwave,packet",23
+392,Potato chips,,"Potato chips,potato,chips,chip,potatoes",23
+393,Potatoes,instant,"Potatoes,Potato,instant",23
+394,Pretzels,,"Pretzels,Pretzel",23
+395,Pudding mixes,,"Pudding mixes,Pudding,mixes,mix",23
+396,Soup mixes,dry bouillon,"Soup mixes,mixes,mix,soup,dry bouillon,bouillon",23
+397,Sun dried tomatoes,jar,"Sun dried tomatoes,dried tomatoes,sun,sun dried,dried,tomatoes,tomato",23
+398,Syrup,,Syrup,23
+399,Toaster pastries,,"Toaster pastries,pastry,Toaster,pastries",23
+400,Coffee,whole beans,"Coffee,whole beans,beans,whole,bean",5
+401,Coffee,"home ground, non-vacuum","Coffee,home ground,non vacuum,ground,home,vacuum",5
+402,Coffee,instant,"Coffee,instant",5
+403,Diet powder mixes and drink mixes,,"Diet powder mixes,drink mixes,mixes,drink,powder mixes,diet powder,mix",5
+404,"Fruit Juice in cartons, fruit drinks, punch",,"Fruit Juice in cartons,fruit drinks,punch,fruit,fruit juice,juice in cartons,cartons,carton,drinks,drink",5
+405,"Juice, boxes",,"Juice, boxes,box",5
+406,Nectar,"papaya, mango, guava, or guavabana","Nectar,papaya,mango,guava,guavabana,mangoes",5
+407,Soda,"carbonated cola drinks, mixers, diet sodas; bottles or cans","Soda,carbonated cola drinks,mixers,diet sodas,bottles,cans,cola drinks,drinks,drink,cola,carbonated,carbonated cola,mixer,diet,sodas,bottle,can",5
+408,Soy or rice beverage,,"Soy,rice beverage,rice,beverage",5
+410,Tea,bags,"Tea,bags,bag",5
+411,Tea,instant,"Tea,instant",5
+412,Tea,loose,"Tea,loose",5
+413,Water,commercially bottled,"Water,commercially bottled,bottled,commercially,bottle,commercial",5
+414,Kumquats,,Kumquats,18
+415,Bagged greens,"leaf, spinach, lettuce, etc.","Bagged greens,leaf,spinach,lettuce,bagged,greens,green",19
+416,Tahini,,Tahini,6
+190,Egg salad,,"Egg salad,egg,salad",25
+191,Potato salad,,"Potato salad,potato,salad",25
+417,Seafood salads,"(tuna salad, shrimp salad, salmon salad, mixed seafood salad, etc.)","Seafood salads,tuna salad, shrimp salad, salmon salad, mixed seafood salad,seafood,salads,salad,tuna,shrimp,salmon,mixed,mixed seafood,seafood salad,",25
+418,Chicken salad,,"Chicken salad,chicken,salad",25
+419,Ham salad,,"Ham salad,ham,salad",25
+420,Pasta salad,,"Pasta salad,pasta,salad",25
+421,Soy milk,,"Soy milk,soy,milk",7
+422,Yams/sweet potatoes,,"Yams,sweet potatoes,potatoes,potato,yam",19
+423,Kale,,Kale,19
+425,Quinoa,uncooked,"Quinoa,cooked,uncooked,cook",9
+426,Quinoa,cooked,"Quinoa,cook,cooked",9
+427,Almond milk,,"Almond milk,milk,almond",7
+428,Rice milk,,"Rice milk,rice,milk",7
+429,Coconut milk,,"Coconut milk,coconut,milk",7
+430,Coffee creamer,powdered,"Coffee creamer,creamer,cream,coffee,powdered,powder",7
+431,Turkey bacon,,"Turkey bacon,turkey,bacon",14
+432,Fruit cocktail,canned,"Fruit cocktail,cocktail,fruit,canned,can",23
+433,Black bean sauce,,"Black bean sauce,sauce,bean,black,black bean,bean sauce",6
+434,Oyster sauce,,"Oyster sauce,oyster,sauce",6
+435,Hoisin sauce,,"Hoisin sauce,sauce,Hoisin",6
+436,Pork roll,,"Pork roll,Pork,roll",12
+437,Almonds,shell,"Almonds,Almond,shell",23
+438,Almonds,no shell,"Almonds,Almond,no shell,shell",23
+439,Cashews,no shell,"Cashews,Cashew,no shell,shell",23
+440,Macadamias,no shell,"Macadamias,Macadamia,no shell,shell",23
+441,Peanuts,shell,"Peanuts,Peanut,shell,nut",23
+442,Peanuts,no shell,"Peanuts,Peanut,no shell,shell,nut",23
+443,Pecans,shell,"Pecans,Pecan,shell",23
+444,Pecans,no shell,"Pecans,Pecan,no shell,shell",23
+445,Pistachios,shell or no shell,"Pistachios,shell,no shell,Pistachio,pista",23
+446,Walnuts,shell or no shell,"Walnuts,shell,no shell,walnut",23
+447,Lime juice,,"Lime juice,lime,juice",5
+448,Lemon juice,,"Lemon juice,lemon,juice",5
+449,Bagel,fresh baked,"Bagel,fresh baked,baked",2
+450,Bagel,commercially frozen,"Bagel,commercially frozen,frozen",2
+451,Muffin,"homemade - including bran, blueberry, banana, corn, chocolate chip","Muffin,homemade including bran,homemade,bran,blueberry,banana,corn,chocolate chip,including bran,chocolate,chip",2
+452,Muffin,commercially packaged,"Muffin,commercially packaged,packaged",2
+453,Muffin,"mix, dry, commercially packaged","Muffin,mix,dry,commercially packaged,packaged,commercially,commercial",2
+454,Coconut oil,,"Coconut oil,coconut,oil",23
+455,Orange juice,commercially packaged carton,"Orange juice,commercially packaged carton,orange,juice,commercially,packaged,carton,packaged carton,commercially packaged,commercial",5
+456,Orange juice,commercially frozen concentrate,"Orange juice,commercially frozen concentrate,orange,juice,commercially,frozen,concentrate,commercially frozen,frozen concentrate",5
+457,Orange juice,freshly squeezed,"Orange juice,orange,juice,freshly squeezed,squeezed,freshly,fresh,sqeeze",5
+458,Roasted red peppers,jar,"Roasted red peppers,roasted,red,peppers,jar,Roasted red,red peppers,pepper",23
+459,Whole wheat flour,,"Whole wheat flour,Whole,wheat,flour,wheat flour,whole wheat",3
+460,Whole wheat bread,homemade,"Whole wheat bread,Whole,wheat,bread,homemade,whole wheat,wheat bread",9
+461,Whole wheat bread,commercially baked & pre-sliced,"Whole wheat flour,Whole,wheat,flour,wheat flour,whole wheat,commercially baked,pre sliced,sliced,slice,baked,commercially,commercial",9
+462,Red wine,,"Red wine,red,wine",5
+463,White wine,,"White wine,white,wine",5
+464,Dry stuffing mix,commercially packaged,"Dry stuffing mix,Dry stuffing,stuffing mix,Dry,stuffing,mix,commercially packaged,packaged,commercially,commercial,pack",23
+465,Powdered milk,,"Powdered milk,Powdered,milk,powder",7
+466,Almond butter,,"Almond butter,Almond,butter",23
+467,Cashew butter,,"Cashew butter,Cashew,butter",23
+468,Salt,"table, plain, or iodized","Salt,table,plain,iodized",23
+469,Black pepper,"ground, dried, commercially bottled or purchased in bulk","Black pepper,black,pepper,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase",23
+470,Black pepper,"cracked, dried, commercially bottled or purchased in bulk","Black pepper,black,pepper,crack,cracked,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase",23
+471,Cajun seasoning blend,"ground, dried, commercially bottled or purchased in bulk","Cajun seasoning blend,Cajun,seasoning,blend,Cajun seasoning,seasoning blend,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase",23
+472,Cinnamon,"ground, dried, commercially bottled or purchased in bulk","Cinnamon,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase",23
+473,Cumin,"ground, dried, commercially bottled or purchased in bulk, opened or unopened","Cumin,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase,opened,unopened,open,unopen",23
+474,Garlic powder,"dried, commercially bottled or purchased in bulk","Garlic powder,garlic,powder,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase",23
+475,Onion powder,"dried, commercially bottled or purchased in bulk","Onion powder,onion,powder,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase",23
+476,Nutmeg,"ground, dried, commercially bottled or purchased in bulk","Nutmeg,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase",23
+477,Nacho cheese,store bought,"Nacho cheese,nacho,cheese,store bought,store",7
+478,Star fruit,,"Star fruit,fruit,fruits",18
+479,Prickly pear,,"Prickly pear,pear,pickle",18
+480,Pitaya/dragon fruit,,"Pitaya,dragon fruit,fruit,fruits",18
+481,Strawberries,,"Strawberries,strawberry",18
+482,Raspberries,,"Raspberries,raspberry",18
+483,Cherries,,"Cherries,cherry",18
+484,Broth,homemade,"Broth,homemade",6
+485,Beef broth/stock/consommé,commercially produced,"Beef broth, beef stock,beef consommé,consommé,commercially produced",6
+486,Chicken broth/stock/consommé,commercially produced,"Chicken broth,chicken stock,consommé,commercially produced",6
+487,Vegetable stock/broth,commercially produced,"Vegetable stock,Vegetable broth,broth,commercial vegetable stock,commercial vegetable broth,vegetable",6
+488,Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers","Peanut butter,butter,commercial peanut butter, hydrogenated fat,fat,stabilizers,stabilizer",23
+489,Peanut butter,natural,"Peanut butter,butter,natural",23
+490,Ricotta,,Ricotta,7
+491,Baby carrots,,"Baby carrots, carrot,baby carrot",19
+492,Jicama,fresh,"Jicama,fresh",19
+493,Kimchi,,Kimchi,19
+494,Kohlrabi,,Kohlrabi,19
+495,Watermelon,,Watermelon,18
+496,Cantaloupe,,Cantaloupe,18
+497,Honeydew,,Honeydew,18
+498,Peanuts,"boiled, shelled","Peanuts,boiled, shelled,peanut",9
+499,Refried beans,,"Refried beans,refried bean",9
+500,Relish,,Relish,6
+501,Tomato paste,,Tomato paste,23
+502,Tapenade,,Tapenade,23
+503,Flaxseed,whole seed,"Flaxseed,whole seed,seed",23
+504,Flaxseed,ground,"Flaxseed,ground",23
+505,Lemongrass,,Lemongrass,19
+506,Cilantro,,Cilantro,19
+507,Mint,,Mint,19
+508,Basil,dried,"Basil,dried",19
+509,Basil,fresh,"Basil,fresh",19
+510,Oregano,,Oregano,19
+511,Rosemary,,Rosemary,19
+512,Chives,,Chives,19
+513,Thyme,,Thyme,19
+514,Turkey,"pre-packaged, luncheon/deli meat","Turkey,pre-packaged,luncheon/deli meat,packaged,luncheon,deli",25
+515,Ham,"pre-packaged, luncheon/deli meat","Ham,pre-packaged,luncheon/deli meat,packaged,luncheon,deli",25
+516,Salami,"pre-packaged, luncheon/deli meat","Salami,pre-packaged,luncheon meat,deli meat,packaged,luncheon/deli,pre",25
+517,Chicken,"pre-packaged, luncheon/deli meat","Chicken,pre-packaged,luncheon meat,deli meat,packaged",25
+518,Canadian bacon,whole,"Canadian bacon,bacon,whole",25
+519,Canadian bacon,sliced,"Canadian bacon,bacon,sliced",25
+520,Canola oil,,"Canola oil,canola",23
+521,Almond oil,,"Almond oil,almond",23
+522,Sunflower oil,,"Sunflower oil,oil,sunflower",23
+523,Grapeseed oil,,"Grapeseed oil,grapeseed,oil",23
+524,Duck fat,,"Duck fat,duck",6
+525,Bacon grease,,"Bacon grease,bacon,grease",6
+526,Frying oil,re-used,"Frying oil,re-used oil,oil",6
+527,Almond extract,,Almond extract,3
+528,Cinnamon extract,,Cinnamon extract,3
+529,Lemon extract,,"Lemon extract,lemon",3
+530,Pure vanilla extract,,"vanilla,vanila extract",3
+531,Butter flavor,,"Butter flavor,butter",3
+532,Coconut flavor,,"Coconut flavor,coconut",3
+533,"""Genuine"" Maple syrup","unopened, glass","Genuine Maple syrup,syrup,unopened, glass",23
+534,"""Genuine"" Maple syrup","unopened, plastic","Genuine Maple syrup,syrup,unopened, plastic",23
+536,Lemon juice,fresh squeezed,"Lemon juice,juice,fresh squeezed,squeezed,juices",5
+537,Apple juice,fresh squeezed,"Apple juice,juice,fresh squeezed,squeezed,juices,apple",5
+538,Carrot juice,fresh squeezed,"Carrot juice,juice,fresh squeezed,squeezed,juices",5
+539,Hard liquors,,"Hard liquors,liquor",5
+540,Cream liquors,unopened,"Cream liquors,liquors,unopened,liquor",5
+541,Coffee,"commercial ground, non-vacuum","Coffee,commercial ground, non-vacuum",5
+542,Macaroons,french,"Macaroons,Macaroon,french",2
+543,Milk,lactose-free,"Milk,lactose,lactose-free",7
+544,String Cheese,,"String Cheese,cheese",7
+545,Vegan Cheddar Cheese,,"Vegan Cheddar Cheese,cheese,cheddar",7
+546,Quark,fresh cheese,"Quark,fresh cheese,cheese",7
+547,Zucchini,"fresh, whole","Zucchini,fresh, whole",19
+548,Hot peppers,,"Hot peppers,pepper",19
+549,Bean sprouts,,"Bean sprouts,bean,sprouts",19
+550,Swiss chard,,"Swiss chard,chard",19
+551,Puff pastry,,"Puff pastry,pastry,pastries,puff",4
+552,Biscuits,refrigerated,"Biscuits,Biscuits,refrigerated",4
+553,Tortillas,corn,"Tortillas,corn",9
+554,Pie crust,refrigerated,"Pie crust,crust,refrigerated,pie",4
+555,Granola,,Granola,23
+556,Pork rinds,,"Pork rinds,pork,rinds",23
+557,Apple cider vinegar,,"Apple cider vinegar,Apple cider, vinegar,cider,apple",6
+558,Nutrition supplement drinks,canned,"Nutrition supplement drinks,drinks,canned,supplement,Boost,Ensure",5
+559,Hot sauce,,"Hot sauce,sauce",6
+560,Thai red curry paste,,"Thai red curry paste,red curry paste,curry paste,paste,curry",6
+561,Yeast,packaged,"Yeast,packaged",3
+562,Applesauce,homemade,"Applesauce,homemade",18
+563,Pate,meat,"Pate,meat",12
+564,Pate,poultry,"Pate,poultry",14
+565,Cranberry sauce,canned,"Cranberry sauce,sauce,canned",6
+566,Cranberry sauce,homemade,"Cranberry sauce,sauce,homemade",6
+567,Vegetable juice,shelf-stable,"Vegetable juice,stable,shelf,shelf-stable",5
+568,Vegetable juice,"commercial, sold refrigerated","Vegetable juice,commercial,refrigerated,vegetable",5
+569,Vegetable juice,homemade,"Vegetable juice,juices,homemade,vegetable",5
+570,Marinated vegetables,in oil,"Marinated vegetables,vegetables,oil,vegetable",19
+571,Pizza,frozen,"Pizza,frozen",8
+572,Salsa,fresh,"Salsa,fresh",25
+573,Chia seeds,,"Chia seeds,chia,seed,seeds",23
+574,Bread,homemade,"Bread,Breads,homemade",2
+575,Amaranth,whole grain,"Amaranth,whole grain,grain",9
+576,Amaranth,"flour, meal","Amaranth,flour,meal",3
+577,Barley,whole grain,"Barley,whole grain,grain",9
+578,Barley,"flour, meal","Barley,flour, meal",3
+579,Buckwheat,whole grain,"Buckwheat,whole grain,grain",9
+580,Buckwheat,"flour, meal","Buckwheat,flour, meal,meal",3
+581,Farro,whole grain,"Farro,whole grain,grain",9
+582,Farro,"flour, meal","Farro,flour, meal",3
+583,Millet,whole grain,"Millet,whole grain,grain",9
+584,Millet,"flour, meal","Millet,flour, meal",3
+585,Oats,whole grain,"Oat,Oats,whole grain,grain",9
+586,Oats,"flour, meal","Oats,Oat,flour, meal",3
+587,Rye,whole grain,"Rye,whole grain,grain",9
+588,Rye,"flour, meal","Rye,flour, meal",3
+589,Sorghum,whole grain,"Sorghum,whole grain,grain",9
+590,Sorghum,"flour, meal","Sorghum,flour, meal",3
+591,Spelt,whole grain,"Spelt,whole grain,grain",9
+592,Spelt,"flour, meal","Spelt,flour, meal",3
+593,Teff,whole grain,"Teff,whole grain,grain",9
+594,Teff,"flour, meal","Teff,flour, meal",3
+595,Rabbit,"whole, fresh","Rabbit,whole, fresh",10
+596,Spaghetti squash,whole,"Spaghetti squash,squash,whole",19
+597,Spaghetti squash,cut,"Spaghetti squash,squash,cut",19
+598,Garam masala,,Garam masala,3
+599,Tomato sauce,"spaghetti, pizza","Tomato sauce,sauce,spaghetti, pizza",6
+600,Cherry tomatoes,,"Cherry, tomatoes,tomato",19
+601,Coconut cream,canned,"coconut cream,coconut,cream,canned,can",23
+602,Coconut milk,canned,"coconut milk,coconut,milk,canned,can",23
+603,Coleslaw,"homemade, prepared","coleslaw,homemade,homemade coleslaw,prepared,prepared coleslaw",25
+604,Pumpkin seeds,"raw, no shell","pumpkin,pumpkin seed,pumpkin seeds,seed,seeds",23
+605,Pumpkin seeds,"raw, in-shell","pumpkin,pumpkin seed,pumpkin seeds,seed,seeds",23
+606,Pumpkin seeds,"roasted, no-shell","pumpkin,pumpkin seed,pumpkin seeds,seed,seeds",23
+607,Pumpkin seeds,"roasted, in-shell","pumpkin,pumpkin seed,pumpkin seeds,seed,seeds",23
+608,Sunflower seeds,"raw, unsalted, no shell","sunflower,sunflower seed,sunflower seeds,seed,seeds",23
+609,Sunflower seeds,"roasted, no shell","sunflower,sunflower seed,sunflower seeds,seed,seeds,kernal,shell",23
+610,Sunflower seeds,"roasted, salted, in shell","sunflower,sunflower seed,sunflower seeds,seed,seeds",23
+611,Parsley,fresh,parsley,19
+612,Sesame oil,,"sesame oil,sesame,oil",23
+613,Sesame seeds,,"sesame seeds,sesame,seeds,seed",23
+614,Capers,in jar,"capers,caper,jar capers,in jar,jar",23
+615,Chocolate hazlenut spread,,"hazelnut spread, spread, hazelnut, chocolate spread, chocolate,Nutella,cocoa,cocoa spread",23
+616,"Roasted nuts (peanuts, cashews, almonds)",,"roasted nuts,roasted,nuts,roasted peanuts,roasted almonds,roasted cashews,almonds,cashews,peanuts",23
+617,Tuna,packet,"tuna packet,tuna,packet,retort,retort packaging",23
+618,Tuna,canned,"canned tuna,tuna,canned",23
+619,Seafood,canned,"canned seafood,seafood,canned",23
+620,Pimento cheese,packaged,"pimento cheese,pimento,cheese",7
+621,Bison,whole,"bison whole,bison,whole",10
+622,Bison,ground,"ground bison,bison,ground",10
+623,Salad dressing,creamy,"creamy salad dressing,salad,dressing,salad dressing,creamy",6
+624,Salad dressing,"vinaigrette,homemade","salad dressing,vinaigrette,salad,dressing,homemade",6
+625,Salad dressing,vinaigrette,"salad dressing,vinaigrette,salad,dressing",6
+626,Salad dressing,"dry,packaged","salad dressing,salad,dressing,dry,packaged,package,powdered,powder",6
+627,Grits,boxed,"boxed grits,grits,boxed,box",23
+628,Cheese Curds,"fresh, unaged","cheese curd,cheese,curd,curds,cheese curds",7
+629,Vegetable soup,homemade,"vegetable soup,vegetable,soup",25
+630,Chorizo,fresh,"fresh chorizo,chorizo",10
+631,Chorizo,"smoked and processed, uncooked","smoked chorizo,chorizo,processed chorizo,smoked,processed,uncooked,uncooked processed chorizo,uncooked smoked chorizo",12
+632,Chorizo,"smoked and processed, cooked","smoked chorizo,chorizo,processed chorizo,smoked,processed,cooked,cooked processed chorizo,cooked smoked chorizo",12
+633,Beets,pickled,"pickled beets,beets,pickled",23
+634,Cinnamon rolls,"unbaked, tube","cinnamon rolls,cinnamon roll,cinnamon,roll,rolls",4
+635,Cinnamon rolls,baked,"cinnamon rolls,cinnamon roll,cinnamon,roll,rolls",3
+636,Cooking wine,,"cooking wine,wine,cooking",6
+637,Bulgur,,bulgur,9
+638,Bratwurst,fresh,"fresh brautwurst,brautwurst,fresh",10
+639,Bratwurst,smoked and processed,"smoked brautwurst,processed brautwurst,bratwurst,smoked,processed",12
+640,Edamame,fresh,"edamame,fresh,fresh edamame,soybeans,soybean",19
+641,Edamame,frozen,"edamame,frozen,frozen edamame,soybean,soybeans",8
+642,Edamame,"salted, dry roasted, out of pod","edamame,soybean,soybeans,salted,roasted,dry roasted",23
+643,Breadcrumbs,commercial,"breadcrumbs,breadcrumb",23
+644,Milk,shelf-stable,"shelf stable milk,milk,shelf,stable,UHT,ultrapasteurized,aseptic packaging",23
+645,Salsa,"homemade, fresh","homemade salsa,homemade,salsa",25
+646,Salsa,"homemade, canned","homemade salsa,homemade,salsa",6
+647,Tomato Sauce,"homemade, canned","homemade tomato sauce,homemade sauce,homemade spaghetti sauce,spaghetti sauce,tomato sauce,homemade",6
+648,Barbecue Sauce,"homemade, canned","homemade barbecue sauce,homemade sauce,homemade BBQ sauce,BBQ sauce,barbecue sauce",6
+649,Ghee,,"ghee,clarified butter,clarified,butter",7
+650,Corn syrup,,"corn syrup,corn,syrup",23
+651,Nutrition supplement drinks,bottled,"Nutrition supplement drinks,drinks,bottled,supplement",23
+652,Instant breakfast drinks,bottled,"instant breakfast drinks,instant,breakfast,drinks,instant breakfast,instant drink,carnation,bottled instant breakfast drink,bottled instant breakfast,bottled breakfast",23
+653,Pine nuts,,"pine nuts,pine nut,pine,nut,nuts",23
+654,Coconut flour,,"coconut flour,coconut,flour",3
+655,Pecans,chopped,"chopped pecans,pecan,pecans,chopped",23
+656,Polenta,shelf-stable,"polenta,shelf stable,shelf stable polenta",23
+657,Polenta,frozen,"polenta,frozen,frozen polenta",8
+658,Cereal or granola bars,,"bars,bar,granola bars,granola bar,granola,cereal bars,cereal bar,nutrition bars,nutrition bar,energy bars,energy bar,health bars,health bar,fruit bars,fruit bar,snack bars,snack barsnack,,nut bars,nut bar,seed bars,seed bar,crunchy bars,crunchy bar,breakfast,breakfast bar,breakfast bars",23
+659,Milk,ultra-pasteurized,"ultra pasteurized milk,milk,pasteurized,ultra",23
+660,Coconut water,,"coconut water,coconut,water",5
+661,Celery root,,"celeriac,celery root,celery",19
+662,Apple cider,fresh,"apple cider,apple,cider",5
+663,Yuzu juice,,"yuzu juice,yuzu,juice",5
+664,Yuzu,"fruit, fresh","yuzu,yuzu fruit",5
+665,Pastrami,,pastrami,12
+666,Kugel,commercial,"kugel,commercial,commercial kugel",8
+667,Kugel,homemade,"kugel,homemade,homemade kugel",25
+668,Avocado Oil,,"avodaco oil,avocado,oil",23
+669,Balsamic vinegar,,"balsamic vinegar,balsamic,vinegar",6
+670,Aioli,homemade,"garlic aioli,aioli,garlic,mayonnaise,mayo,garlic mayo,garlic mayonnaise,mayo",6
+671,Salad dressing,homemade,"homemade salad dressing,homemade,salad dressing,salad,dressing",6
+672,Base,"beef, vegetable","beef base,vegetable base,base,beef,vegetable",23
+673,Anchovies,canned,"anchovies,anchovy,canned anchovies",6
+674,Radicchio,,radicchio,19
+675,Prosciutto,,prosciutto,12
+676,Ham,"uncured, fresh, cooked","ham,uncured,fresh,cooked,uncured ham,fully cooked,fully cooked uncured ham",12
+677,Ham,"uncured, fresh, uncooked","ham,uncured,fresh,uncooked,uncured ham,uncured ham uncooked",10
+678,Arugula,,"arugula,greens,salad greens,salad",19
+679,Mung bean,sprouts,"sprouted mung beans,sprouted mung bean,sprout,mung beans,mung bean,mung,bean,mungbean,sprouts",9
+680,Mung bean,"dry, food-grade bags","mung beans,mung bean,mung,bean,dry mung beans,dry,bag,bagged mung beans",9
+681,Mung bean,"dry, vacuum-sealed","mung beans,mung bean,mung,bean,dry mung beans,dry,vacuum sealed,vacuum sealed mung beans",9
+682,Croutons,,"croutons,crouton,bread",23
+683,Bacon,uncured,"uncured bacon,nitrite-free bacon,natural bacon,uncured,nitrite-free,nitrite,natural,bacon",12
+684,Mustard,"dried, ground","mustard,dried mustard,ground mustard,dried ground mustard",23

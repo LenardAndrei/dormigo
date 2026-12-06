@@ -1,0 +1,947 @@
+﻿ingredient_id,ingredient_name,recipe_count,match_status
+ING0006,salt,325,exact_unique
+ING0002,garlic,248,proposed_manual_review
+ING0034,onion,227,unmatched
+ING0051,butter,207,exact_unique
+ING0022,olive oil,196,proposed_manual_review
+ING0052,sugar,172,ambiguous_review
+ING0061,water,151,exact_unique
+ING0076,milk,129,ambiguous_review
+ING0041,egg,127,unmatched
+ING0009,vegetable oil,123,proposed_manual_review
+ING0069,pepper,111,unmatched
+ING0071,parsley,111,exact_unique
+ING0075,eggs,109,ambiguous_review
+ING0092,flour,91,ambiguous_review
+ING0033,potatoes,87,proposed_manual_review
+ING0024,carrots,84,unmatched
+ING0062,black pepper,78,ambiguous_review
+ING0005,plain flour,74,proposed_manual_review
+ING0027,soy sauce,71,unmatched
+ING0014,coriander,69,proposed_manual_review
+ING0194,spring onions,69,unmatched
+ING0008,baking powder,67,exact_unique
+ING0015,lime,66,unmatched
+ING0089,caster sugar,64,unmatched
+ING0035,paprika,60,unmatched
+ING0165,lemon,60,unmatched
+ING0057,red pepper,59,unmatched
+ING0010,ginger,56,unmatched
+ING0047,garlic clove,56,unmatched
+ING0065,thyme,56,exact_unique
+ING0011,red chilli,53,proposed_manual_review
+ING0036,tomato puree,53,unmatched
+ING0082,chicken stock,53,unmatched
+ING0102,vanilla extract,53,unmatched
+ING0030,oil,51,unmatched
+ING0081,brown sugar,51,unmatched
+ING0098,cinnamon,49,exact_unique
+ING0049,all purpose flour,47,unmatched
+ING0058,tomato,47,unmatched
+ING0066,bay leaf,45,unmatched
+ING0078,coconut milk,41,ambiguous_review
+ING0004,red onions,40,proposed_manual_review
+ING0050,cornstarch,40,exact_unique
+ING0128,mint,38,exact_unique
+ING0067,lemon juice,37,ambiguous_review
+ING0137,cumin,37,exact_unique
+ING0080,fish sauce,36,unmatched
+ING0093,unsalted butter,36,unmatched
+ING0156,rice,35,ambiguous_review
+ING0136,beef,34,ambiguous_review
+ING0355,double cream,34,unmatched
+ING0053,egg yolks,33,unmatched
+ING0118,bacon,30,ambiguous_review
+ING0282,onions,30,ambiguous_review
+ING0021,sunflower oil,29,exact_unique
+ING0064,ground cumin,29,unmatched
+ING0139,beef stock,29,unmatched
+ING0283,celery,28,exact_unique
+ING0123,icing sugar,27,unmatched
+ING0045,almonds,26,ambiguous_review
+ING0167,vegetable stock,26,unmatched
+ING0269,shallots,26,unmatched
+ING0162,bread,25,exact_unique
+ING0199,cucumber,25,unmatched
+ING0204,yeast,25,exact_unique
+ING0364,allspice,25,unmatched
+ING0043,cilantro,24,exact_unique
+ING0159,chorizo,24,ambiguous_review
+ING0183,chicken thighs,24,unmatched
+ING0197,honey,24,exact_unique
+ING0231,nutmeg,24,exact_unique
+ING0292,sesame seed oil,24,unmatched
+ING0323,breadcrumbs,24,exact_unique
+ING0046,extra virgin olive oil,23,unmatched
+ING0281,bay leaves,23,unmatched
+ING0063,ground cinnamon,22,unmatched
+ING0122,greek yogurt,22,unmatched
+ING0296,mushrooms,22,ambiguous_review
+ING0003,green chilli,21,proposed_manual_review
+ING0100,self-raising flour,21,unmatched
+ING0142,cardamom,21,unmatched
+ING0201,tomatoes,21,exact_unique
+ING0219,sour cream,21,exact_unique
+ING0382,chicken,21,ambiguous_review
+ING0026,cabbage,20,exact_unique
+ING0068,green pepper,20,unmatched
+ING0185,cayenne pepper,20,unmatched
+ING0212,orange,20,unmatched
+ING0267,mustard,20,ambiguous_review
+ING0284,leek,20,unmatched
+ING0338,mayonnaise,20,exact_unique
+ING0101,melted butter,19,unmatched
+ING0245,basil,19,ambiguous_review
+ING0025,scallions,18,proposed_manual_review
+ING0206,raisins,18,unmatched
+ING0320,dill,18,unmatched
+ING0392,heavy cream,18,unmatched
+ING0164,cherry tomatoes,17,exact_unique
+ING0329,chicken breast,17,unmatched
+ING0070,ground beef,16,unmatched
+ING0116,cinnamon stick,16,unmatched
+ING0153,white wine,16,exact_unique
+ING0186,turmeric,16,unmatched
+ING0243,scotch bonnet,16,unmatched
+ING0279,rosemary,16,exact_unique
+ING0129,corn flour,15,unmatched
+ING0189,kosher salt,15,unmatched
+ING0373,parmesan,15,unmatched
+ING0037,tinned tomatos,14,unmatched
+ING0048,red wine vinegar,14,unmatched
+ING0074,mozzarella,14,unmatched
+ING0176,egg white,14,unmatched
+ING0210,ground ginger,14,unmatched
+ING0233,rice noodles,14,unmatched
+ING0236,prawns,14,unmatched
+ING0244,cloves,14,unmatched
+ING0252,pork,14,ambiguous_review
+ING0384,chives,14,exact_unique
+ING0442,chickpeas,14,unmatched
+ING0491,lamb,14,ambiguous_review
+ING0028,rice vinegar,13,unmatched
+ING0120,sesame seed,13,unmatched
+ING0268,green beans,13,unmatched
+ING0273,white wine vinegar,13,unmatched
+ING0299,sea salt,13,unmatched
+ING0308,worcestershire sauce,13,exact_unique
+ING0406,muscovado sugar,13,unmatched
+ING0484,vanilla,13,unmatched
+ING0013,plum tomatoes,12,proposed_manual_review
+ING0038,basil leaves,12,unmatched
+ING0138,oregano,12,exact_unique
+ING0144,walnuts,12,exact_unique
+ING0152,saffron,12,unmatched
+ING0161,aubergine,12,unmatched
+ING0300,lettuce,12,ambiguous_review
+ING0311,creme fraiche,12,unmatched
+ING0360,feta,12,unmatched
+ING0402,chilli,12,unmatched
+ING0411,cream cheese,12,exact_unique
+ING0456,granulated sugar,12,unmatched
+ING0468,spinach,12,unmatched
+ING0527,chopped tomatoes,12,unmatched
+ING0674,peanuts,12,ambiguous_review
+ING0157,condensed milk,11,unmatched
+ING0196,oyster sauce,11,exact_unique
+ING0288,dried oregano,11,unmatched
+ING0302,basmati rice,11,unmatched
+ING0321,minced beef,11,unmatched
+ING0332,curry powder,11,unmatched
+ING0340,garlic powder,11,exact_unique
+ING0363,dark chocolate,11,unmatched
+ING0007,chilli powder,10,proposed_manual_review
+ING0039,avocado,10,unmatched
+ING0042,vinegar,10,exact_unique
+ING0140,puff pastry,10,exact_unique
+ING0192,lime juice,10,exact_unique
+ING0256,sausages,10,ambiguous_review
+ING0361,kidney beans,10,unmatched
+ING0419,sweetcorn,10,unmatched
+ING0422,peas,10,exact_unique
+ING0446,chicken breasts,10,unmatched
+ING0532,courgettes,10,unmatched
+ING0576,pita bread,10,unmatched
+ING0018,lamb mince,9,unmatched
+ING0085,egg plants,9,unmatched
+ING0181,cumin seeds,9,unmatched
+ING0198,jasmine rice,9,unmatched
+ING0235,bean sprouts,9,exact_unique
+ING0247,clear honey,9,unmatched
+ING0254,hotsauce,9,unmatched
+ING0255,tomato ketchup,9,unmatched
+ING0257,tomato sauce,9,ambiguous_review
+ING0261,dry sherry,9,unmatched
+ING0266,red wine,9,exact_unique
+ING0333,garam masala,9,exact_unique
+ING0359,cheddar cheese,9,unmatched
+ING0439,dry white wine,9,unmatched
+ING0568,yellow pepper,9,unmatched
+ING0676,thai red curry paste,9,exact_unique
+ING0745,baguette,9,unmatched
+ING0023,ground pork,8,proposed_manual_review
+ING0055,dulce de leche,8,unmatched
+ING0056,desiccated coconut,8,unmatched
+ING0087,pumpkin,8,unmatched
+ING0094,peanut butter,8,ambiguous_review
+ING0115,ground nutmeg,8,unmatched
+ING0148,chilli flakes,8,unmatched
+ING0151,raw king prawns,8,unmatched
+ING0155,squid,8,exact_unique
+ING0177,powdered sugar,8,unmatched
+ING0203,coriander leaves,8,unmatched
+ING0215,salmon,8,unmatched
+ING0216,black olives,8,unmatched
+ING0263,broccoli,8,unmatched
+ING0313,beetroot,8,unmatched
+ING0318,chicken stock cube,8,unmatched
+ING0345,white cabbage,8,unmatched
+ING0435,parmesan cheese,8,unmatched
+ING0441,harissa spice,8,unmatched
+ING0451,ham,8,ambiguous_review
+ING0091,bicarbonate of soda,7,unmatched
+ING0110,almond extract,7,exact_unique
+ING0119,cheese,7,ambiguous_review
+ING0124,orange blossom water,7,unmatched
+ING0130,warm water,7,unmatched
+ING0133,black beans,7,unmatched
+ING0172,rocket,7,unmatched
+ING0175,banana,7,unmatched
+ING0184,challots,7,unmatched
+ING0187,fennel,7,unmatched
+ING0205,coconut,7,exact_unique
+ING0232,raspberries,7,exact_unique
+ING0240,ground coriander,7,unmatched
+ING0265,rapeseed oil,7,unmatched
+ING0287,lard,7,unmatched
+ING0289,red pepper flakes,7,unmatched
+ING0319,cannellini beans,7,unmatched
+ING0327,whole milk,7,unmatched
+ING0356,yogurt,7,exact_unique
+ING0388,apple cider vinegar,7,exact_unique
+ING0390,smoked paprika,7,unmatched
+ING0420,green olives,7,unmatched
+ING0424,vegetable stock cube,7,unmatched
+ING0465,dijon mustard,7,unmatched
+ING0466,pine nuts,7,exact_unique
+ING0467,sherry vinegar,7,unmatched
+ING0487,golden caster sugar,7,unmatched
+ING0509,brandy,7,unmatched
+ING0579,strawberries,7,exact_unique
+ING0059,jalapeno,6,unmatched
+ING0090,golden syrup,6,unmatched
+ING0103,apples,6,exact_unique
+ING0113,shortening,6,exact_unique
+ING0188,tamarind paste,6,exact_unique
+ING0249,chili powder,6,exact_unique
+ING0259,black treacle,6,unmatched
+ING0262,sirloin steak,6,unmatched
+ING0280,beef brisket,6,unmatched
+ING0304,star anise,6,unmatched
+ING0309,coconut cream,6,exact_unique
+ING0314,red cabbage,6,unmatched
+ING0322,minced pork,6,unmatched
+ING0328,chicken legs,6,unmatched
+ING0343,marjoram,6,unmatched
+ING0366,balsamic vinegar,6,exact_unique
+ING0372,cocoa powder,6,unmatched
+ING0385,lemons,6,unmatched
+ING0398,kale,6,exact_unique
+ING0399,white vinegar,6,unmatched
+ING0405,shortcrust pastry,6,unmatched
+ING0408,dried apricots,6,unmatched
+ING0447,macaroni,6,unmatched
+ING0593,fish stock,6,unmatched
+ING0631,lamb leg,6,unmatched
+ING0675,whipping cream,6,unmatched
+ING0054,lemon zest,5,unmatched
+ING0097,blackberries,5,unmatched
+ING0105,digestive biscuits,5,unmatched
+ING0107,salted butter,5,unmatched
+ING0109,ground almonds,5,unmatched
+ING0114,cold water,5,unmatched
+ING0117,maple syrup,5,unmatched
+ING0121,mascarpone,5,unmatched
+ING0150,paella rice,5,unmatched
+ING0224,ground cardomom,5,unmatched
+ING0234,sweet chilli sauce,5,unmatched
+ING0258,butter beans,5,unmatched
+ING0260,english mustard,5,unmatched
+ING0285,swede,5,unmatched
+ING0293,starch,5,unmatched
+ING0298,palm sugar,5,unmatched
+ING0306,birds-eye chillies,5,unmatched
+ING0342,sauerkraut,5,unmatched
+ING0374,pistachio,5,unmatched
+ING0391,dried mint,5,unmatched
+ING0425,strong white bread flour,5,unmatched
+ING0449,canola oil,5,exact_unique
+ING0473,king prawns,5,unmatched
+ING0477,molasses,5,exact_unique
+ING0503,custard,5,unmatched
+ING0525,mango,5,unmatched
+ING0559,boiling water,5,unmatched
+ING0560,instant yeast,5,unmatched
+ING0575,shrimp,5,unmatched
+ING0682,butternut squash,5,unmatched
+ING0696,lemongrass stalks,5,unmatched
+ING0730,peanut oil,5,unmatched
+ING0734,ground nut oil,5,unmatched
+ING0779,spaghetti,5,unmatched
+ING0060,semolina,4,unmatched
+ING0141,vanilla sugar,4,unmatched
+ING0149,dried white beans,4,unmatched
+ING0195,pork shoulder,4,unmatched
+ING0211,vanilla pod,4,unmatched
+ING0223,pecan nuts,4,unmatched
+ING0225,ricotta,4,exact_unique
+ING0227,filo pastry,4,unmatched
+ING0229,salt cod,4,unmatched
+ING0237,white fish,4,unmatched
+ING0278,celeriac,4,unmatched
+ING0286,suet,4,unmatched
+ING0294,noodles,4,unmatched
+ING0295,minced garlic,4,unmatched
+ING0310,beef fillet,4,unmatched
+ING0315,caraway seed,4,unmatched
+ING0330,cream,4,ambiguous_review
+ING0347,prunes,4,unmatched
+ING0352,dried fruit,4,unmatched
+ING0362,crusty bread,4,unmatched
+ING0389,chocolate chips,4,unmatched
+ING0407,single cream,4,unmatched
+ING0416,dark brown soft sugar,4,unmatched
+ING0432,celery salt,4,unmatched
+ING0434,squash,4,ambiguous_review
+ING0462,passata,4,unmatched
+ING0498,rose water,4,unmatched
+ING0504,new potatoes,4,unmatched
+ING0505,pork chops,4,unmatched
+ING0508,clams,4,unmatched
+ING0510,asparagus,4,exact_unique
+ING0513,russet potato,4,unmatched
+ING0531,shiitake mushrooms,4,unmatched
+ING0592,gruyère,4,unmatched
+ING0595,mussels,4,unmatched
+ING0606,broad beans,4,unmatched
+ING0609,chopped onion,4,unmatched
+ING0637,jam,4,unmatched
+ING0639,ground allspice,4,unmatched
+ING0640,all-purpose seasoning,4,unmatched
+ING0650,sweet potatoes,4,unmatched
+ING0661,smoked haddock,4,unmatched
+ING0663,sage,4,unmatched
+ING0670,brown lentils,4,unmatched
+ING0691,roasted peanut,4,unmatched
+ING0712,galangal,4,unmatched
+ING0755,tiger prawns,4,unmatched
+ING0763,lemongrass,4,exact_unique
+ING0796,fennel seeds,4,unmatched
+ING0012,raw tiger prawns,3,unmatched
+ING0019,red pepper paste,3,unmatched
+ING0072,cornmeal,3,ambiguous_review
+ING0077,fish fillet,3,unmatched
+ING0095,braeburn apples,3,unmatched
+ING0096,demerara sugar,3,unmatched
+ING0099,ice cream,3,exact_unique
+ING0106,bramley apples,3,unmatched
+ING0111,flaked almonds,3,unmatched
+ING0126,apricot,3,unmatched
+ING0146,black pudding,3,unmatched
+ING0166,couscous,3,unmatched
+ING0168,goats cheese,3,unmatched
+ING0174,tapioca,3,unmatched
+ING0178,natural yoghurt,3,unmatched
+ING0190,tahini,3,exact_unique
+ING0200,cilantro leaves,3,unmatched
+ING0218,ground black pepper,3,unmatched
+ING0221,raspberry jam,3,unmatched
+ING0222,"free-range egg, beaten",3,unmatched
+ING0239,ground turmeric,3,unmatched
+ING0291,chimichurri sauce,3,unmatched
+ING0303,turmeric powder,3,unmatched
+ING0325,beer,3,unmatched
+ING0334,red potatoes,3,unmatched
+ING0337,dill pickles,3,unmatched
+ING0339,onion salt,3,unmatched
+ING0344,diced tomatoes,3,unmatched
+ING0351,coconut flakes,3,unmatched
+ING0377,breadfruit,3,unmatched
+ING0379,codfish bulljaw,3,unmatched
+ING0387,radish,3,unmatched
+ING0401,soya bean,3,unmatched
+ING0403,rice flour,3,unmatched
+ING0412,cashew nuts,3,unmatched
+ING0452,ginger paste,3,unmatched
+ING0454,orange juice,3,ambiguous_review
+ING0455,sake,3,unmatched
+ING0461,chicken wings,3,unmatched
+ING0470,lamb loin chops,3,unmatched
+ING0479,light brown soft sugar,3,unmatched
+ING0482,milk chocolate,3,unmatched
+ING0489,cocoa,3,unmatched
+ING0492,zucchini,3,exact_unique
+ING0496,currants,3,unmatched
+ING0512,ground clove,3,unmatched
+ING0519,lentils,3,exact_unique
+ING0520,corn on the cob,3,exact_unique
+ING0521,small potatoes,3,unmatched
+ING0522,corned beef,3,exact_unique
+ING0523,freshly chopped parsley,3,unmatched
+ING0528,orange zest,3,unmatched
+ING0533,lamb shoulder,3,unmatched
+ING0544,fennel bulb,3,unmatched
+ING0549,ghee,3,exact_unique
+ING0557,oats,3,ambiguous_review
+ING0588,floury potatoes,3,unmatched
+ING0598,turnips,3,exact_unique
+ING0602,capers,3,exact_unique
+ING0614,chopped parsley,3,unmatched
+ING0628,tofu,3,exact_unique
+ING0653,sushi rice,3,unmatched
+ING0654,mirin,3,unmatched
+ING0669,chilli sauce,3,unmatched
+ING0672,red chilli flakes,3,unmatched
+ING0673,water chestnut,3,unmatched
+ING0693,plantain,3,unmatched
+ING0694,lasagne sheets,3,unmatched
+ING0701,sichuan pepper,3,unmatched
+ING0716,tuna,3,ambiguous_review
+ING0723,cider vinegar,3,unmatched
+ING0731,anchovy fillet,3,unmatched
+ING0733,pretzels,3,exact_unique
+ING0737,rye bread,3,unmatched
+ING0752,oyster mushrooms,3,unmatched
+ING0760,makrut lime leaves,3,unmatched
+ING0807,lamb stock,3,unmatched
+ING0824,frozen peas,3,unmatched
+ING0834,jersey royal potatoes,3,unmatched
+ING0893,thai green curry paste,3,unmatched
+ING0895,lime leaves,3,unmatched
+ING0899,pak choi,3,unmatched
+ING0017,romano pepper,2,unmatched
+ING0020,pul biber,2,unmatched
+ING0031,duck sauce,2,unmatched
+ING0079,red curry paste,2,unmatched
+ING0083,kaffir lime leaves,2,unmatched
+ING0084,banana leaves,2,unmatched
+ING0086,callaloo,2,unmatched
+ING0104,ground sugar,2,unmatched
+ING0125,meringue nests,2,unmatched
+ING0143,figs,2,unmatched
+ING0145,pork belly slices,2,unmatched
+ING0163,hummus,2,ambiguous_review
+ING0171,naan bread,2,unmatched
+ING0179,baby new potatoes,2,unmatched
+ING0180,hot chilli powder,2,unmatched
+ING0193,coconut oil,2,exact_unique
+ING0202,red chilli powder,2,unmatched
+ING0207,evaporated milk,2,unmatched
+ING0208,almond essence,2,unmatched
+ING0213,brie,2,unmatched
+ING0238,daikon radish,2,unmatched
+ING0242,oxtail,2,unmatched
+ING0251,marzipan,2,unmatched
+ING0253,barbeque sauce,2,unmatched
+ING0274,goose fat,2,unmatched
+ING0275,beef shin,2,unmatched
+ING0276,chestnut mushroom,2,unmatched
+ING0290,egg wash,2,unmatched
+ING0305,coriander seeds,2,unmatched
+ING0326,savoy cabbage,2,unmatched
+ING0331,ginger garlic paste,2,unmatched
+ING0335,sesame seed burger buns,2,unmatched
+ING0336,iceberg lettuce,2,unmatched
+ING0348,peppercorns,2,unmatched
+ING0353,pork back ribs,2,unmatched
+ING0357,buckwheat,2,ambiguous_review
+ING0386,dark rum,2,unmatched
+ING0404,wheat flour,2,unmatched
+ING0415,cassava,2,unmatched
+ING0426,poppy seeds,2,unmatched
+ING0427,gouda cheese,2,unmatched
+ING0431,pickle juice,2,unmatched
+ING0433,mustard powder,2,unmatched
+ING0440,ginger cordial,2,unmatched
+ING0445,corn tortillas,2,unmatched
+ING0450,chinese five spice powder,2,unmatched
+ING0457,potato starch,2,unmatched
+ING0458,chicken liver,2,unmatched
+ING0460,sherry,2,unmatched
+ING0464,quinoa,2,ambiguous_review
+ING0471,linguine pasta,2,unmatched
+ING0472,sugar snap peas,2,unmatched
+ING0478,bread flour,2,unmatched
+ING0481,unsweetened cocoa,2,unmatched
+ING0483,cacao,2,unmatched
+ING0488,plain chocolate,2,unmatched
+ING0494,candied peel,2,unmatched
+ING0495,glace cherry,2,unmatched
+ING0501,christmas pudding,2,unmatched
+ING0502,grand marnier,2,unmatched
+ING0507,fast action yeast,2,unmatched
+ING0516,sazon goya with azafran,2,unmatched
+ING0517,conchs,2,unmatched
+ING0518,seasoning,2,unmatched
+ING0530,italian fennel sausages,2,unmatched
+ING0534,garlic sauce,2,unmatched
+ING0538,shredded mexican cheese,2,unmatched
+ING0542,swiss cheese,2,unmatched
+ING0552,dark beer,2,unmatched
+ING0555,rye flour,2,unmatched
+ING0562,duck legs,2,unmatched
+ING0564,sweetened condensed milk,2,unmatched
+ING0565,apricot jam,2,unmatched
+ING0569,sweet smoked paprika,2,unmatched
+ING0570,summer savoury,2,unmatched
+ING0571,mixed peel,2,unmatched
+ING0585,fettuccine,2,unmatched
+ING0586,clotted cream,2,unmatched
+ING0587,haddock,2,unmatched
+ING0591,jerusalem artichokes,2,unmatched
+ING0594,cod,2,unmatched
+ING0601,sardines,2,unmatched
+ING0617,tahini paste,2,unmatched
+ING0624,jamón ibérico,2,unmatched
+ING0626,fruit mix,2,unmatched
+ING0629,white chocolate chips,2,unmatched
+ING0630,miniature marshmallows,2,unmatched
+ING0636,fresh thyme,2,unmatched
+ING0641,goat meat,2,unmatched
+ING0642,jamaican curry powder,2,unmatched
+ING0648,dried cranberries,2,unmatched
+ING0665,semolina flour,2,unmatched
+ING0668,garlic bulb,2,unmatched
+ING0687,lamb kidney,2,unmatched
+ING0695,mozzarella balls,2,unmatched
+ING0709,dried shrimp,2,unmatched
+ING0717,chinese broccoli,2,unmatched
+ING0719,mincemeat,2,unmatched
+ING0729,napa cabbage,2,unmatched
+ING0735,horseradish,2,exact_unique
+ING0753,rice stick noodles,2,unmatched
+ING0764,blueberries,2,exact_unique
+ING0772,peaches,2,unmatched
+ING0774,gelatine leafs,2,unmatched
+ING0777,flank steak,2,unmatched
+ING0789,coco sugar,2,unmatched
+ING0811,rhubarb,2,exact_unique
+ING0818,rice paper sheets,2,unmatched
+ING0822,pecorino,2,unmatched
+ING0839,bamboo shoot,2,unmatched
+ING0840,pineapple chunks,2,unmatched
+ING0843,hispi (sweetheart) cabbage,2,unmatched
+ING0845,vermicelli pasta,2,unmatched
+ING0848,frozen seafood mix,2,unmatched
+ING0850,cooking wine,2,exact_unique
+ING0859,vermicelli rice noodles,2,unmatched
+ING0868,roasted pepper,2,unmatched
+ING0876,brown rice noodle,2,unmatched
+ING0880,chicken drumsticks,2,unmatched
+ING0884,rice wine,2,unmatched
+ING0889,stir-fry vegetables,2,unmatched
+ING0890,brown rice,2,unmatched
+ING0894,udon noodles,2,unmatched
+ING0897,pork tenderloin,2,unmatched
+ING0909,vegetable millk,2,unmatched
+ING0001,black eyed peas,1,unmatched
+ING0016,achiote seeds,1,unmatched
+ING0029,egg roll wrappers,1,unmatched
+ING0032,plum sauce,1,unmatched
+ING0040,habanero pepper,1,unmatched
+ING0044,white bread,1,unmatched
+ING0073,queso fresco,1,unmatched
+ING0088,porridge oats,1,unmatched
+ING0108,"free-range eggs, beaten",1,unmatched
+ING0112,sour milk,1,unmatched
+ING0127,turkish delight,1,unmatched
+ING0131,corn arepa filled with mozarella cheese,1,unmatched
+ING0132,fried ripe bananas,1,unmatched
+ING0134,pico de gallo sauce,1,unmatched
+ING0135,shredded meat,1,unmatched
+ING0147,bacon lardon,1,unmatched
+ING0154,seafood stock,1,unmatched
+ING0158,mixed beef cuts,1,unmatched
+ING0160,morcilla,1,unmatched
+ING0169,lean minced steak,1,unmatched
+ING0170,cooked beetroot,1,unmatched
+ING0173,soured cream and chive dip,1,unmatched
+ING0182,tortillas,1,ambiguous_review
+ING0191,ground walnuts,1,unmatched
+ING0209,dried sorrel,1,unmatched
+ING0214,sorrel jam,1,unmatched
+ING0217,yuca,1,unmatched
+ING0220,chilled butter,1,unmatched
+ING0226,vanilla bean paste,1,unmatched
+ING0228,ground pistachios,1,unmatched
+ING0230,tobasco sauce,1,unmatched
+ING0241,pigs trotters,1,unmatched
+ING0246,white bread mix,1,unmatched
+ING0248,barramundi,1,unmatched
+ING0250,pink food colouring,1,unmatched
+ING0264,high heat cooking oil,1,unmatched
+ING0270,stout,1,unmatched
+ING0271,oysters,1,unmatched
+ING0272,beef stock concentrate,1,unmatched
+ING0277,bouquet garni,1,unmatched
+ING0297,beef tenderloin,1,unmatched
+ING0301,kampot pepper,1,unmatched
+ING0307,pumpkin puree,1,unmatched
+ING0312,parma ham,1,unmatched
+ING0316,frozen mixed berries,1,unmatched
+ING0317,blackcurrant jam,1,unmatched
+ING0324,sirop de liège,1,unmatched
+ING0341,kielbasa,1,unmatched
+ING0346,german sausages,1,unmatched
+ING0349,juniper berries,1,unmatched
+ING0350,allspice berries,1,unmatched
+ING0354,hazlenuts,1,unmatched
+ING0358,unwaxed lemon,1,unmatched
+ING0365,ancho chillies,1,unmatched
+ING0367,dark brown sugar,1,unmatched
+ING0368,borlotti beans,1,unmatched
+ING0369,cabbage leaves,1,unmatched
+ING0370,cooked chestnut,1,unmatched
+ING0371,cranberry,1,unmatched
+ING0375,sultanas,1,unmatched
+ING0376,alinos sauce,1,unmatched
+ING0378,red pepper sauce,1,unmatched
+ING0380,prosciutto,1,exact_unique
+ING0381,stilton cheese,1,unmatched
+ING0383,bryndza cheese,1,unmatched
+ING0393,cafe la llave,1,unmatched
+ING0394,cajun,1,unmatched
+ING0395,flour tortilla,1,unmatched
+ING0396,little gem lettuce,1,unmatched
+ING0397,salsa,1,ambiguous_review
+ING0400,morning glory,1,unmatched
+ING0409,tamarind pulp,1,unmatched
+ING0410,canned beans,1,unmatched
+ING0413,farine,1,unmatched
+ING0414,cassava flour,1,unmatched
+ING0417,casabe,1,unmatched
+ING0418,turkey ham,1,unmatched
+ING0421,beets,1,ambiguous_review
+ING0423,lobster,1,unmatched
+ING0428,emmentaler cheese,1,unmatched
+ING0429,phyllo dough,1,unmatched
+ING0430,white flour,1,unmatched
+ING0436,bowtie pasta,1,unmatched
+ING0437,jerk,1,unmatched
+ING0438,sun-dried tomatoes,1,exact_unique
+ING0443,enchilada sauce,1,unmatched
+ING0444,shredded monterey jack cheese,1,unmatched
+ING0448,fajita seasoning,1,unmatched
+ING0453,fenugreek,1,unmatched
+ING0459,ground mustard,1,unmatched
+ING0463,gruyere cheese,1,unmatched
+ING0469,zapallo squash,1,unmatched
+ING0474,fromage frais,1,unmatched
+ING0475,chicken bouillon powder,1,unmatched
+ING0476,red wine jelly,1,unmatched
+ING0480,dark chocolate chips,1,unmatched
+ING0485,mars bar,1,unmatched
+ING0486,rice krispies,1,unmatched
+ING0490,freekeh,1,unmatched
+ING0493,beef tomatoes,1,unmatched
+ING0497,mixed spice,1,unmatched
+ING0499,dark soft brown sugar,1,unmatched
+ING0500,rolled oats,1,unmatched
+ING0506,strong white flour,1,unmatched
+ING0511,dried leaves of summer savoury,1,unmatched
+ING0514,cider,1,unmatched
+ING0515,farmers cheese,1,unmatched
+ING0524,cottage cheese,1,exact_unique
+ING0526,ice cubes,1,unmatched
+ING0529,tempura flour,1,unmatched
+ING0535,vinaigrette dressing,1,unmatched
+ING0536,refried beans,1,exact_unique
+ING0537,hard taco shells,1,unmatched
+ING0539,grape tomatoes,1,unmatched
+ING0540,green salsa,1,unmatched
+ING0541,cuban bread,1,unmatched
+ING0543,deli ham,1,unmatched
+ING0545,beef stock cubes,1,unmatched
+ING0546,feather blade beef,1,unmatched
+ING0547,mature cheddar,1,unmatched
+ING0548,toor dal,1,unmatched
+ING0550,mustard seeds,1,unmatched
+ING0551,rye grain,1,unmatched
+ING0553,buttermilk,1,exact_unique
+ING0554,seeds,1,unmatched
+ING0556,pitted dates,1,unmatched
+ING0558,pickled grape leaves,1,unmatched
+ING0561,flat rice noodles,1,unmatched
+ING0563,maria cookies,1,unmatched
+ING0566,buckwheat flour,1,unmatched
+ING0567,dutch stroop,1,unmatched
+ING0572,unsalted beef stock,1,unmatched
+ING0573,shaoxing wine,1,unmatched
+ING0574,mung bean sprouts,1,unmatched
+ING0577,red snapper,1,unmatched
+ING0578,malt vinegar,1,unmatched
+ING0580,pomegranate molasses,1,unmatched
+ING0581,sumac,1,unmatched
+ING0582,chickpea flour,1,unmatched
+ING0583,falafel,1,unmatched
+ING0584,whole black peppercorns,1,unmatched
+ING0589,semi-skimmed milk,1,unmatched
+ING0590,white fish fillets,1,unmatched
+ING0596,graham cracker crumbs,1,unmatched
+ING0597,cream of tartar,1,unmatched
+ING0599,french lentils,1,unmatched
+ING0600,tarragon leaves,1,unmatched
+ING0603,cocoy banana,1,unmatched
+ING0604,crab meay,1,unmatched
+ING0605,frogs legs,1,unmatched
+ING0607,baked beans,1,unmatched
+ING0608,salsa lizano,1,unmatched
+ING0610,cubed feta cheese,1,unmatched
+ING0611,gochujang,1,unmatched
+ING0612,speculaas spice mix,1,unmatched
+ING0613,almond paste,1,unmatched
+ING0615,gingerbread spice,1,unmatched
+ING0616,grape nut cereal,1,unmatched
+ING0618,strong wholemeal flour,1,unmatched
+ING0619,monterey jack cheese,1,unmatched
+ING0620,colby jack cheese,1,unmatched
+ING0621,grits,1,exact_unique
+ING0622,light raisins,1,unmatched
+ING0623,cherry,1,unmatched
+ING0625,date molasses,1,unmatched
+ING0627,wood ear mushrooms,1,unmatched
+ING0632,sweet peppadew peppers,1,unmatched
+ING0633,coarse salt,1,unmatched
+ING0634,whole wheat,1,unmatched
+ING0635,charlotte potatoes,1,unmatched
+ING0638,fine yellow cornmeal,1,unmatched
+ING0643,jumbo shrimp,1,unmatched
+ING0644,unsweetened coconut milk,1,unmatched
+ING0645,ground annatto,1,unmatched
+ING0646,shrimp stock,1,unmatched
+ING0647,caramelized sugar sauce,1,unmatched
+ING0649,dried cherries,1,unmatched
+ING0651,wild garlic leaves,1,unmatched
+ING0652,manchego,1,unmatched
+ING0655,yellow split peas,1,unmatched
+ING0656,kabse spice,1,unmatched
+ING0657,ras el hanout,1,unmatched
+ING0658,fries,1,unmatched
+ING0659,doner meat,1,unmatched
+ING0660,carrot,1,unmatched
+ING0662,lamb fat,1,unmatched
+ING0664,sirloin steak tips,1,unmatched
+ING0666,knafeh,1,unmatched
+ING0667,yellow food colouring,1,unmatched
+ING0671,ground mahleb,1,unmatched
+ING0677,khus khus,1,unmatched
+ING0678,full fat yogurt,1,unmatched
+ING0679,biryani masala,1,unmatched
+ING0680,madras paste,1,unmatched
+ING0681,tomato purée,1,unmatched
+ING0683,vine leaves,1,unmatched
+ING0684,clove,1,unmatched
+ING0685,bulgur wheat,1,unmatched
+ING0686,bun,1,unmatched
+ING0688,sour pork sausage,1,unmatched
+ING0689,pickled garlics,1,unmatched
+ING0690,hot mint,1,unmatched
+ING0692,vegetables,1,ambiguous_review
+ING0697,five spice powder,1,unmatched
+ING0698,dried white corn,1,unmatched
+ING0699,doubanjiang,1,unmatched
+ING0700,fermented black beans,1,unmatched
+ING0702,ground onion,1,unmatched
+ING0703,strained yoghurt,1,unmatched
+ING0704,massaman curry paste,1,unmatched
+ING0705,dried dill,1,unmatched
+ING0706,beef flank steak,1,unmatched
+ING0707,paneer,1,unmatched
+ING0708,almond flour,1,unmatched
+ING0710,pickled scallion heads,1,unmatched
+ING0711,pickled scallion head brine,1,unmatched
+ING0713,baby plum tomatoes,1,unmatched
+ING0714,fresh basil,1,unmatched
+ING0715,farfalle,1,unmatched
+ING0718,beef cutlet,1,unmatched
+ING0720,ready rolled shortcrust pastry,1,unmatched
+ING0721,chopped chive,1,unmatched
+ING0722,dried white navy beans,1,unmatched
+ING0724,mulukhiyah,1,unmatched
+ING0725,chestnuts,1,unmatched
+ING0726,wild mushrooms,1,unmatched
+ING0727,truffle oil,1,unmatched
+ING0728,custard powder,1,unmatched
+ING0732,hot smoked flaked salmon,1,unmatched
+ING0736,white asparagus,1,unmatched
+ING0738,västerbottensost cheese,1,unmatched
+ING0739,glutinous rice,1,unmatched
+ING0740,mung bean paste,1,unmatched
+ING0741,sticky rice flour,1,unmatched
+ING0742,pandan leaves,1,unmatched
+ING0743,taro,1,exact_unique
+ING0744,longan,1,unmatched
+ING0746,sriracha,1,unmatched
+ING0747,ground oats,1,unmatched
+ING0748,sugar syrup,1,unmatched
+ING0749,cooking apples,1,unmatched
+ING0750,vanilla powder,1,unmatched
+ING0751,veal,1,ambiguous_review
+ING0754,dark soy sauce,1,unmatched
+ING0756,padron peppers,1,unmatched
+ING0757,raw yucca,1,unmatched
+ING0758,hake,1,unmatched
+ING0759,panang curry paste,1,unmatched
+ING0761,dried red chillies,1,unmatched
+ING0762,shrimp paste,1,unmatched
+ING0765,green papaya,1,unmatched
+ING0766,unsalted peanuts,1,unmatched
+ING0767,oatmeal,1,unmatched
+ING0768,unflavoured gelatin,1,unmatched
+ING0769,passion fruit pulp,1,unmatched
+ING0770,panquehue cheese,1,unmatched
+ING0771,creamed corn,1,unmatched
+ING0773,peanut cookies,1,unmatched
+ING0775,peanut brittle,1,unmatched
+ING0776,pears,1,unmatched
+ING0778,plum jam,1,unmatched
+ING0780,pilchards,1,unmatched
+ING0781,pistachio paste,1,unmatched
+ING0782,unwaxed lime,1,unmatched
+ING0783,white chocolate,1,unmatched
+ING0784,unsalted pistachio,1,unmatched
+ING0785,oreo cream biscuits,1,unmatched
+ING0786,sevaiiya,1,unmatched
+ING0787,malai,1,unmatched
+ING0788,mixed peppers,1,unmatched
+ING0790,bread rolls,1,unmatched
+ING0791,stale bread,1,unmatched
+ING0792,achiote paste,1,unmatched
+ING0793,baby lettuce leaves,1,unmatched
+ING0794,pomegranate,1,exact_unique
+ING0795,white sauerkraut,1,unmatched
+ING0797,haricot beans,1,unmatched
+ING0798,great northern beans,1,unmatched
+ING0799,lima beans,1,unmatched
+ING0800,banana pepper,1,unmatched
+ING0801,ciabatta,1,unmatched
+ING0802,peach juice,1,unmatched
+ING0803,beef gravy,1,unmatched
+ING0804,cheese curds,1,exact_unique
+ING0805,prahok,1,unmatched
+ING0806,shelled hazelnuts,1,unmatched
+ING0808,soda water,1,unmatched
+ING0809,purple sprouting broccoli,1,unmatched
+ING0810,sweet quark,1,unmatched
+ING0812,pork knuckle,1,unmatched
+ING0813,bouillon cubes,1,unmatched
+ING0814,mackerel,1,unmatched
+ING0815,tamarind ball,1,unmatched
+ING0816,canned tomatoes,1,unmatched
+ING0817,wholegrain bread,1,unmatched
+ING0819,smoky paprika,1,unmatched
+ING0820,pitted black olives,1,unmatched
+ING0821,rigatoni,1,unmatched
+ING0823,baby aubergine,1,unmatched
+ING0825,full fat sour cream,1,unmatched
+ING0826,pimento stuffed olives,1,unmatched
+ING0827,kabanos sausages,1,unmatched
+ING0828,runner beans,1,unmatched
+ING0829,rye,1,ambiguous_review
+ING0830,english muffins,1,unmatched
+ING0831,smoked salmon,1,unmatched
+ING0832,petit pois,1,unmatched
+ING0833,szechuan peppercorns,1,unmatched
+ING0835,caramel,1,unmatched
+ING0836,caramel sauce,1,unmatched
+ING0837,toffee popcorn,1,unmatched
+ING0838,ackee,1,unmatched
+ING0841,vegetable shortening,1,unmatched
+ING0842,saskatoon berries,1,unmatched
+ING0844,sea bass fillets,1,unmatched
+ING0846,monkfish,1,unmatched
+ING0847,baby squid,1,unmatched
+ING0849,chuck roast,1,unmatched
+ING0851,snow peas,1,unmatched
+ING0852,chilli bean paste,1,unmatched
+ING0853,chinese long beans,1,unmatched
+ING0854,dried chillies,1,unmatched
+ING0855,silken tofu,1,unmatched
+ING0856,chinese sesame sauce,1,unmatched
+ING0857,palm hearts,1,unmatched
+ING0858,seasoned rice vinegar,1,unmatched
+ING0860,nougatine,1,unmatched
+ING0861,herring,1,exact_unique
+ING0862,grapefruit,1,unmatched
+ING0863,smoky aïoli,1,unmatched
+ING0864,cashews,1,exact_unique
+ING0865,lean minced beef,1,unmatched
+ING0866,hot beef stock,1,unmatched
+ING0867,pinto beans,1,unmatched
+ING0869,serrano ham,1,unmatched
+ING0870,vine tomatoes,1,unmatched
+ING0871,hot smoked paprika,1,unmatched
+ING0872,penne rigate,1,unmatched
+ING0873,italian seasoning,1,unmatched
+ING0874,parmigiano-reggiano,1,unmatched
+ING0875,can of chickpeas,1,unmatched
+ING0877,fillet of steak,1,unmatched
+ING0878,chinese cabbage,1,unmatched
+ING0879,tabasco sauce,1,unmatched
+ING0881,medjool dates,1,unmatched
+ING0882,ground poppy seeds,1,unmatched
+ING0883,redcurrants,1,unmatched
+ING0885,pineapple juice,1,unmatched
+ING0886,parsnips,1,unmatched
+ING0887,shredded coconut,1,unmatched
+ING0888,wholegrain mustard,1,unmatched
+ING0891,egg noodles,1,unmatched
+ING0892,chinese leaf,1,unmatched
+ING0896,thai fish sauce,1,unmatched
+ING0898,raw frozen prawns,1,unmatched
+ING0900,trout,1,unmatched
+ING0901,baby pak koi,1,unmatched
+ING0902,gruyere,1,unmatched
+ING0903,smoked ham,1,unmatched
+ING0904,marinated tofu,1,unmatched
+ING0905,hoisin sauce,1,exact_unique
+ING0906,galangal paste,1,unmatched
+ING0907,thai chilli jam,1,unmatched
+ING0908,sweet sherry,1,unmatched
+ING0910,dessert rice,1,unmatched
+ING0911,turkey,1,ambiguous_review
+ING0912,turkey mince,1,unmatched
+ING0913,white cornmeal,1,unmatched
+ING0914,raw vegetables,1,unmatched
+ING0915,vegan white wine vinegar,1,unmatched
+ING0916,tempeh,1,exact_unique
+ING0917,flax eggs,1,unmatched
+ING0918,almond milk,1,exact_unique
+ING0919,green red lentils,1,unmatched
+ING0920,vegan butter,1,unmatched
+ING0921,soya milk,1,unmatched
+ING0922,roasted vegetables,1,unmatched
+ING0923,mixed grain,1,unmatched
+ING0924,garlic granules,1,unmatched
+ING0925,toast,1,unmatched
+ING0926,paccheri pasta,1,unmatched
+ING0927,hind shank,1,unmatched
+ING0928,sweet red peppers,1,unmatched
+ING0929,cassaba,1,unmatched
+ING0930,yautia,1,unmatched
+ING0931,white yam,1,unmatched
+ING0932,skirty steak,1,unmatched
+ING0933,sazon,1,unmatched
+ING0934,yellow masarepa,1,unmatched
+ING0935,rainbow trout,1,unmatched
+ING0936,bok choi,1,unmatched
+ING0937,rice vermicelli,1,unmatched
+ING0938,egg rolls,1,unmatched
+ING0939,lamb shanks,1,unmatched
+ING0940,rice flour pancakes,1,unmatched
+ING0941,pork shoulder steaks,1,unmatched
+ING0942,stoned dates,1,unmatched
+ING0943,streaky bacon,1,unmatched
+ING0944,wonton skin,1,unmatched
+ING0945,liquid cheese,1,unmatched
+ING0946,polish kabanos,1,unmatched

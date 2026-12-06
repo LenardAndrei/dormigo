@@ -1,0 +1,9 @@
+﻿equipment_feasibility,candidate_count,percentage
+hot_plate_candidate,147,51.58
+not_feasible_unsupported_equipment,108,37.89
+conditional_hot_plate,16,5.61
+no_cooking_required,6,2.11
+hot_plate_alternative,5,1.75
+kettle_candidate,1,0.35
+needs_manual_review,1,0.35
+toaster_alternative,1,0.35

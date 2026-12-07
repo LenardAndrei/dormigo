@@ -1,0 +1,94 @@
+|--- days_until_expiry <= 27.500
+|   |--- days_until_expiry <= 2.500
+|   |   |--- days_until_expiry <= 0.500
+|   |   |   |--- days_until_expiry <= -0.500
+|   |   |   |   |--- category=grains <= 0.500
+|   |   |   |   |   |--- weights: [27.829, 8721.603] class: 1
+|   |   |   |   |--- category=grains >  0.500
+|   |   |   |   |   |--- weights: [42.517, 981.021] class: 1
+|   |   |   |--- days_until_expiry >  -0.500
+|   |   |   |   |--- user_past_waste_rate_category <= 0.195
+|   |   |   |   |   |--- weights: [80.396, 884.759] class: 1
+|   |   |   |   |--- user_past_waste_rate_category >  0.195
+|   |   |   |   |   |--- weights: [115.183, 3142.665] class: 1
+|   |   |--- days_until_expiry >  0.500
+|   |   |   |--- user_past_waste_rate_category <= 0.188
+|   |   |   |   |--- days_since_added <= 0.500
+|   |   |   |   |   |--- weights: [197.125, 186.861] class: 0
+|   |   |   |   |--- days_since_added >  0.500
+|   |   |   |   |   |--- weights: [476.193, 1477.902] class: 1
+|   |   |   |--- user_past_waste_rate_category >  0.188
+|   |   |   |   |--- days_since_added <= 7.500
+|   |   |   |   |   |--- weights: [909.869, 4721.076] class: 1
+|   |   |   |   |--- days_since_added >  7.500
+|   |   |   |   |   |--- weights: [136.828, 1739.791] class: 1
+|   |--- days_until_expiry >  2.500
+|   |   |--- user_past_waste_rate_category <= 0.286
+|   |   |   |--- days_since_added <= 3.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.126
+|   |   |   |   |   |--- weights: [2936.781, 1373.146] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.126
+|   |   |   |   |   |--- weights: [4136.540, 4079.802] class: 0
+|   |   |   |--- days_since_added >  3.500
+|   |   |   |   |--- days_until_expiry <= 13.500
+|   |   |   |   |   |--- weights: [2302.888, 4442.199] class: 1
+|   |   |   |   |--- days_until_expiry >  13.500
+|   |   |   |   |   |--- weights: [1543.762, 1620.879] class: 1
+|   |   |--- user_past_waste_rate_category >  0.286
+|   |   |   |--- days_until_expiry <= 15.500
+|   |   |   |   |--- days_since_added <= 6.500
+|   |   |   |   |   |--- weights: [3807.225, 8364.868] class: 1
+|   |   |   |   |--- days_since_added >  6.500
+|   |   |   |   |   |--- weights: [1155.696, 4997.121] class: 1
+|   |   |   |--- days_until_expiry >  15.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.598
+|   |   |   |   |   |--- weights: [2317.576, 3204.952] class: 1
+|   |   |   |   |--- user_past_waste_rate_item >  0.598
+|   |   |   |   |   |--- weights: [170.842, 594.558] class: 1
+|--- days_until_expiry >  27.500
+|   |--- days_until_expiry <= 59.500
+|   |   |--- days_since_added <= 11.500
+|   |   |   |--- user_past_waste_rate_item <= 0.191
+|   |   |   |   |--- category=vegetables <= 0.500
+|   |   |   |   |   |--- weights: [1464.912, 550.674] class: 0
+|   |   |   |   |--- category=vegetables >  0.500
+|   |   |   |   |   |--- weights: [906.004, 140.146] class: 0
+|   |   |   |--- user_past_waste_rate_item >  0.191
+|   |   |   |   |--- category=vegetables <= 0.500
+|   |   |   |   |   |--- weights: [928.422, 846.538] class: 0
+|   |   |   |   |--- category=vegetables >  0.500
+|   |   |   |   |   |--- weights: [2075.614, 1007.918] class: 0
+|   |   |--- days_since_added >  11.500
+|   |   |   |--- user_past_waste_rate_item <= 0.241
+|   |   |   |   |--- user_past_waste_rate_item <= 0.045
+|   |   |   |   |   |--- weights: [318.493, 110.418] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.045
+|   |   |   |   |   |--- weights: [952.386, 836.628] class: 0
+|   |   |   |--- user_past_waste_rate_item >  0.241
+|   |   |   |   |--- category=vegetables <= 0.500
+|   |   |   |   |   |--- weights: [415.123, 966.865] class: 1
+|   |   |   |   |--- category=vegetables >  0.500
+|   |   |   |   |   |--- weights: [217.997, 251.979] class: 1
+|   |--- days_until_expiry >  59.500
+|   |   |--- storage=freezer <= 0.500
+|   |   |   |--- days_since_added <= 13.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.333
+|   |   |   |   |   |--- weights: [21955.125, 2709.487] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.333
+|   |   |   |   |   |--- weights: [921.464, 301.526] class: 0
+|   |   |   |--- days_since_added >  13.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.140
+|   |   |   |   |   |--- weights: [3855.153, 770.094] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.140
+|   |   |   |   |   |--- weights: [2410.340, 932.890] class: 0
+|   |   |--- storage=freezer >  0.500
+|   |   |   |--- user_past_waste_rate_item <= 0.072
+|   |   |   |   |--- quantity_norm <= 2.500
+|   |   |   |   |   |--- weights: [600.653, 14.156] class: 0
+|   |   |   |   |--- quantity_norm >  2.500
+|   |   |   |   |   |--- weights: [152.289, 48.131] class: 0
+|   |   |   |--- user_past_waste_rate_item >  0.072
+|   |   |   |   |--- user_past_waste_rate_category <= 0.462
+|   |   |   |   |   |--- weights: [4676.122, 2126.254] class: 0
+|   |   |   |   |--- user_past_waste_rate_category >  0.462
+|   |   |   |   |   |--- weights: [265.153, 325.591] class: 1

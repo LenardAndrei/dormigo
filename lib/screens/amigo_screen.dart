@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../ai/waste_risk_insights.dart';
 import '../database/seed_data.dart';
 import '../providers/auth_provider.dart';
 import '../providers/pantry_provider.dart';
@@ -430,11 +431,15 @@ class _AmigoChat extends ChangeNotifier {
         .map((e) => _normalizeIngredient(e.name))
         .toSet();
     final equip = provider.selectedEquipment;
+    // Waste Risk Predictor: the 3 items this student is most likely to waste.
+    final risky = provider.topWasteRisks(limit: 3);
 
     await Future<void>.delayed(const Duration(milliseconds: 700));
     if (session != _session) return;
 
-    messages.add(_buildAmigoReply(trimmed, validNormalizedPantry, equip));
+    messages.add(
+      _buildAmigoReply(trimmed, validNormalizedPantry, equip, risky),
+    );
     typing = false;
     notifyListeners();
   }
@@ -453,8 +458,40 @@ Map<String, dynamic> _buildAmigoReply(
   String query,
   Set<String> validNormalizedPantry,
   Set<String> selectedEquip,
+  List<WasteRiskInsight> risky,
 ) {
   final q = query.toLowerCase();
+
+  final wantsWasteRisk = q.contains('waste') ||
+      q.contains('risk') ||
+      q.contains('use first') ||
+      q.contains('use today') ||
+      q.contains('going bad') ||
+      q.contains('spoil') ||
+      q.contains('expir') ||
+      q.contains('should i use');
+
+  if (wantsWasteRisk) {
+    // Only mention items with a meaningful risk (>= 30%).
+    final atRisk = risky.where((r) => r.risk >= 0.3).toList();
+    if (atRisk.isEmpty) {
+      return {
+        'isUser': false,
+        'text':
+            "Nothing in your pantry looks likely to go to waste right now — nice work! I'll flag anything that starts slipping.",
+      };
+    }
+    final lines = [
+      for (final r in atRisk) '• ${r.item.name} (${r.percent}%): ${r.reason}',
+    ].join('\n');
+    final basis = atRisk.first.personalized
+        ? 'based on your habits'
+        : 'based on how students usually use these foods (I learn your habits as you mark items used or discarded)';
+    return {
+      'isUser': false,
+      'text': 'Here is what you are most likely to waste, $basis:\n$lines',
+    };
+  }
 
   final wantsSwap = q.contains('swap') ||
       q.contains('substitute') ||
@@ -633,6 +670,10 @@ class _AmigoPanelState extends State<_AmigoPanel> {
       {
         'icon': Icons.calendar_today_rounded,
         'text': 'Plan 3 cheap dinners for this week',
+      },
+      {
+        'icon': Icons.eco_rounded,
+        'text': 'What should I use first so nothing goes to waste?',
       },
     ];
   }

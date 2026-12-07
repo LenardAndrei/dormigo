@@ -1,0 +1,5 @@
+# Waste Risk Predictor - Python 3.10+
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8

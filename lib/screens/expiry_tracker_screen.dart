@@ -59,10 +59,40 @@ class _ExpiryTrackerScreenState extends State<ExpiryTrackerScreen> {
   @override
   Widget build(BuildContext context) {
     final provider = context.watch<PantryProvider>();
-    final thisWeek = provider.expiringThisWeek;
     final later = provider.expiringLater;
     final expired = provider.expiredItems;
-    final urgent = provider.urgentItem;
+
+    // Waste Risk Predictor: items likely to be wasted go first; the rest keep
+    // the soonest-expiry order (original position breaks ties).
+    final byExpiry = provider.expiringThisWeek;
+    final position = {
+      for (var i = 0; i < byExpiry.length; i++) byExpiry[i].id: i,
+    };
+    double rank(PantryItem i) {
+      final r = provider.wasteRiskFor(i);
+      return r.isLikelyWasted ? r.risk : -1;
+    }
+
+    final thisWeek = [...byExpiry]
+      ..sort((a, b) {
+        final byRisk = rank(b).compareTo(rank(a));
+        return byRisk != 0
+            ? byRisk
+            : position[a.id]!.compareTo(position[b.id]!);
+      });
+
+    // "Use First!" banner: the riskiest item expiring within 3 days.
+    final urgentCandidates = thisWeek
+        .where((i) => i.daysUntilExpiry! <= 3)
+        .toList();
+    final urgent = urgentCandidates.isEmpty
+        ? provider.urgentItem
+        : urgentCandidates.reduce(
+            (a, b) =>
+                provider.wasteRiskFor(b).risk > provider.wasteRiskFor(a).risk
+                ? b
+                : a,
+          );
 
     final displayedList = _selectedFilter == 0
         ? thisWeek
@@ -267,6 +297,9 @@ class _ExpiryTrackerScreenState extends State<ExpiryTrackerScreen> {
               ...displayedList.map((item) {
                 final days = item.daysUntilExpiry;
                 final isUrgent = days != null && days <= 3;
+                final risk = provider.wasteRiskFor(item);
+                final showRiskBadge =
+                    _selectedFilter != 2 && risk.isLikelyWasted;
                 final badgeColor = isUrgent
                     ? const Color(0xFFF6E2B3)
                     : AppColors.paleGreen;
@@ -320,6 +353,13 @@ class _ExpiryTrackerScreenState extends State<ExpiryTrackerScreen> {
                                 color: AppColors.textMuted,
                               ),
                             ),
+                            if (showRiskBadge) ...[
+                              const SizedBox(height: 5),
+                              _WasteRiskBadge(
+                                percent: risk.percent,
+                                personalized: risk.personalized,
+                              ),
+                            ],
                             const SizedBox(height: 6),
                             ClipRRect(
                               borderRadius: BorderRadius.circular(4),
@@ -452,6 +492,52 @@ class _ExpiryTrackerScreenState extends State<ExpiryTrackerScreen> {
       case FoodCategory.other:
         return '🥫';
     }
+  }
+}
+
+/// "Likely to be wasted" pill from the Waste Risk Predictor (risk >= 60%).
+class _WasteRiskBadge extends StatelessWidget {
+  final int percent;
+  final bool personalized;
+
+  const _WasteRiskBadge({required this.percent, required this.personalized});
+
+  @override
+  Widget build(BuildContext context) {
+    return Tooltip(
+      message: personalized
+          ? '$percent% chance this ends up discarded, based on your habits'
+          : '$percent% chance this ends up discarded, based on typical student habits',
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+        decoration: BoxDecoration(
+          color: AppColors.alertBg,
+          borderRadius: BorderRadius.circular(10),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Icon(
+              Icons.warning_amber_rounded,
+              size: 12,
+              color: AppColors.alertText,
+            ),
+            const SizedBox(width: 4),
+            // Flexible so narrow phones wrap the label instead of overflowing.
+            Flexible(
+              child: Text(
+                'Likely to be wasted · $percent%',
+                style: const TextStyle(
+                  fontSize: 10.5,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.alertText,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
 

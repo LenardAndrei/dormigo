@@ -1,0 +1,584 @@
+{
+  "cases": [
+    {
+      "item_name": "Instant Ramen",
+      "category": "grains",
+      "storage": "shelf",
+      "quantity": 5.0,
+      "unit": "pcs",
+      "days_until_expiry": null,
+      "days_since_added": 4,
+      "history": {
+        "n_total": 2,
+        "n_cat": 0,
+        "d_cat": 0,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "grains",
+        "storage": "shelf",
+        "days_until_expiry": 60.0,
+        "days_since_added": 4.0,
+        "quantity_norm": 1.25,
+        "user_past_waste_rate_item": 0.12747559274755926,
+        "user_past_waste_rate_category": 0.12747559274755926,
+        "user_history_count": 2.0
+      },
+      "p_lr": 0.08913443171428334,
+      "p_lr_uncalibrated": 0.14837012692248108,
+      "p_tree": 0.10985321326165047
+    },
+    {
+      "item_name": "Butter",
+      "category": "dairy",
+      "storage": "fridge",
+      "quantity": 250.0,
+      "unit": "g",
+      "days_until_expiry": 56,
+      "days_since_added": 0,
+      "history": {
+        "n_total": 1,
+        "n_cat": 0,
+        "d_cat": 0,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "dairy",
+        "storage": "fridge",
+        "days_until_expiry": 56.0,
+        "days_since_added": 0.0,
+        "quantity_norm": 0.5,
+        "user_past_waste_rate_item": 0.26982097186700765,
+        "user_past_waste_rate_category": 0.26982097186700765,
+        "user_history_count": 1.0
+      },
+      "p_lr": 0.2626061183475015,
+      "p_lr_uncalibrated": 0.39343383434397383,
+      "p_tree": 0.4769335511985364
+    },
+    {
+      "item_name": "Eggs",
+      "category": "protein",
+      "storage": "shelf",
+      "quantity": 12.0,
+      "unit": "pcs",
+      "days_until_expiry": -7,
+      "days_since_added": 19,
+      "history": {
+        "n_total": 123,
+        "n_cat": 35,
+        "d_cat": 12,
+        "n_item": 1,
+        "d_item": 0
+      },
+      "features": {
+        "category": "protein",
+        "storage": "shelf",
+        "days_until_expiry": -7.0,
+        "days_since_added": 19.0,
+        "quantity_norm": 3.0,
+        "user_past_waste_rate_item": 0.24392298604860488,
+        "user_past_waste_rate_category": 0.3252306480648065,
+        "user_history_count": 100.0
+      },
+      "p_lr": 0.991200166688828,
+      "p_lr_uncalibrated": 0.995614992897558,
+      "p_tree": 0.9968192840379981
+    },
+    {
+      "item_name": "String Beans",
+      "category": "vegetables",
+      "storage": "fridge",
+      "quantity": 500.0,
+      "unit": "g",
+      "days_until_expiry": -3,
+      "days_since_added": 7,
+      "history": {
+        "n_total": 140,
+        "n_cat": 56,
+        "d_cat": 8,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "vegetables",
+        "storage": "fridge",
+        "days_until_expiry": -3.0,
+        "days_since_added": 7.0,
+        "quantity_norm": 1.0,
+        "user_past_waste_rate_item": 0.15988238760452833,
+        "user_past_waste_rate_category": 0.15988238760452833,
+        "user_history_count": 100.0
+      },
+      "p_lr": 0.9447051398360381,
+      "p_lr_uncalibrated": 0.9708566342252869,
+      "p_tree": 0.9968192840379981
+    },
+    {
+      "item_name": "Eggs",
+      "category": "protein",
+      "storage": "shelf",
+      "quantity": 12.0,
+      "unit": "pcs",
+      "days_until_expiry": 2,
+      "days_since_added": 8,
+      "history": {
+        "n_total": 92,
+        "n_cat": 20,
+        "d_cat": 7,
+        "n_item": 3,
+        "d_item": 1
+      },
+      "features": {
+        "category": "protein",
+        "storage": "shelf",
+        "days_until_expiry": 2.0,
+        "days_since_added": 8.0,
+        "quantity_norm": 3.0,
+        "user_past_waste_rate_item": 0.32685118511851186,
+        "user_past_waste_rate_category": 0.3203690369036904,
+        "user_history_count": 92.0
+      },
+      "p_lr": 0.7136115927757695,
+      "p_lr_uncalibrated": 0.8244555005057626,
+      "p_tree": 0.9270879226074837
+    },
+    {
+      "item_name": "Pandesal",
+      "category": "grains",
+      "storage": "shelf",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "days_until_expiry": 3,
+      "days_since_added": 0,
+      "history": {
+        "n_total": 33,
+        "n_cat": 10,
+        "d_cat": 1,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "grains",
+        "storage": "shelf",
+        "days_until_expiry": 3.0,
+        "days_since_added": 0.0,
+        "quantity_norm": 2.5,
+        "user_past_waste_rate_item": 0.10915853091585309,
+        "user_past_waste_rate_category": 0.10915853091585309,
+        "user_history_count": 33.0
+      },
+      "p_lr": 0.30729612448618754,
+      "p_lr_uncalibrated": 0.44785170268720126,
+      "p_tree": 0.31860081639551735
+    },
+    {
+      "item_name": "Cheese Slices",
+      "category": "dairy",
+      "storage": "fridge",
+      "quantity": 12.0,
+      "unit": "pcs",
+      "days_until_expiry": 18,
+      "days_since_added": 2,
+      "history": {
+        "n_total": 29,
+        "n_cat": 4,
+        "d_cat": 4,
+        "n_item": 1,
+        "d_item": 1
+      },
+      "features": {
+        "category": "dairy",
+        "storage": "fridge",
+        "days_until_expiry": 18.0,
+        "days_since_added": 2.0,
+        "quantity_norm": 3.0,
+        "user_past_waste_rate_item": 0.6957587382779199,
+        "user_past_waste_rate_category": 0.5943449843705598,
+        "user_history_count": 29.0
+      },
+      "p_lr": 0.6989786155659571,
+      "p_lr_uncalibrated": 0.8138217201540712,
+      "p_tree": 0.7767939415991777
+    },
+    {
+      "item_name": "Soy Sauce",
+      "category": "other",
+      "storage": "shelf",
+      "quantity": 1.0,
+      "unit": "L",
+      "days_until_expiry": null,
+      "days_since_added": 11,
+      "history": {
+        "n_total": 139,
+        "n_cat": 10,
+        "d_cat": 0,
+        "n_item": 1,
+        "d_item": 0
+      },
+      "features": {
+        "category": "other",
+        "storage": "shelf",
+        "days_until_expiry": 60.0,
+        "days_since_added": 11.0,
+        "quantity_norm": 1.0,
+        "user_past_waste_rate_item": 0.013620071684587814,
+        "user_past_waste_rate_category": 0.01816009557945042,
+        "user_history_count": 100.0
+      },
+      "p_lr": 0.07428814856427658,
+      "p_lr_uncalibrated": 0.12462985183164316,
+      "p_tree": 0.10985321326165047
+    },
+    {
+      "item_name": "Instant Ramen",
+      "category": "grains",
+      "storage": "shelf",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "days_until_expiry": 126,
+      "days_since_added": 3,
+      "history": {
+        "n_total": 59,
+        "n_cat": 13,
+        "d_cat": 0,
+        "n_item": 2,
+        "d_item": 0
+      },
+      "features": {
+        "category": "grains",
+        "storage": "shelf",
+        "days_until_expiry": 60.0,
+        "days_since_added": 3.0,
+        "quantity_norm": 2.5,
+        "user_past_waste_rate_item": 0.021245932124593213,
+        "user_past_waste_rate_category": 0.03540988687432202,
+        "user_history_count": 59.0
+      },
+      "p_lr": 0.07455997835228602,
+      "p_lr_uncalibrated": 0.125068609906491,
+      "p_tree": 0.10985321326165047
+    },
+    {
+      "item_name": "Spinach",
+      "category": "vegetables",
+      "storage": "fridge",
+      "quantity": 500.0,
+      "unit": "g",
+      "days_until_expiry": 3,
+      "days_since_added": 0,
+      "history": {
+        "n_total": 70,
+        "n_cat": 28,
+        "d_cat": 15,
+        "n_item": 1,
+        "d_item": 1
+      },
+      "features": {
+        "category": "vegetables",
+        "storage": "fridge",
+        "days_until_expiry": 3.0,
+        "days_since_added": 0.0,
+        "quantity_norm": 1.0,
+        "user_past_waste_rate_item": 0.6307460373608234,
+        "user_past_waste_rate_category": 0.5076613831477645,
+        "user_history_count": 70.0
+      },
+      "p_lr": 0.8369201757553245,
+      "p_lr_uncalibrated": 0.9073801899809097,
+      "p_tree": 0.6872169190014048
+    },
+    {
+      "item_name": "Hotdog",
+      "category": "protein",
+      "storage": "freezer",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "days_until_expiry": 75,
+      "days_since_added": 11,
+      "history": {
+        "n_total": 197,
+        "n_cat": 70,
+        "d_cat": 21,
+        "n_item": 8,
+        "d_item": 2
+      },
+      "features": {
+        "category": "protein",
+        "storage": "freezer",
+        "days_until_expiry": 60.0,
+        "days_since_added": 11.0,
+        "quantity_norm": 1.5,
+        "user_past_waste_rate_item": 0.2618517306276082,
+        "user_past_waste_rate_category": 0.2934563456345634,
+        "user_history_count": 100.0
+      },
+      "p_lr": 0.22959967934023323,
+      "p_lr_uncalibrated": 0.35111428653422927,
+      "p_tree": 0.3125751312899929
+    },
+    {
+      "item_name": "Pandesal",
+      "category": "grains",
+      "storage": "shelf",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "days_until_expiry": -1,
+      "days_since_added": 4,
+      "history": {
+        "n_total": 39,
+        "n_cat": 12,
+        "d_cat": 1,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "grains",
+        "storage": "shelf",
+        "days_until_expiry": -1.0,
+        "days_since_added": 4.0,
+        "quantity_norm": 2.5,
+        "user_past_waste_rate_item": 0.09631635080810567,
+        "user_past_waste_rate_category": 0.09631635080810566,
+        "user_history_count": 39.0
+      },
+      "p_lr": 0.6991301574589435,
+      "p_lr_uncalibrated": 0.8139327594792778,
+      "p_tree": 0.9584605389710015
+    },
+    {
+      "item_name": "Crackers",
+      "category": "other",
+      "storage": "shelf",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "days_until_expiry": 75,
+      "days_since_added": 2,
+      "history": {
+        "n_total": 151,
+        "n_cat": 11,
+        "d_cat": 1,
+        "n_item": 2,
+        "d_item": 0
+      },
+      "features": {
+        "category": "other",
+        "storage": "shelf",
+        "days_until_expiry": 60.0,
+        "days_since_added": 2.0,
+        "quantity_norm": 0.5,
+        "user_past_waste_rate_item": 0.04771505376344086,
+        "user_past_waste_rate_category": 0.07952508960573476,
+        "user_history_count": 100.0
+      },
+      "p_lr": 0.05211718195383702,
+      "p_lr_uncalibrated": 0.08833912116381348,
+      "p_tree": 0.10985321326165047
+    },
+    {
+      "item_name": "Peanut Butter",
+      "category": "other",
+      "storage": "shelf",
+      "quantity": 340.0,
+      "unit": "g",
+      "days_until_expiry": 114,
+      "days_since_added": 13,
+      "history": {
+        "n_total": 85,
+        "n_cat": 12,
+        "d_cat": 0,
+        "n_item": 1,
+        "d_item": 0
+      },
+      "features": {
+        "category": "other",
+        "storage": "shelf",
+        "days_until_expiry": 60.0,
+        "days_since_added": 13.0,
+        "quantity_norm": 0.68,
+        "user_past_waste_rate_item": 0.012017710309930424,
+        "user_past_waste_rate_category": 0.0160236137465739,
+        "user_history_count": 85.0
+      },
+      "p_lr": 0.07720981394067933,
+      "p_lr_uncalibrated": 0.12933773057688783,
+      "p_tree": 0.10985321326165047
+    },
+    {
+      "item_name": "Spinach",
+      "category": "vegetables",
+      "storage": "fridge",
+      "quantity": 500.0,
+      "unit": "g",
+      "days_until_expiry": -3,
+      "days_since_added": 9,
+      "history": {
+        "n_total": 68,
+        "n_cat": 31,
+        "d_cat": 15,
+        "n_item": 2,
+        "d_item": 2
+      },
+      "features": {
+        "category": "vegetables",
+        "storage": "fridge",
+        "days_until_expiry": -3.0,
+        "days_since_added": 9.0,
+        "quantity_norm": 1.0,
+        "user_past_waste_rate_item": 0.6792137607312705,
+        "user_past_waste_rate_category": 0.4653562678854508,
+        "user_history_count": 68.0
+      },
+      "p_lr": 0.9871720753342127,
+      "p_lr_uncalibrated": 0.9935518556896301,
+      "p_tree": 0.9968192840379981
+    },
+    {
+      "item_name": "Ketchup",
+      "category": "other",
+      "storage": "fridge",
+      "quantity": 550.0,
+      "unit": "g",
+      "days_until_expiry": 175,
+      "days_since_added": 2,
+      "history": {
+        "n_total": 12,
+        "n_cat": 1,
+        "d_cat": 0,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "other",
+        "storage": "fridge",
+        "days_until_expiry": 60.0,
+        "days_since_added": 2.0,
+        "quantity_norm": 1.1,
+        "user_past_waste_rate_item": 0.04540023894862605,
+        "user_past_waste_rate_category": 0.04540023894862605,
+        "user_history_count": 12.0
+      },
+      "p_lr": 0.1307883462431771,
+      "p_lr_uncalibrated": 0.21255064871992504,
+      "p_tree": 0.10985321326165047
+    },
+    {
+      "item_name": "Sardines",
+      "category": "protein",
+      "storage": "shelf",
+      "quantity": 5.0,
+      "unit": "pcs",
+      "days_until_expiry": null,
+      "days_since_added": 26,
+      "history": {
+        "n_total": 38,
+        "n_cat": 4,
+        "d_cat": 1,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "protein",
+        "storage": "shelf",
+        "days_until_expiry": 60.0,
+        "days_since_added": 26.0,
+        "quantity_norm": 1.25,
+        "user_past_waste_rate_item": 0.22324732473247325,
+        "user_past_waste_rate_category": 0.22324732473247325,
+        "user_history_count": 38.0
+      },
+      "p_lr": 0.31185425038357817,
+      "p_lr_uncalibrated": 0.45322398797639923,
+      "p_tree": 0.2790385386361187
+    },
+    {
+      "item_name": "Eggs",
+      "category": "protein",
+      "storage": "fridge",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "days_until_expiry": 8,
+      "days_since_added": 10,
+      "history": {
+        "n_total": 98,
+        "n_cat": 23,
+        "d_cat": 6,
+        "n_item": 5,
+        "d_item": 1
+      },
+      "features": {
+        "category": "protein",
+        "storage": "fridge",
+        "days_until_expiry": 8.0,
+        "days_since_added": 10.0,
+        "quantity_norm": 1.5,
+        "user_past_waste_rate_item": 0.21887356146328918,
+        "user_past_waste_rate_category": 0.25032949723543785,
+        "user_history_count": 98.0
+      },
+      "p_lr": 0.30584665858241594,
+      "p_lr_uncalibrated": 0.4461365963491124,
+      "p_tree": 0.6585829464584674
+    },
+    {
+      "item_name": "Corned Beef",
+      "category": "protein",
+      "storage": "shelf",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "days_until_expiry": 599,
+      "days_since_added": 1,
+      "history": {
+        "n_total": 13,
+        "n_cat": 3,
+        "d_cat": 1,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "protein",
+        "storage": "shelf",
+        "days_until_expiry": 60.0,
+        "days_since_added": 1.0,
+        "quantity_norm": 0.75,
+        "user_past_waste_rate_item": 0.2511532403240324,
+        "user_past_waste_rate_category": 0.2511532403240324,
+        "user_history_count": 13.0
+      },
+      "p_lr": 0.1259372501535249,
+      "p_lr_uncalibrated": 0.2052588211095797,
+      "p_tree": 0.10985321326165047
+    },
+    {
+      "item_name": "Cheese Slices",
+      "category": "dairy",
+      "storage": "fridge",
+      "quantity": 12.0,
+      "unit": "pcs",
+      "days_until_expiry": 23,
+      "days_since_added": 1,
+      "history": {
+        "n_total": 7,
+        "n_cat": 0,
+        "d_cat": 0,
+        "n_item": 0,
+        "d_item": 0
+      },
+      "features": {
+        "category": "dairy",
+        "storage": "fridge",
+        "days_until_expiry": 23.0,
+        "days_since_added": 1.0,
+        "quantity_norm": 3.0,
+        "user_past_waste_rate_item": 0.26982097186700765,
+        "user_past_waste_rate_category": 0.26982097186700765,
+        "user_history_count": 7.0
+      },
+      "p_lr": 0.402200397597498,
+      "p_lr_uncalibrated": 0.5534125939372873,
+      "p_tree": 0.49654724807076717
+    }
+  ]
+}

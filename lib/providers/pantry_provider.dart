@@ -4,9 +4,22 @@ import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../ai/user_history.dart';
+import '../ai/waste_risk_insights.dart';
+import '../ai/waste_risk_model.dart';
 import '../database/db_helper.dart';
 import '../database/seed_data.dart';
+import '../models/pantry_event.dart';
 import '../models/pantry_item.dart';
+
+/// Discard stats for one category, from pantry_events.
+class CategoryWasteStat {
+  final FoodCategory category;
+  final int discarded;
+  final int total;
+  const CategoryWasteStat(this.category, this.discarded, this.total);
+  double get rate => total == 0 ? 0 : discarded / total;
+}
 
 class PantryProvider extends ChangeNotifier {
   final List<PantryItem> _items = [];
@@ -14,6 +27,80 @@ class PantryProvider extends ChangeNotifier {
   final Set<String> _locallyAddedIds = {};
   final Map<String, String> _localImageByItemId = {};
   final Map<String, int> _itemMutationVersion = {};
+
+  /// Used/discarded history (pantry_events). Loaded from Supabase for
+  /// signed-in users; kept in memory only for guests.
+  final List<PantryEvent> _events = [];
+  List<PantryEvent> get events => List.unmodifiable(_events);
+
+  // --- Waste Risk Predictor -------------------------------------------------
+  // Risk depends on today's date (days until expiry / since added) and on the
+  // event history, so it is cached per item for the current day and the cache
+  // is dropped on every state change, on a new day and on app resume.
+  final Map<String, WasteRiskInsight> _riskCache = {};
+  UserHistory? _historyCache;
+  DateTime? _riskDay;
+
+  @override
+  void notifyListeners() {
+    _riskCache.clear();
+    _historyCache = null;
+    super.notifyListeners();
+  }
+
+  /// Forces a recompute (called when the app is opened / resumed).
+  void refreshWasteRisk() => notifyListeners();
+
+  UserHistory get userHistory =>
+      _historyCache ??= UserHistory.fromEvents(_events);
+
+  /// Predicted risk (0..1) plus a plain-language reason for [item].
+  WasteRiskInsight wasteRiskFor(PantryItem item) {
+    final now = DateTime.now();
+    final day = DateTime(now.year, now.month, now.day);
+    if (_riskDay != day) {
+      _riskDay = day;
+      _riskCache.clear();
+    }
+    return _riskCache.putIfAbsent(item.id, () {
+      final history = userHistory;
+      final f = computeWasteRiskFeatures(item, history, now: now);
+      return WasteRiskInsight(
+        item: item,
+        risk: wasteRiskFromFeatures(f),
+        reason: wasteRiskReason(item, history, f),
+        personalized: history.totalCount >= 3,
+      );
+    });
+  }
+
+  /// Highest-risk items first (used by Amigo).
+  List<WasteRiskInsight> topWasteRisks({int limit = 3}) {
+    final all = _items.map(wasteRiskFor).toList()
+      ..sort((a, b) => b.risk.compareTo(a.risk));
+    return all.take(limit).toList();
+  }
+
+  /// Categories with the most discarded items in pantry_events.
+  List<CategoryWasteStat> get mostWastedCategories {
+    final total = <FoodCategory, int>{};
+    final discarded = <FoodCategory, int>{};
+    for (final e in _events) {
+      total[e.category] = (total[e.category] ?? 0) + 1;
+      if (e.isDiscarded) {
+        discarded[e.category] = (discarded[e.category] ?? 0) + 1;
+      }
+    }
+    final stats =
+        [
+          for (final c in discarded.keys)
+            CategoryWasteStat(c, discarded[c]!, total[c]!),
+        ]..sort((a, b) {
+          final byCount = b.discarded.compareTo(a.discarded);
+          return byCount != 0 ? byCount : b.rate.compareTo(a.rate);
+        });
+    return stats;
+  }
 
   Future<void> _mutationChain = Future<void>.value();
   Future<void>? _activeLoadFuture;
@@ -145,6 +232,7 @@ class PantryProvider extends ChangeNotifier {
     _locallyAddedIds.clear();
     _localImageByItemId.clear();
     _itemMutationVersion.clear();
+    _events.clear();
     _savedRecipeTitles.clear();
     _shoppingList.clear();
     _selectedEquipment
@@ -274,6 +362,9 @@ class PantryProvider extends ChangeNotifier {
           ..addAll(fetched)
           ..addAll(pendingLocal);
       }
+
+      await _loadEvents(generation);
+      if (generation != _loadGeneration) return;
 
       final equip = await DbHelper.instance.fetchUserEquipment();
       if (generation != _loadGeneration) return;
@@ -610,6 +701,36 @@ class PantryProvider extends ChangeNotifier {
     });
   }
 
+  /// Replaces in-memory events with the user's Supabase history. A failure
+  /// (e.g. the migration has not been applied yet) keeps whatever is in memory
+  /// so the rest of the app still loads.
+  Future<void> _loadEvents(int generation) async {
+    try {
+      final rows = await DbHelper.instance.fetchPantryEvents();
+      if (generation != _loadGeneration) return;
+      _events
+        ..clear()
+        ..addAll(rows.map(PantryEvent.fromMap));
+    } catch (e) {
+      debugPrint('pantry_events load skipped: $e');
+    }
+  }
+
+  /// Records what happened to [item]. Always kept in memory; also written to
+  /// Supabase for signed-in users. Logging is best-effort: it must never undo
+  /// or block the user's used/discard action.
+  Future<void> _logEvent(PantryItem item, PantryAction action) async {
+    final event = PantryEvent.fromItem(item, action);
+    _events.add(event);
+    notifyListeners();
+    if (!_hasAuthenticatedUser) return;
+    try {
+      await DbHelper.instance.insertPantryEvent(event.toInsertMap());
+    } catch (e) {
+      debugPrint('pantry_events insert failed: $e');
+    }
+  }
+
   Future<void> resolveItemStatus(String id, String status) {
     return _enqueueMutation(() async {
       final generation = _loadGeneration;
@@ -642,6 +763,13 @@ class PantryProvider extends ChangeNotifier {
           }
           rethrow;
         }
+      }
+
+      // Status change succeeded (or guest mode): log the outcome for the
+      // Waste Risk Predictor.
+      final action = PantryEvent.actionForStatus(status);
+      if (action != null && generation == _loadGeneration) {
+        await _logEvent(removed, action);
       }
     });
   }

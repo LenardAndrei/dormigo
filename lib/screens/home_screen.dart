@@ -7,10 +7,10 @@ import '../models/pantry_item.dart';
 import '../providers/auth_provider.dart';
 import '../providers/pantry_provider.dart';
 import '../utils/theme.dart';
-import '../widgets/placeholder_screen.dart';
 import 'amigo_screen.dart';
 import 'dorm_equipment_screen.dart';
 import 'expiry_tracker_screen.dart';
+import 'waste_stats_screen.dart';
 
 /// Figma screen 03.
 class HomeScreen extends StatefulWidget {
@@ -513,12 +513,7 @@ class _HomeScreenState extends State<HomeScreen> {
         _QuickAction(
           icon: Icons.bar_chart,
           label: 'View Stats',
-          onTap: () => _push(
-            Scaffold(
-              appBar: AppBar(title: const Text('Waste Stats')),
-              body: const PlaceholderScreen(title: 'Waste Stats'),
-            ),
-          ),
+          onTap: () => _push(const WasteStatsScreen()),
         ),
         _QuickAction(
           icon: Icons.shopping_basket_outlined,

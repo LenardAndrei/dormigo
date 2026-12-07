@@ -49,3 +49,7 @@ app.*.map.json
 
 .env
 .env.local
+
+# Waste Risk Predictor (ML)
+ml/.venv/
+ml/results/models.pkl

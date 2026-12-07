@@ -1,0 +1,23 @@
+﻿ingredient_id,ingredient_name,product_id,food_name,matched_occurrences,unique_recipes
+ING0071,parsley,611,Parsley,111,106
+ING0010,ginger,286,Ginger root,56,56
+ING0082,chicken stock,486,Chicken broth/stock/consommé,53,53
+ING0162,bread,574,Bread,25,25
+ING0164,cherry tomatoes,600,Cherry tomatoes,17,17
+ING0153,white wine,463,White wine,16,16
+ING0266,red wine,462,Red wine,9,9
+ING0676,thai red curry paste,560,Thai red curry paste,9,9
+ING0023,ground pork,73,Pork,8,8
+ING0155,squid,152,Squid,8,8
+ING0232,raspberries,482,Raspberries,7,7
+ING0579,strawberries,481,Strawberries,7,7
+ING0309,coconut cream,601,Coconut cream,6,6
+ING0398,kale,423,Kale,6,6
+ING0510,asparagus,271,Asparagus,4,4
+ING0520,corn on the cob,282,Corn on the cob,3,3
+ING0522,corned beef,81,Corned beef,3,3
+ING0811,rhubarb,300,Rhubarb,2,2
+ING0794,pomegranate,269,Pomegranate,1,1
+ING0536,refried beans,499,Refried beans,1,1
+ING0743,taro,305,Taro,1,1
+ING0916,tempeh,328,Tempeh,1,1

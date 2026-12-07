@@ -1,0 +1,6 @@
+﻿match_status,unique_ingredients,recipe_ingredient_records
+exact_unique,90,1754
+manual_approved,17,1227
+proposed_manual_review,7,561
+ambiguous_review,42,1045
+unmatched,790,3565

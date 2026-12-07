@@ -1,0 +1,10 @@
+﻿cooking_method,candidate_equipment,mapping_type,confidence,rule_note
+stovetop,Hot Plate,inferred,medium,Stovetop or hob cooking may be performed using a hot plate with suitable cookware; recipe-level review is required
+pan_frying,,manual_review,low,Generic frying pan skillet or saute evidence does not establish Electric Pan or Hot Plate requirements
+boiling_simmering,,manual_review,low,Boiling or simmering keywords may describe ingredients or intermediate steps and do not automatically establish appliance requirements
+baking_roasting,Oven,unsupported,high,Oven is not among the six supported DORMIGO appliances; preserve alternative methods where stated
+grilling_broiling,Grill;Broiler,unsupported,high,Grill and broiler are not among the six supported DORMIGO appliances; preserve alternative methods where stated
+deep_frying,Hot Plate,conditional,low,May be performed using suitable cookware on a hot plate; safety and temperature suitability require review
+steaming,Hot Plate,conditional,low,May be performed using a suitable steaming setup over a hot plate; equipment and cookware requirements require review
+microwave,Microwave,direct,high,Explicit microwave cooking evidence supports microwave compatibility; determine whether it is required optional or an alternative
+air_frying,Air Fryer,unsupported,high,Air fryer is not among the six supported DORMIGO appliances; preserve alternative methods where stated

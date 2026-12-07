@@ -1,0 +1,25 @@
+﻿product_id,guidance_food_name,storage_method,storage_condition,min_duration,max_duration,duration_unit,urgency_band,matched_recipe_ingredient_records,unique_recipes
+271,Asparagus,Refrigerate,DOP,3,4,Days,over_3_to_7_days,4,4
+574,Bread,Pantry,Standard,3,5,Days,over_3_to_7_days,25,25
+600,Cherry tomatoes,Refrigerate,Standard,5,5,Days,over_3_to_7_days,17,17
+486,Chicken broth/stock/consommé,Refrigerate,After Opening,3,4,Days,over_3_to_7_days,53,53
+486,Chicken broth/stock/consommé,Refrigerate,Standard,7,7,Days,over_3_to_7_days,53,53
+601,Coconut cream,Refrigerate,After Opening,4,4,Days,over_3_to_7_days,6,6
+282,Corn on the cob,Refrigerate,DOP,1,2,Days,over_1_to_3_days,3,3
+81,Corned beef,Refrigerate,DOP,5,7,Days,over_3_to_7_days,3,3
+286,Ginger root,Pantry,DOP,2,5,Days,over_3_to_7_days,56,56
+423,Kale,Refrigerate,DOP,3,5,Days,over_3_to_7_days,6,6
+611,Parsley,Refrigerate,Standard,2,3,Days,over_1_to_3_days,111,106
+269,Pomegranate,Pantry,DOP,2,5,Days,over_3_to_7_days,1,1
+73,Pork,Refrigerate,DOP,1,2,Days,over_1_to_3_days,8,8
+482,Raspberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,7,7
+462,Red wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,9,9
+499,Refried beans,Refrigerate,After Opening,2,3,Days,over_1_to_3_days,1,1
+300,Rhubarb,Refrigerate,DOP,3,7,Days,over_3_to_7_days,2,2
+152,Squid,Refrigerate,DOP,1,3,Days,over_1_to_3_days,8,8
+481,Strawberries,Refrigerate,DOP,2,3,Days,over_1_to_3_days,7,7
+305,Taro,Pantry,DOP,7,7,Days,over_3_to_7_days,1,1
+305,Taro,Refrigerate,DOP,2,3,Days,over_1_to_3_days,1,1
+328,Tempeh,Refrigerate,Standard,3,4,Days,over_3_to_7_days,1,1
+560,Thai red curry paste,Refrigerate,After Opening,5,5,Days,over_3_to_7_days,9,9
+463,White wine,Refrigerate,After Opening,1,3,Days,over_1_to_3_days,16,16

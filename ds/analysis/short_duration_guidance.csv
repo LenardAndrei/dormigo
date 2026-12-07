@@ -1,0 +1,296 @@
+product_id,food_name,subtitle,category_id,category_name,subcategory_name,storage_method,storage_condition,min_duration,max_duration,duration_unit,storage_tips,shelf_life_classification,max_duration_days_equivalent,urgency_band
+12,Cream,"whipped, sweetened",7,Dairy Products & Eggs,,Refrigerate,Standard,1,1,Days,,numeric_duration,1.0,1_day_or_less
+13,Cream,half and half,7,Dairy Products & Eggs,,Refrigerate,DOP,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+17,Egg substitutes,liquid,7,Dairy Products & Eggs,,Refrigerate,DOP,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+17,Egg substitutes,liquid,7,Dairy Products & Eggs,,Refrigerate,After Opening,3,3,Days,,numeric_duration,3.0,over_1_to_3_days
+20,Eggnog,commercial,7,Dairy Products & Eggs,,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+22,Eggs,"raw whites, yolks",7,Dairy Products & Eggs,,Refrigerate,Standard,2,4,Days,,numeric_duration,4.0,over_3_to_7_days
+24,Egg dishes,,7,Dairy Products & Eggs,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+25,Kefir,fermented milk,7,Dairy Products & Eggs,,Refrigerate,After Opening,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+28,Pudding,,7,Dairy Products & Eggs,,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+34,Beef,"rib roast, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+35,Beef,"rib roast; boneless, rolled",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+36,Beef,round or rump roast,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+37,Beef,"tenderloin, whole",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+38,Beef,"tenderloin, half",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+39,Beef,"chuck roast, brisket",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+40,Beef,steaks,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+41,Beef,"stew, cubes",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+42,Beef,short ribs,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+43,Beef,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+44,Lamb,"leg, bone-in - small",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+45,Lamb,"leg, bone-in - large",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+46,Lamb,"leg; boneless, rolled",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+47,Lamb,crown roast,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+48,Lamb,shoulder roast or shank leg half,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+49,Lamb,cubes for kabobs,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+50,Lamb,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+51,Lamb,"chops, ribs, or loin",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+52,Lamb,leg steaks,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+53,Lamb,"stew meat, pieces",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+54,Lamb,shanks,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+55,Lamb,"breast, rolled",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+56,Veal,"shoulder roast, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+57,Veal,"leg rump or round roast, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+58,Veal,"loin roast, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+59,Veal,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+60,Pork,"loin roast, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+61,Pork,"loin roast, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+63,Pork,"loin chops, bone-in",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+64,Pork,"loin chops, boneless",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+65,Pork,crown roast - small,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+66,Pork,crown roast - large,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+67,Pork,tenderloin,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+69,Pork,tenderloin medallions or loin cubes,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+70,Goat,"tender whole cuts (legs, ribs, shoulder, loin)",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+71,Goat,"less tender whole cuts (stew meat, riblets, shanks)",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+72,Pork,ribs,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+73,Pork,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+74,Pork,shoulder,10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+75,Pork,"loin, cubes",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+76,Venison,"round, rump, loin, or rib roast",10,Meat,Fresh,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+77,Variety meats,"liver, tongue, chitterlings, etc.",10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+78,Goat,ground,10,Meat,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+81,Corned beef,in pouch with pickling juices,12,Meat,Smoked or Processed,Refrigerate,DOP,5,7,Days,,numeric_duration,7.0,over_3_to_7_days
+85,Ham,"fully cooked, slices, half, or spiral cut",12,Meat,Smoked or Processed,Refrigerate,DOP,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+87,Ham,"fully cooked, canned, boneless (refrigerated)",12,Meat,Smoked or Processed,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+102,Sausage,raw bulk type or patties,12,Meat,Smoked or Processed,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+105,"Stuffed, raw pork chops",,13,Meat,Stuffed or Assembled,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+106,Raw kabobs with vegetables,,13,Meat,Stuffed or Assembled,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+111,Meat products,canned,11,Meat,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+112,Retort pouches or boxes,,11,Meat,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+113,Chicken,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+114,Turkey,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+115,Ground turkey or chicken,,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+116,Chicken parts,"breast halves, bone-in",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+117,Chicken parts,"breast halves, boneless",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+118,Chicken parts,legs or thighs,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+119,Turkey parts,"breast halves, bone-in",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+120,Turkey parts,"breast halves, boneless",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+121,Turkey parts,legs or thighs,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+123,Duckling,"domestic or wild, whole",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+125,Goose,"domestic or wild, whole",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+126,Pheasant,"young, whole",15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+127,Quail,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+128,Capon,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+129,Cornish Hens,whole,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+130,Giblets,,15,Poultry,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+131,"Stuffed, raw chicken breasts",,17,Poultry,Stuffed or Assembled,Refrigerate,Standard,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+132,Raw kabobs with vegetables,,17,Poultry,Stuffed or Assembled,Refrigerate,Standard,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+134,"Chicken nuggets, patties",,14,Poultry,Cooked or Processed,Refrigerate,After Thawing,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+135,Cooked poultry dishes,,14,Poultry,Cooked or Processed,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+136,Fried chicken,,14,Poultry,Cooked or Processed,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+140,Poultry pieces,covered with gravy or broth,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+141,Rotisserie chicken,,14,Poultry,Cooked or Processed,Refrigerate,DOP,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+142,Canned chicken,,16,Poultry,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+143,Retort pouches or boxes,,16,Poultry,Shelf Stable Foods,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+144,Lean fish,"cod, flounder, haddock, halibut, sole, etc.",20,Seafood,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+145,Lean fish,"pollock, ocean perch, rockfish, sea trout.",20,Seafood,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+146,Fatty fish,"bluefish, catfish, mackerel, mullet, salmon, tuna, etc.",20,Seafood,Fresh,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+147,Caviar,"fresh, in jar",20,Seafood,Fresh,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+148,Cooked fish,all,20,Seafood,Fresh,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+150,Scallops,,21,Seafood,Shellfish,Refrigerate,DOP,1,3,Days,,numeric_duration,3.0,over_1_to_3_days
+151,"Shrimp, crayfish",,21,Seafood,Shellfish,Refrigerate,DOP,1,3,Days,,numeric_duration,3.0,over_1_to_3_days
+152,Squid,,21,Seafood,Shellfish,Refrigerate,DOP,1,3,Days,,numeric_duration,3.0,over_1_to_3_days
+154,Crab meat,fresh,21,Seafood,Shellfish,Refrigerate,Standard,1,3,Days,,numeric_duration,3.0,over_1_to_3_days
+155,Crab meat,pasteurized,21,Seafood,Shellfish,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+156,Crab legs,"king, dungeness, snow",21,Seafood,Shellfish,Refrigerate,DOP,2,4,Days,,numeric_duration,4.0,over_3_to_7_days
+157,"Live clams, mussels, crab, and oysters",,21,Seafood,Shellfish,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+158,Fresh whole lobster,live,21,Seafood,Shellfish,Refrigerate,DOP,1,1,Days,It is not safe to cook and eat a whole lobster if it is dead at the time of preparation.,numeric_duration,1.0,1_day_or_less
+159,Fresh lobster tails,cooked,21,Seafood,Shellfish,Refrigerate,DOP,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+161,Fresh whole lobster,frozen,21,Seafood,Shellfish,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+162,Cooked shellfish,all,21,Seafood,Shellfish,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+172,Re-hydrated textured soy protein,(TSP),24,Vegetarian Proteins,,Refrigerate,Standard,3,4,Days,Refrigeration time applies to prepared product.,numeric_duration,4.0,over_3_to_7_days
+173,Leftovers,"with meat, fish, poultry, or egg",25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+174,Leftovers,"without meat, fish, poultry, or egg (such as cooked vegitables, rice, or potatoes)",25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+175,Leftovers,pizza,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+177,Cooked pasta,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+178,Cooked rice,,25,Deli & Prepared Foods,,Refrigerate,Standard,4,6,Days,,numeric_duration,6.0,over_3_to_7_days
+179,"Fruit, cut",,25,Deli & Prepared Foods,,Refrigerate,After Opening,4,4,Days,,numeric_duration,4.0,over_3_to_7_days
+180,Guacamole,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+181,Hummus,"commercial (pasteurized, with preservatives)",25,Deli & Prepared Foods,,Refrigerate,After Opening,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+183,Hummus,"traditional (no preservatives, not pasteurized)",25,Deli & Prepared Foods,,Refrigerate,Standard,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+184,Luncheon meat or poultry,store-sliced,25,Deli & Prepared Foods,,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+185,Main dishes or meals,hot or refrigerated,25,Deli & Prepared Foods,,Refrigerate,DOP,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+186,Meats,covered with gravy or broth,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+188,Pate,,25,Deli & Prepared Foods,,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+192,Luncheon meat or poultry,pre-packaged,25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+193,"Soup, stews",,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+194,Casseroles,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+197,Commercial cakes and muffins,,2,Baked Goods,Bakery,Pantry,DOP,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+198,Cheesecake,,2,Baked Goods,Bakery,Refrigerate,After Opening,5,7,Days,,numeric_duration,7.0,over_3_to_7_days
+201,Dairy filled eclairs,,2,Baked Goods,Bakery,Refrigerate,After Opening,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+202,Doughnuts,,2,Baked Goods,Bakery,Pantry,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+202,Doughnuts,,2,Baked Goods,Bakery,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+205,Cream pies,"banana cream, coconut cream, butterscotch",2,Baked Goods,Bakery,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+206,Chiffon pies,"chocolate, lemon",2,Baked Goods,Bakery,Refrigerate,After Opening,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+207,Fruit pies,"apple, peach, blueberry, apricot, cherry, blackberry",2,Baked Goods,Bakery,Pantry,Standard,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+208,Pies,mincemeat,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration,0.0833,1_day_or_less
+209,Pies,pecan,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration,0.0833,1_day_or_less
+209,Pies,pecan,2,Baked Goods,Bakery,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+210,Pies,pumpkin,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration,0.0833,1_day_or_less
+210,Pies,pumpkin,2,Baked Goods,Bakery,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+211,Quiche,,2,Baked Goods,Bakery,Pantry,Standard,2,2,Hours,,numeric_duration,0.0833,1_day_or_less
+211,Quiche,,2,Baked Goods,Bakery,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+249,Apricots,,18,Produce,Fresh Fruits,Refrigerate,Standard,2,5,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,5.0,over_3_to_7_days
+250,Avocados,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,4,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,4.0,over_3_to_7_days
+251,Bananas,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,3,Days,Timeline for refrigerator applies to ripe fruit; skin will blacken.,numeric_duration,3.0,over_1_to_3_days
+252,Berries,"cherries, goose berries, lychee",18,Produce,Fresh Fruits,Refrigerate,DOP,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+253,Berries,"blackberries, boysenberries, currant",18,Produce,Fresh Fruits,Refrigerate,DOP,3,6,Days,,numeric_duration,6.0,over_3_to_7_days
+255,Cherimoya,,18,Produce,Fresh Fruits,Refrigerate,Standard,4,4,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,4.0,over_3_to_7_days
+261,Grapes,,18,Produce,Fresh Fruits,Pantry,DOP,1,1,Days,,numeric_duration,1.0,1_day_or_less
+262,Guava,,18,Produce,Fresh Fruits,Refrigerate,Standard,2,4,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,4.0,over_3_to_7_days
+263,Kiwi fruit,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,6,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,6.0,over_3_to_7_days
+264,Melons,,18,Produce,Fresh Fruits,Refrigerate,After Opening,2,4,Days,,numeric_duration,4.0,over_3_to_7_days
+265,"Papaya, mango, feijoa, passionfruit, casaha melon",,18,Produce,Fresh Fruits,Pantry,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+266,"Peaches, nectarines, plums, pears, sapote",,18,Produce,Fresh Fruits,Refrigerate,Standard,3,5,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,5.0,over_3_to_7_days
+267,Pineapple,,18,Produce,Fresh Fruits,Refrigerate,Standard,5,7,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,7.0,over_3_to_7_days
+268,Plantains,,18,Produce,Fresh Fruits,Refrigerate,Standard,3,5,Days,Timeline for refrigerator applies to ripe fruit.,numeric_duration,5.0,over_3_to_7_days
+269,Pomegranate,,18,Produce,Fresh Fruits,Pantry,DOP,2,5,Days,,numeric_duration,5.0,over_3_to_7_days
+270,"Artichokes, whole",,19,Produce,Fresh Vegetables,Pantry,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+271,Asparagus,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+272,Bamboo shoots,,19,Produce,Fresh Vegetables,Refrigerate,After Opening,5,5,Days,,numeric_duration,5.0,over_3_to_7_days
+273,Beans and peas,"green, fava, lima, soybean, wax, snow, sugar snap",19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+274,Beets,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Days,,numeric_duration,1.0,1_day_or_less
+275,Bok choy,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+276,Broccoli and broccoli raab (rapini),,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+277,Brussels sprouts,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+280,Cauliflower,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+282,Corn on the cob,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+283,Cucumbers,,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,6,Days,,numeric_duration,6.0,over_3_to_7_days
+284,Eggplant,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Days,,numeric_duration,1.0,1_day_or_less
+284,Eggplant,,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,7,Days,,numeric_duration,7.0,over_3_to_7_days
+286,Ginger root,,19,Produce,Fresh Vegetables,Pantry,DOP,2,5,Days,,numeric_duration,5.0,over_3_to_7_days
+287,Greens,,19,Produce,Fresh Vegetables,Refrigerate,DOP,1,4,Days,,numeric_duration,4.0,over_3_to_7_days
+291,Lettuce,"leaf, spinach",19,Produce,Fresh Vegetables,Refrigerate,DOP,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+292,Mushrooms,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+293,Okra,,19,Produce,Fresh Vegetables,Pantry,DOP,1,1,Days,,numeric_duration,1.0,1_day_or_less
+293,Okra,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+300,Rhubarb,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+302,Squash,summer and zucchini,19,Produce,Fresh Vegetables,Pantry,DOP,1,5,Days,,numeric_duration,5.0,over_3_to_7_days
+302,Squash,summer and zucchini,19,Produce,Fresh Vegetables,Refrigerate,DOP,4,5,Days,,numeric_duration,5.0,over_3_to_7_days
+305,Taro,,19,Produce,Fresh Vegetables,Pantry,DOP,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+305,Taro,,19,Produce,Fresh Vegetables,Refrigerate,DOP,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+308,Yuca/cassava,,19,Produce,Fresh Vegetables,Pantry,DOP,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+308,Yuca/cassava,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,3,Days,,numeric_duration,3.0,over_1_to_3_days
+309,Dough,commercial (bread or cookie),8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+310,Egg substitutes,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+312,Fish,raw but headed and gutted,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+314,Frozen pretzels,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+320,Lobster tails,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+322,Sausages,uncooked,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+323,Sausages,precooked,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+325,"Shrimp, shellfish",,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+326,Soy crumbles and hot dogs,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+327,Soy meat substitutes,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+328,Tempeh,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+331,Vegetables,,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+332,Fresh pasta,,9,"Grains, Beans & Pasta",,Refrigerate,Standard,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+343,Dry gravy mixes,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,1,2,Days,Refrigeration time applies to prepared product.,numeric_duration,2.0,over_1_to_3_days
+344,Gravy,jars and cans,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+354,Pesto,jarred,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,3,Days,,numeric_duration,3.0,over_1_to_3_days
+359,Spaghetti sauce,in jars,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,4,4,Days,,numeric_duration,4.0,over_3_to_7_days
+363,Jars or pouches,,1,Baby Food,,Refrigerate,After Opening,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+364,Fruit,,1,Baby Food,,Refrigerate,After Opening,3,3,Days,,numeric_duration,3.0,over_1_to_3_days
+365,Vegetables,,1,Baby Food,,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+366,Dinners,,1,Baby Food,,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+368,Formula,prepared,1,Baby Food,,Pantry,After Opening,1,1,Hours,,numeric_duration,0.0417,1_day_or_less
+368,Formula,prepared,1,Baby Food,,Refrigerate,After Opening,1,1,Days,,numeric_duration,1.0,1_day_or_less
+369,Liquid concentrate or ready-to-feed formula,,1,Baby Food,,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+372,Canned goods,"low acid (such as meat, poultry, fish, gravy, stew, soups, beans, carrots, corn, pasta, peas, potatoes, spinach)",23,Shelf Stable Foods,,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+373,Canned goods,"high acid (such as juices, fruit, pickles, sauerkraut, tomato soup, and foods in vinegar-based sauce)",23,Shelf Stable Foods,,Refrigerate,After Opening,5,7,Days,,numeric_duration,7.0,over_3_to_7_days
+383,Milk,canned evaporated or condensed,23,Shelf Stable Foods,,Refrigerate,After Opening,4,5,Days,,numeric_duration,5.0,over_3_to_7_days
+391,Popcorn,microwave packets,23,Shelf Stable Foods,,Pantry,After Opening,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+407,Soda,"carbonated cola drinks, mixers, diet sodas; bottles or cans",5,Beverages,,Refrigerate,After Opening,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+415,Bagged greens,"leaf, spinach, lettuce, etc.",19,Produce,Fresh Vegetables,Refrigerate,Standard,3,5,Days,Unopened product will last 3 - 5 days after date on bag; after opening it will last 2 days.,numeric_duration,5.0,over_3_to_7_days
+415,Bagged greens,"leaf, spinach, lettuce, etc.",19,Produce,Fresh Vegetables,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+190,Egg salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+191,Potato salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+417,Seafood salads,"(tuna salad, shrimp salad, salmon salad, mixed seafood salad, etc.)",25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+418,Chicken salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+419,Ham salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+420,Pasta salad,,25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+423,Kale,,19,Produce,Fresh Vegetables,Refrigerate,DOP,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+426,Quinoa,cooked,9,"Grains, Beans & Pasta",,Refrigerate,Standard,6,7,Days,,numeric_duration,7.0,over_3_to_7_days
+431,Turkey bacon,,14,Poultry,Cooked or Processed,Refrigerate,After Opening,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+436,Pork roll,,12,Meat,Smoked or Processed,Refrigerate,After Opening,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+449,Bagel,fresh baked,2,Baked Goods,Bakery,Pantry,Standard,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+451,Muffin,"homemade - including bran, blueberry, banana, corn, chocolate chip",2,Baked Goods,Bakery,Pantry,Standard,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+452,Muffin,commercially packaged,2,Baked Goods,Bakery,Pantry,Standard,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+457,Orange juice,freshly squeezed,5,Beverages,,Refrigerate,Standard,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+460,Whole wheat bread,homemade,9,"Grains, Beans & Pasta",,Pantry,Standard,3,5,Days,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0,over_3_to_7_days
+461,Whole wheat bread,commercially baked & pre-sliced,9,"Grains, Beans & Pasta",,Pantry,Standard,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+462,Red wine,,5,Beverages,,Refrigerate,After Opening,1,3,Days,,numeric_duration,3.0,over_1_to_3_days
+463,White wine,,5,Beverages,,Refrigerate,After Opening,1,3,Days,,numeric_duration,3.0,over_1_to_3_days
+479,Prickly pear,,18,Produce,Fresh Fruits,Pantry,Standard,2,5,Days,"Or until ripe. Ripe is when this item is tender, fully developed and ready to eat.",numeric_duration,5.0,over_3_to_7_days
+480,Pitaya/dragon fruit,,18,Produce,Fresh Fruits,Pantry,Standard,2,5,Days,"Or until ripe. Ripe is when this item is tender, fully developed and ready to eat.",numeric_duration,5.0,over_3_to_7_days
+481,Strawberries,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+482,Raspberries,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+483,Cherries,,18,Produce,Fresh Fruits,Refrigerate,DOP,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+484,Broth,homemade,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+485,Beef broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+485,Beef broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+486,Chicken broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+486,Chicken broth/stock/consommé,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+487,Vegetable stock/broth,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+487,Vegetable stock/broth,commercially produced,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+491,Baby carrots,,19,Produce,Fresh Vegetables,Pantry,DOP,4,4,Days,,numeric_duration,4.0,over_3_to_7_days
+495,Watermelon,,18,Produce,Fresh Fruits,Pantry,DOP,1,2,Days,Or until ripe.,numeric_duration,2.0,over_1_to_3_days
+495,Watermelon,,18,Produce,Fresh Fruits,Refrigerate,DOP,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+496,Cantaloupe,,18,Produce,Fresh Fruits,Pantry,DOP,2,4,Days,Or until ripe.,numeric_duration,4.0,over_3_to_7_days
+497,Honeydew,,18,Produce,Fresh Fruits,Pantry,DOP,2,7,Days,,numeric_duration,7.0,over_3_to_7_days
+497,Honeydew,,18,Produce,Fresh Fruits,Refrigerate,DOP,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+498,Peanuts,"boiled, shelled",9,"Grains, Beans & Pasta",,Refrigerate,After Opening,7,7,Days,,numeric_duration,7.0,over_3_to_7_days
+499,Refried beans,,9,"Grains, Beans & Pasta",,Refrigerate,After Opening,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+501,Tomato paste,,23,Shelf Stable Foods,,Refrigerate,After Opening,5,5,Days,,numeric_duration,5.0,over_3_to_7_days
+509,Basil,fresh,19,Produce,Fresh Vegetables,Pantry,Standard,5,5,Days,Keep stems in water.,numeric_duration,5.0,over_3_to_7_days
+514,Turkey,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+515,Ham,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+516,Salami,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+517,Chicken,"pre-packaged, luncheon/deli meat",25,Deli & Prepared Foods,,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+536,Lemon juice,fresh squeezed,5,Beverages,,Refrigerate,Standard,6,6,Days,,numeric_duration,6.0,over_3_to_7_days
+537,Apple juice,fresh squeezed,5,Beverages,,Refrigerate,Standard,6,6,Days,,numeric_duration,6.0,over_3_to_7_days
+538,Carrot juice,fresh squeezed,5,Beverages,,Refrigerate,Standard,6,6,Days,,numeric_duration,6.0,over_3_to_7_days
+542,Macaroons,french,2,Baked Goods,Bakery,Pantry,Standard,1,2,Days,Store in refrigerator if not eaten right away.,numeric_duration,2.0,over_1_to_3_days
+545,Vegan Cheddar Cheese,,7,Dairy Products & Eggs,,Refrigerate,After Opening,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+558,Nutrition supplement drinks,canned,5,Beverages,,Refrigerate,After Opening,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+560,Thai red curry paste,,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,5,5,Days,,numeric_duration,5.0,over_3_to_7_days
+563,Pate,meat,12,Meat,Smoked or Processed,Refrigerate,Standard,7,7,Days,Left over pâtés should be wrapped in plastic film.,numeric_duration,7.0,over_3_to_7_days
+564,Pate,poultry,14,Poultry,Cooked or Processed,Refrigerate,Standard,7,7,Days,Left over pâtés should be wrapped in plastic film.,numeric_duration,7.0,over_3_to_7_days
+569,Vegetable juice,homemade,5,Beverages,,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+570,Marinated vegetables,in oil,19,Produce,Fresh Vegetables,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+571,Pizza,frozen,8,Food Purchased Frozen,,Refrigerate,Standard,3,4,Days,Recommendation is for storage after cooking.,numeric_duration,4.0,over_3_to_7_days
+572,Salsa,fresh,25,Deli & Prepared Foods,,Refrigerate,Standard,4,7,Days,,numeric_duration,7.0,over_3_to_7_days
+574,Bread,homemade,2,Baked Goods,Bakery,Pantry,Standard,3,5,Days,May have shorter shelf life due to lack of preservatives.,numeric_duration,5.0,over_3_to_7_days
+595,Rabbit,"whole, fresh",10,Meat,Fresh,Refrigerate,Standard,2,2,Days,,numeric_duration,2.0,over_1_to_3_days
+597,Spaghetti squash,cut,19,Produce,Fresh Vegetables,Refrigerate,Standard,4,5,Days,,numeric_duration,5.0,over_3_to_7_days
+599,Tomato sauce,"spaghetti, pizza",6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+600,Cherry tomatoes,,19,Produce,Fresh Vegetables,Refrigerate,Standard,5,5,Days,,numeric_duration,5.0,over_3_to_7_days
+601,Coconut cream,canned,23,Shelf Stable Foods,,Refrigerate,After Opening,4,4,Days,,numeric_duration,4.0,over_3_to_7_days
+602,Coconut milk,canned,23,Shelf Stable Foods,,Refrigerate,After Opening,4,4,Days,,numeric_duration,4.0,over_3_to_7_days
+603,Coleslaw,"homemade, prepared",25,Deli & Prepared Foods,,Refrigerate,Standard,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+611,Parsley,fresh,19,Produce,Fresh Vegetables,Refrigerate,Standard,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+617,Tuna,packet,23,Shelf Stable Foods,,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+619,Seafood,canned,23,Shelf Stable Foods,,Refrigerate,After Opening,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+621,Bison,whole,10,Meat,Fresh,Refrigerate,Standard,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+622,Bison,ground,10,Meat,Fresh,Refrigerate,Standard,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+629,Vegetable soup,homemade,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+630,Chorizo,fresh,10,Meat,Fresh,Refrigerate,Standard,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+635,Cinnamon rolls,baked,3,Baked Goods,Baking and Cooking,Pantry,Standard,1,3,Days,,numeric_duration,3.0,over_1_to_3_days
+638,Bratwurst,fresh,10,Meat,Fresh,Refrigerate,Standard,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+639,Bratwurst,smoked and processed,12,Meat,Smoked or Processed,Refrigerate,Standard,5,7,Days,,numeric_duration,7.0,over_3_to_7_days
+640,Edamame,fresh,19,Produce,Fresh Vegetables,Refrigerate,Standard,4,5,Days,,numeric_duration,5.0,over_3_to_7_days
+644,Milk,shelf-stable,23,Shelf Stable Foods,,Refrigerate,After Opening,5,7,Days,,numeric_duration,7.0,over_3_to_7_days
+645,Salsa,"homemade, fresh",25,Deli & Prepared Foods,,Refrigerate,Standard,5,7,Days,,numeric_duration,7.0,over_3_to_7_days
+656,Polenta,shelf-stable,23,Shelf Stable Foods,,Refrigerate,After Opening,5,7,Days,,numeric_duration,7.0,over_3_to_7_days
+657,Polenta,frozen,8,Food Purchased Frozen,,Refrigerate,After Thawing,5,5,Days,,numeric_duration,5.0,over_3_to_7_days
+660,Coconut water,,5,Beverages,,Refrigerate,After Opening,1,2,Days,,numeric_duration,2.0,over_1_to_3_days
+662,Apple cider,fresh,5,Beverages,,Pantry,Standard,2,3,Days,,numeric_duration,3.0,over_1_to_3_days
+664,Yuzu,"fruit, fresh",5,Beverages,,Refrigerate,Standard,5,7,Days,Store fresh yuzu wrapped in plastic in your refrigerator.,numeric_duration,7.0,over_3_to_7_days
+667,Kugel,homemade,25,Deli & Prepared Foods,,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+670,Aioli,homemade,6,"Condiments, Sauces & Canned Goods",,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+673,Anchovies,canned,6,"Condiments, Sauces & Canned Goods",,Refrigerate,After Opening,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+676,Ham,"uncured, fresh, cooked",12,Meat,Smoked or Processed,Refrigerate,Standard,3,4,Days,,numeric_duration,4.0,over_3_to_7_days
+677,Ham,"uncured, fresh, uncooked",10,Meat,Fresh,Refrigerate,Standard,3,5,Days,,numeric_duration,5.0,over_3_to_7_days
+678,Arugula,,19,Produce,Fresh Vegetables,Refrigerate,Standard,3,7,Days,,numeric_duration,7.0,over_3_to_7_days
+683,Bacon,uncured,12,Meat,Smoked or Processed,Refrigerate,Standard,4,7,Days,,numeric_duration,7.0,over_3_to_7_days

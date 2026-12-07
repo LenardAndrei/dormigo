@@ -1,0 +1,355 @@
+﻿recipe_id,recipe_name,category,country,ingredient_id,ingredient_name,product_id,food_name,measurement,match_status
+53483,Acaraje black-eyed pea fritters with shrimp filling,Seafood,Brazil,ING0010,ginger,286,Ginger root,1 tablespoon chopped,manual_approved
+53373,Air Fryer Egg Rolls,Side,China,ING0023,ground pork,73,Pork,1 lb,manual_approved
+53373,Air Fryer Egg Rolls,Side,China,ING0010,ginger,286,Ginger root,1 tablespoon,manual_approved
+53281,Algerian Kefta (Meatballs),Beef,Algeria,ING0071,parsley,611,Parsley,1 tsp,exact_unique
+53495,Amok Trey – Cambodian Fish Curry,Seafood,Cambodia,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 cup,manual_approved
+53156,Arroz al horno (baked rice),Pork,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 1/2 L,manual_approved
+53147,Arroz con gambas y calamar,Seafood,Spain,ING0153,white wine,463,White wine,200ml,exact_unique
+53147,Arroz con gambas y calamar,Seafood,Spain,ING0155,squid,152,Squid,3 Medium,exact_unique
+53278,Aubergine & hummus grills,Vegetarian,Turkey,ING0162,bread,574,Bread,3 sliced thinly,exact_unique
+53278,Aubergine & hummus grills,Vegetarian,Turkey,ING0071,parsley,611,Parsley,40g,exact_unique
+53278,Aubergine & hummus grills,Vegetarian,Turkey,ING0164,cherry tomatoes,600,Cherry tomatoes,200g,exact_unique
+53267,Aubergine couscous salad,Vegetarian,Turkey,ING0164,cherry tomatoes,600,Cherry tomatoes,200g,exact_unique
+53050,Ayam Percik,Chicken,Malaysia,ING0010,ginger,286,Ginger root,1 1/2,manual_approved
+53094,Baba Ghanoush,Side,Syria,ING0071,parsley,611,Parsley,2 tablespoons,exact_unique
+52959,Baked salmon with fennel & tomatoes,Seafood,United Kingdom,ING0071,parsley,611,Parsley,2 tbs chopped,exact_unique
+52959,Baked salmon with fennel & tomatoes,Seafood,United Kingdom,ING0164,cherry tomatoes,600,Cherry tomatoes,175g,exact_unique
+52855,Banana Pancakes,Dessert,United States,ING0232,raspberries,482,Raspberries,125g,exact_unique
+53242,Barbecue pork buns,Pork,Vietnam,ING0010,ginger,286,Ginger root,Knob,manual_approved
+52995,BBQ Pork Sloppy Joes,Pork,United States,ING0162,bread,574,Bread,2,exact_unique
+53366,Beef and Broccoli Stir-Fry,Beef,China,ING0082,chicken stock,486,Chicken broth/stock/consommé,1/4 cup,manual_approved
+52874,Beef and Mustard Pie,Beef,United Kingdom,ING0266,red wine,462,Red wine,200ml,exact_unique
+52904,Beef Bourguignon,Beef,France,ING0266,red wine,462,Red wine,750 ml,exact_unique
+52873,Beef Dumpling Stew,Beef,United Kingdom,ING0266,red wine,462,Red wine,150ml,exact_unique
+52873,Beef Dumpling Stew,Beef,United Kingdom,ING0071,parsley,611,Parsley,3 tblsp chopped,exact_unique
+53317,Beef Empanadas,Beef,Uruguay,ING0071,parsley,611,Parsley,1 tsp,exact_unique
+52952,Beef Lo Mein,Beef,China,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53421,BEEF LOK LAK (Lok Lak Sach Ko),Beef,Cambodia,ING0153,white wine,463,White wine,2 tablespoons,exact_unique
+53238,Beef pho,Beef,Vietnam,ING0010,ginger,286,Ginger root,1 Large Chopped,manual_approved
+53053,Beef Rendang,Beef,Malaysia,ING0309,coconut cream,601,Coconut cream,1 cup,exact_unique
+52834,Beef stroganoff,Beef,Russia,ING0071,parsley,611,Parsley,Topping,exact_unique
+53313,Beetroot latkes,Vegetarian,Ukraine,ING0164,cherry tomatoes,600,Cherry tomatoes,130g,exact_unique
+53463,Belgian Meatballs in Liège Syrup Sauce,Beef,Belgium,ING0071,parsley,611,Parsley,1 tablespoon,exact_unique
+53468,Belgian Stoemp,Pork,Belgium,ING0071,parsley,611,Parsley,1 Handfull,exact_unique
+53018,Bigos (Hunters Stew),Pork,Poland,ING0266,red wine,462,Red wine,1/4 cup,exact_unique
+53300,Bigos (Polish hunter's stew),Beef,Poland,ING0266,red wine,462,Red wine,90 ml,exact_unique
+52979,Bitterballen (Dutch meatballs),Beef,Netherlands,ING0071,parsley,611,Parsley,1 tbs,exact_unique
+53546,Black Bean soup,Starter,Cuba,ING0082,chicken stock,486,Chicken broth/stock/consommé,3 Cups,manual_approved
+53036,Boxty Breakfast,Pork,Ireland,ING0164,cherry tomatoes,600,Cherry tomatoes,6,exact_unique
+52792,Bread and Butter Pudding,Dessert,United Kingdom,ING0162,bread,574,Bread,8 thin slices,exact_unique
+53076,Bread omelette,Breakfast,India,ING0162,bread,574,Bread,2,exact_unique
+53533,Breaded Steak Recipe (Lomo de Res Apanado),Beef,Colombia,ING0071,parsley,611,Parsley,2 tablespoons,exact_unique
+53458,Breadfruit in Butter Sauce,Side,Barbados,ING0071,parsley,611,Parsley,3 tablespoons,exact_unique
+53458,Breadfruit in Butter Sauce,Side,Barbados,ING0071,parsley,611,Parsley,Garnish,exact_unique
+53454,Breadfruit in Butter Sauce Recipe,Dessert,Barbados,ING0071,parsley,611,Parsley,3 tablespoons,exact_unique
+53454,Breadfruit in Butter Sauce Recipe,Dessert,Barbados,ING0071,parsley,611,Parsley,Garnish,exact_unique
+52965,Breakfast Potatoes,Breakfast,Canada,ING0071,parsley,611,Parsley,Garnish,exact_unique
+53126,Brun Lapskaus (Norwegian Beef Vegetable Stew),Beef,Norway,ING0071,parsley,611,Parsley,4,exact_unique
+53126,Brun Lapskaus (Norwegian Beef Vegetable Stew),Beef,Norway,ING0071,parsley,611,Parsley,Garnish,exact_unique
+53492,Bulgarian Green Salad,Side,Bulgaria,ING0071,parsley,611,Parsley,Garnish,exact_unique
+53488,Cabbage with Ground Beef,Beef,Bulgaria,ING0071,parsley,611,Parsley,2 tbs chopped,exact_unique
+52939,Callaloo Jamaican Style,Miscellaneous,Jamaica,ING0398,kale,423,Kale,1 bunch,exact_unique
+53576,Carrot and Bean Fritters,Vegetarian,Estonia,ING0071,parsley,611,Parsley,Pinch,exact_unique
+53510,Cayman-Style Lobster,Seafood,Cayman Islands,ING0082,chicken stock,486,Chicken broth/stock/consommé,1/2 cup,manual_approved
+53055,Cevapi Sausages,Beef,Croatia,ING0071,parsley,611,Parsley,3 tblsp chopped,exact_unique
+53290,Cheese Borek,Side,Algeria,ING0071,parsley,611,Parsley,1 bunch,exact_unique
+53161,Chicken & chorizo rice pot,Chicken,Spain,ING0153,white wine,463,White wine,150ml,exact_unique
+53161,Chicken & chorizo rice pot,Chicken,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,800ml,manual_approved
+53161,Chicken & chorizo rice pot,Chicken,Spain,ING0071,parsley,611,Parsley,2 tbs chopped,exact_unique
+52796,Chicken Alfredo Primavera,Chicken,Italy,ING0153,white wine,463,White wine,1/2 cup,exact_unique
+52796,Chicken Alfredo Primavera,Chicken,Italy,ING0071,parsley,611,Parsley,chopped,exact_unique
+53459,Chicken and Potato Roti,Chicken,Barbados,ING0071,parsley,611,Parsley,Pinch,exact_unique
+52934,Chicken Basquaise,Chicken,France,ING0082,chicken stock,486,Chicken broth/stock/consommé,350ml,manual_approved
+52956,Chicken Congee,Chicken,China,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+52850,Chicken Couscous,Chicken,Morocco,ING0010,ginger,286,Ginger root,pinch,manual_approved
+52850,Chicken Couscous,Chicken,Morocco,ING0082,chicken stock,486,Chicken broth/stock/consommé,200ml,manual_approved
+52818,Chicken Fajita Mac and Cheese,Chicken,United States,ING0082,chicken stock,486,Chicken broth/stock/consommé,2 cups,manual_approved
+52818,Chicken Fajita Mac and Cheese,Chicken,United States,ING0071,parsley,611,Parsley,garnish chopped,exact_unique
+52875,Chicken Ham and Leek Pie,Chicken,United Kingdom,ING0082,chicken stock,486,Chicken broth/stock/consommé,450ml,manual_approved
+52875,Chicken Ham and Leek Pie,Chicken,United Kingdom,ING0153,white wine,463,White wine,3 tbs,exact_unique
+53531,Chicken in Orange Sauce Recipe (Pollo a la Naranja),Chicken,Colombia,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 cup,manual_approved
+52831,Chicken Karaage,Chicken,Japan,ING0010,ginger,286,Ginger root,1 tablespoon,manual_approved
+52920,Chicken Marengo,Chicken,France,ING0071,parsley,611,Parsley,Chopped,exact_unique
+52879,Chicken Parmentier,Chicken,France,ING0153,white wine,463,White wine,4 tbsp,exact_unique
+52879,Chicken Parmentier,Chicken,France,ING0082,chicken stock,486,Chicken broth/stock/consommé,350ml,manual_approved
+52879,Chicken Parmentier,Chicken,France,ING0071,parsley,611,Parsley,2 tbs,exact_unique
+53549,Chicken Salad With Mushrooms and Bacon,Chicken,Denmark,ING0071,parsley,611,Parsley,Sprigs of fresh,exact_unique
+53186,"Chicken with saffron, raisins & pine nuts",Chicken,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,200ml,manual_approved
+53186,"Chicken with saffron, raisins & pine nuts",Chicken,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+53514,Chilean Empanada,Pork,Chile,ING0023,ground pork,73,Pork,1 lb,manual_approved
+53265,Chilli ginger lamb chops,Lamb,Turkey,ING0010,ginger,286,Ginger root,1 tblsp,manual_approved
+52839,Chilli prawn linguine,Pasta,Italy,ING0164,cherry tomatoes,600,Cherry tomatoes,12,exact_unique
+52839,Chilli prawn linguine,Pasta,Italy,ING0162,bread,574,Bread,to serve,exact_unique
+53063,Chivito uruguayo,Beef,Uruguay,ING0162,bread,574,Bread,2,exact_unique
+52860,Chocolate Raspberry Brownies,Dessert,United States,ING0232,raspberries,482,Raspberries,200g,exact_unique
+53168,Chorizo & chickpea soup,Pork,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,1,manual_approved
+53157,Chorizo & soft-boiled egg salad,Pork,Spain,ING0071,parsley,611,Parsley,2 tbsp chopped,exact_unique
+53159,"Chorizo, potato & cheese omelette",Pork,Spain,ING0071,parsley,611,Parsley,Chopped,exact_unique
+53153,Churros,Dessert,Spain,ING0162,bread,574,Bread,2 chopped,exact_unique
+52840,Clam chowder,Starter,United States,ING0071,parsley,611,Parsley,Chopped,exact_unique
+53154,"Clam, chorizo & white bean stew",Seafood,Spain,ING0071,parsley,611,Parsley,Bunch,exact_unique
+53555,Classic Potato Salad,Side,Denmark,ING0510,asparagus,271,Asparagus,150g,exact_unique
+53343,Classic Tourtière,Beef,Canada,ING0023,ground pork,73,Pork,1 lb,manual_approved
+53446,Clear Soup with Semolina Dumplings,Miscellaneous,Austria,ING0071,parsley,611,Parsley,Chopped,exact_unique
+53037,Coddled pork with cider,Pork,Ireland,ING0082,chicken stock,486,Chicken broth/stock/consommé,100g,manual_approved
+52832,Coq au vin,Chicken,France,ING0266,red wine,462,Red wine,600ml,exact_unique
+52832,Coq au vin,Chicken,France,ING0082,chicken stock,486,Chicken broth/stock/consommé,150ml,manual_approved
+52832,Coq au vin,Chicken,France,ING0071,parsley,611,Parsley,garnish,exact_unique
+53431,"Corn on the cob with lime, green chilli and coconut butter",Side,Antigua and Barbuda,ING0520,corn on the cob,282,Corn on the cob,6,exact_unique
+53431,"Corn on the cob with lime, green chilli and coconut butter",Side,Antigua and Barbuda,ING0071,parsley,611,Parsley,10g,exact_unique
+53350,Corned Beef and Cabbage – Jamaican Style,Beef,Jamaica,ING0522,corned beef,81,Corned beef,12 ounces,exact_unique
+53096,Corned Beef Hash,Beef,United Kingdom,ING0522,corned beef,81,Corned beef,3 Cups,exact_unique
+53490,Cottage Cheese And Feta Stuffed Peppers,Vegetarian,Bulgaria,ING0071,parsley,611,Parsley,1 tablespoon chopped,exact_unique
+53532,Creamy Corn Soup Recipe,Vegetarian,Colombia,ING0520,corn on the cob,282,Corn on the cob,4,exact_unique
+53530,Creamy Mustard Chicken,Chicken,Colombia,ING0082,chicken stock,486,Chicken broth/stock/consommé,2 cups,manual_approved
+53530,Creamy Mustard Chicken,Chicken,Colombia,ING0071,parsley,611,Parsley,Garnish,exact_unique
+53419,Crispy fried fish with ginger and fermented soybeans (trey chien chuon),Seafood,Cambodia,ING0010,ginger,286,Ginger root,2 cups,manual_approved
+52999,Crispy Sausages and Greens,Pork,Ireland,ING0398,kale,423,Kale,1 bunch,exact_unique
+52999,Crispy Sausages and Greens,Pork,Ireland,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 cup,manual_approved
+53058,Croatian Bean Stew,Beef,Croatia,ING0071,parsley,611,Parsley,Pinch,exact_unique
+53056,Croatian lamb peka,Beef,Croatia,ING0153,white wine,463,White wine,250ml,exact_unique
+52830,Crock Pot Chicken Baked Tacos,Chicken,Mexico,ING0536,refried beans,499,Refried beans,1 can,exact_unique
+52785,Dal fry,Vegetarian,India,ING0010,ginger,286,Ginger root,2 tsp shredded,manual_approved
+53411,Dolma Japrak Stuffed Vine Leaves,Side,Albania,ING0071,parsley,611,Parsley,25g,exact_unique
+52907,Duck Confit,Miscellaneous,France,ING0153,white wine,463,White wine,100ml,exact_unique
+53387,Dutch Spiced Breakfast Cake (Ontbijtkoek),Dessert,Netherlands,ING0010,ginger,286,Ginger root,1 tablespoon,manual_approved
+53143,Easy Spanish chicken,Chicken,Spain,ING0071,parsley,611,Parsley,1 Handfull,exact_unique
+53486,Easy White Bean Soup,Vegetarian,Bulgaria,ING0071,parsley,611,Parsley,Garnish,exact_unique
+52888,Eccles Cakes,Dessert,United Kingdom,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+52955,Egg Drop Soup,Vegetarian,China,ING0082,chicken stock,486,Chicken broth/stock/consommé,3 cups,manual_approved
+53073,Eggplant Adobo,Vegetarian,Philippines,ING0023,ground pork,73,Pork,4 oz,manual_approved
+52895,English Breakfast,Breakfast,United Kingdom,ING0162,bread,574,Bread,1 Slice,exact_unique
+52944,Escovitch Fish,Seafood,Jamaica,ING0010,ginger,286,Ginger root,1/2 tsp,manual_approved
+52791,Eton Mess,Dessert,United Kingdom,ING0579,strawberries,481,Strawberries,500g,exact_unique
+53254,Ezme,Vegetarian,Turkey,ING0071,parsley,611,Parsley,25g,exact_unique
+53266,Falafel,Vegetarian,Turkey,ING0071,parsley,611,Parsley,Handful,exact_unique
+53188,Fašírky,Pork,Slovakia,ING0023,ground pork,73,Pork,500g,manual_approved
+53188,Fašírky,Pork,Slovakia,ING0162,bread,574,Bread,2 sliced,exact_unique
+53188,Fašírky,Pork,Slovakia,ING0071,parsley,611,Parsley,1 tablespoon chopped,exact_unique
+53064,Fettuccine Alfredo,Pasta,Italy,ING0071,parsley,611,Parsley,2 tbsp,exact_unique
+52835,Fettucine alfredo,Pasta,Italy,ING0071,parsley,611,Parsley,Chopped,exact_unique
+53342,Figgy Duff,Dessert,Canada,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53043,Fish fofos,Seafood,Portugal,ING0010,ginger,286,Ginger root,2 pieces,manual_approved
+52802,Fish pie,Seafood,United Kingdom,ING0071,parsley,611,Parsley,Large handful,exact_unique
+52918,Fish Stew with Rouille,Seafood,France,ING0162,bread,574,Bread,to serve,exact_unique
+53464,Flemish Hutsepot,Pork,Belgium,ING0082,chicken stock,486,Chicken broth/stock/consommé,600ml,manual_approved
+52915,French Omelette,Miscellaneous,France,ING0071,parsley,611,Parsley,1 tbs chopped,exact_unique
+52903,French Onion Soup,Side,France,ING0162,bread,574,Bread,4 sliced,exact_unique
+53178,Fried calamari,Seafood,Spain,ING0155,squid,152,Squid,300g,exact_unique
+53465,Frog Legs Recipe in Garlic Butter,Miscellaneous,Belgium,ING0071,parsley,611,Parsley,1 tablespoon,exact_unique
+52957,Fruit and Cream Cheese Breakfast Pastries,Breakfast,United States,ING0579,strawberries,481,Strawberries,,exact_unique
+52957,Fruit and Cream Cheese Breakfast Pastries,Breakfast,United States,ING0232,raspberries,482,Raspberries,,exact_unique
+53025,Ful Medames,Vegetarian,Egypt,ING0071,parsley,611,Parsley,1/3 cup,exact_unique
+52896,Full English Breakfast,Breakfast,United Kingdom,ING0162,bread,574,Bread,1 Slice,exact_unique
+53144,Gambas al ajillo,Seafood,Spain,ING0071,parsley,611,Parsley,1 tablespoon chopped,exact_unique
+52764,Garides Saganaki,Seafood,Greece,ING0153,white wine,463,White wine,250ml,exact_unique
+53180,Garlicky prawns with sherry,Seafood,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+52951,General Tsos Chicken,Chicken,China,ING0082,chicken stock,486,Chicken broth/stock/consommé,1/2 cup,manual_approved
+52951,General Tsos Chicken,Chicken,China,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53021,Golabki (cabbage roll),Beef,Poland,ING0023,ground pork,73,Pork,1/2 lb,manual_approved
+53274,Griddled aubergines with sesame dressing,Vegetarian,Turkey,ING0071,parsley,611,Parsley,Handful,exact_unique
+53255,Grilled aubergines with spicy chickpeas & walnut sauce,Vegetarian,Turkey,ING0010,ginger,286,Ginger root,2cm piece,manual_approved
+53478,Grilled corn with garlic mayo & grated cheese,Vegetarian,Brazil,ING0520,corn on the cob,282,Corn on the cob,6,exact_unique
+52829,Grilled Mac and Cheese Sandwich,Pasta,United States,ING0162,bread,574,Bread,16 slices square,exact_unique
+52993,Honey Balsamic Chicken with Crispy Broccoli & Potatoes,Chicken,United States,ING0082,chicken stock,486,Chicken broth/stock/consommé,,manual_approved
+52954,Hot and Sour Soup,Pork,China,ING0082,chicken stock,486,Chicken broth/stock/consommé,2-1/2 cups,manual_approved
+53253,Imam bayildi with BBQ lamb & tzatziki,Lamb,Turkey,ING0071,parsley,611,Parsley,Bunch,exact_unique
+52781,Irish stew,Beef,Ireland,ING0153,white wine,463,White wine,150ml,exact_unique
+52781,Irish stew,Beef,Ireland,ING0082,chicken stock,486,Chicken broth/stock/consommé,450ml,manual_approved
+52937,Jerk chicken with rice & peas,Chicken,Jamaica,ING0010,ginger,286,Ginger root,1 tbs chopped,manual_approved
+53445,Kaspressknödel - Cheese Dumplings,Vegetarian,Austria,ING0162,bread,574,Bread,250g,exact_unique
+53445,Kaspressknödel - Cheese Dumplings,Vegetarian,Austria,ING0071,parsley,611,Parsley,Pinch,exact_unique
+52820,Katsu Chicken curry,Chicken,Japan,ING0082,chicken stock,486,Chicken broth/stock/consommé,600ml,manual_approved
+52887,Kedgeree,Seafood,United Kingdom,ING0071,parsley,611,Parsley,Handful,exact_unique
+52974,Keleya Zaara,Lamb,Tunisia,ING0071,parsley,611,Parsley,30g,exact_unique
+52868,Kidney Bean Curry,Vegetarian,India,ING0010,ginger,286,Ginger root,1 part,manual_approved
+52946,Kung Po Prawns,Seafood,China,ING0010,ginger,286,Ginger root,to taste,manual_approved
+52821,Laksa King Prawn Noodles,Seafood,Malaysia,ING0676,thai red curry paste,560,Thai red curry paste,2 ½ tbsp,exact_unique
+53083,Lamb Pilaf (Plov),Lamb,Russia,ING0071,parsley,611,Parsley,Garnish,exact_unique
+52808,Lamb Rogan josh,Lamb,India,ING0010,ginger,286,Ginger root,Thumb sized peeled and very finely grated,manual_approved
+52843,Lamb Tagine,Lamb,Morocco,ING0010,ginger,286,Ginger root,½ tsp,manual_approved
+52843,Lamb Tagine,Lamb,Morocco,ING0071,parsley,611,Parsley,Chopped,exact_unique
+52782,Lamb tomato and sweet spices,Lamb,Morocco,ING0010,ginger,286,Ginger root,4cm piece finely chopped,manual_approved
+52884,Lancashire hotpot,Lamb,United Kingdom,ING0082,chicken stock,486,Chicken broth/stock/consommé,500ml,manual_approved
+53424,Laos Plantain Coconut Bake (Flourless Muffin),Dessert,Laos,ING0309,coconut cream,601,Coconut cream,450ml,exact_unique
+52987,Lasagna Sandwiches,Pasta,United States,ING0162,bread,574,Bread,8 slices,exact_unique
+53437,Leg of Lamb Armenian-Style,Lamb,Armenia,ING0071,parsley,611,Parsley,1 1/2 cup,exact_unique
+53211,Lemongrass beef stew with noodles,Beef,Thailand,ING0010,ginger,286,Ginger root,1 tablespoon chopped,manual_approved
+53467,Liegeoise Salad,Vegetarian,Belgium,ING0071,parsley,611,Parsley,2 tablespoons,exact_unique
+52947,Ma Po Tofu,Beef,China,ING0010,ginger,286,Ginger root,4 sliced,manual_approved
+52827,Massaman Beef curry,Beef,Thailand,ING0309,coconut cream,601,Coconut cream,400ml can,exact_unique
+52865,Matar Paneer,Vegetarian,India,ING0010,ginger,286,Ginger root,2,manual_approved
+53086,Migas,Miscellaneous,Spain,ING0162,bread,574,Bread,1 large,exact_unique
+53135,Milanesa,Beef,Argentina,ING0071,parsley,611,Parsley,2 tbs chopped,exact_unique
+52864,Mushroom & Chestnut Rotolo,Vegetarian,United Kingdom,ING0153,white wine,463,White wine,125ml,exact_unique
+53059,Mushroom soup with buckwheat,Side,Croatia,ING0071,parsley,611,Parsley,Top,exact_unique
+53223,Mutabbaq,Miscellaneous,Saudi Arabia,ING0010,ginger,286,Ginger root,1.5 tbs minced,manual_approved
+53377,Napa Cabbage with Dried Shrimp,Seafood,China,ING0010,ginger,286,Ginger root,1 tablespoon,manual_approved
+53051,Nasi lemak,Seafood,Malaysia,ING0010,ginger,286,Ginger root,1,manual_approved
+53245,Noodle bowl salad,Seafood,Vietnam,ING0010,ginger,286,Ginger root,Knob,manual_approved
+53117,Nordic smørrebrød with asparagus and horseradish cream,Vegetarian,Norway,ING0510,asparagus,271,Asparagus,8,exact_unique
+53422,Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream),Side,Cambodia,ING0743,taro,305,Taro,100g,exact_unique
+53422,Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream),Side,Cambodia,ING0010,ginger,286,Ginger root,5 Slices,manual_approved
+53422,Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream),Side,Cambodia,ING0309,coconut cream,601,Coconut cream,3 Cups,exact_unique
+52851,Nutty Chicken Curry,Chicken,India,ING0010,ginger,286,Ginger root,0.5,manual_approved
+52851,Nutty Chicken Curry,Chicken,India,ING0082,chicken stock,486,Chicken broth/stock/consommé,150ml,manual_approved
+53331,Oatmeal pancakes,Breakfast,Venezuela,ING0579,strawberries,481,Strawberries,3,exact_unique
+52810,Osso Buco alla Milanese,Miscellaneous,Italy,ING0082,chicken stock,486,Chicken broth/stock/consommé,½ cup,manual_approved
+52810,Osso Buco alla Milanese,Miscellaneous,Italy,ING0071,parsley,611,Parsley,2 tablespoons chopped,exact_unique
+52943,Oxtail with broad beans,Beef,Jamaica,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53417,Pa Amb Tomaquet (Bread with Tomato),Vegetarian,Andorra,ING0162,bread,574,Bread,2 sliced,exact_unique
+53151,Paella,Seafood,Spain,ING0071,parsley,611,Parsley,Bunch,exact_unique
+53151,Paella,Seafood,Spain,ING0155,squid,152,Squid,1 medium,exact_unique
+53152,"Pan-fried hake, white bean & chorizo broth",Seafood,Spain,ING0162,bread,574,Bread,100g,exact_unique
+53152,"Pan-fried hake, white bean & chorizo broth",Seafood,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 L,manual_approved
+53152,"Pan-fried hake, white bean & chorizo broth",Seafood,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+52854,Pancakes,Dessert,United States,ING0232,raspberries,482,Raspberries,to serve,exact_unique
+53573,Papaya salad,Vegetarian,Dominica,ING0164,cherry tomatoes,600,Cherry tomatoes,1 cup,exact_unique
+53517,Pastel de Papas (Chilean Potato Pie),Beef,Chile,ING0071,parsley,611,Parsley,1/2 tsp,exact_unique
+53172,Patatas bravas,Vegetarian,Spain,ING0071,parsley,611,Parsley,Chopped,exact_unique
+52930,Pate Chinois,Beef,Canada,ING0071,parsley,611,Parsley,to taste,exact_unique
+53039,Piri-piri chicken and slaw,Chicken,Portugal,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53293,Pistachio cake,Dessert,Poland,ING0232,raspberries,482,Raspberries,400g,exact_unique
+53160,Pisto con huevos,Vegetarian,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+53566,plantain rolls,Side,Dominica,ING0071,parsley,611,Parsley,1/4 cup,exact_unique
+53162,Pollo en pepitoria,Chicken,Spain,ING0071,parsley,611,Parsley,2 tbs chopped,exact_unique
+53162,Pollo en pepitoria,Chicken,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,350ml,manual_approved
+53540,Pollo en Salsa,Chicken,Costa Rica,ING0082,chicken stock,486,Chicken broth/stock/consommé,2 cups,manual_approved
+53297,Pomegranate salad,Vegetarian,Poland,ING0164,cherry tomatoes,600,Cherry tomatoes,250g,exact_unique
+53297,Pomegranate salad,Vegetarian,Poland,ING0794,pomegranate,269,Pomegranate,1,exact_unique
+52847,Pork Cassoulet,Pork,France,ING0071,parsley,611,Parsley,Handful,exact_unique
+52847,Pork Cassoulet,Pork,France,ING0162,bread,574,Bread,to serve,exact_unique
+53306,Pork rib bortsch,Pork,Poland,ING0071,parsley,611,Parsley,Handful,exact_unique
+53521,Porotos Granados (Chilean Bean Stew),Miscellaneous,Chile,ING0082,chicken stock,486,Chicken broth/stock/consommé,3 Cups,manual_approved
+53044,Portuguese barbecued pork (Febras assadas),Pork,Portugal,ING0153,white wine,463,White wine,200ml,exact_unique
+53045,Portuguese fish stew (Caldeirada de peixe),Seafood,Portugal,ING0155,squid,152,Squid,300g,exact_unique
+53042,Portuguese prego with green piri-piri,Beef,Portugal,ING0071,parsley,611,Parsley,Leaves,exact_unique
+53042,Portuguese prego with green piri-piri,Beef,Portugal,ING0071,parsley,611,Parsley,Small bunch,exact_unique
+52780,Potato Gratin with Chicken,Chicken,Italy,ING0082,chicken stock,486,Chicken broth/stock/consommé,100ml,manual_approved
+53499,Prahok Ktis – Pork and Coconut Dip,Pork,Cambodia,ING0023,ground pork,73,Pork,1 lb,manual_approved
+53200,Prawn stir-fry,Seafood,Thailand,ING0010,ginger,286,Ginger root,3cm piece,manual_approved
+53174,Prawns with Romesco sauce,Seafood,Spain,ING0071,parsley,611,Parsley,3 sprigs,exact_unique
+53174,Prawns with Romesco sauce,Seafood,Spain,ING0162,bread,574,Bread,1 sliced,exact_unique
+53574,Quark and Rhubarb Pie,Dessert,Estonia,ING0811,rhubarb,300,Rhubarb,1 cup,exact_unique
+53108,Quick salt & pepper squid,Seafood,Australia,ING0155,squid,152,Squid,400g,exact_unique
+52933,Rappie Pie,Chicken,Canada,ING0082,chicken stock,486,Chicken broth/stock/consommé,4 qt,manual_approved
+53303,Raspberry mousse,Dessert,Poland,ING0232,raspberries,482,Raspberries,350g,exact_unique
+52809,Recheado Masala Fish,Seafood,India,ING0010,ginger,286,Ginger root,1 inch,manual_approved
+53204,Red curry chicken kebabs,Chicken,Thailand,ING0676,thai red curry paste,560,Thai red curry paste,2 tblsp,exact_unique
+52811,Ribollita,Vegetarian,Italy,ING0398,kale,423,Kale,1 pound chopped,exact_unique
+53227,Rice paper dumplings,Pork,Vietnam,ING0023,ground pork,73,Pork,400g,manual_approved
+53227,Rice paper dumplings,Pork,Vietnam,ING0010,ginger,286,Ginger root,20g,manual_approved
+52783,Rigatoni with fennel sausage sauce,Lamb,Italy,ING0266,red wine,462,Red wine,100ml,exact_unique
+53273,Roast aubergine with goat's cheese & toasted flatbread,Vegetarian,Turkey,ING0164,cherry tomatoes,600,Cherry tomatoes,12,exact_unique
+52942,Roast fennel and aubergine paella,Vegan,Spain,ING0153,white wine,463,White wine,200ml,exact_unique
+52942,Roast fennel and aubergine paella,Vegan,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+53268,Roasted chicken with creamy walnut sauce,Chicken,Turkey,ING0082,chicken stock,486,Chicken broth/stock/consommé,150ml,manual_approved
+52816,"Roasted Eggplant With Tahini, Pine Nuts, and Lentils",Vegetarian,United States,ING0071,parsley,611,Parsley,2 tablespoons,exact_unique
+53020,Rosol (Polish Chicken Soup),Chicken,Poland,ING0071,parsley,611,Parsley,4 sprigs,exact_unique
+53234,Salmon noodle soup,Seafood,Vietnam,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 L,manual_approved
+53234,Salmon noodle soup,Seafood,Vietnam,ING0676,thai red curry paste,560,Thai red curry paste,2 tsp,exact_unique
+52823,Salmon Prawn Risotto,Seafood,Italy,ING0153,white wine,463,White wine,125ml,exact_unique
+52823,Salmon Prawn Risotto,Seafood,Italy,ING0510,asparagus,271,Asparagus,100g tips blanched briefly in boiling water,exact_unique
+53233,Salt & pepper squid,Seafood,Vietnam,ING0155,squid,152,Squid,400g,exact_unique
+53511,Salt Beef and Beans,Beef,Cayman Islands,ING0522,corned beef,81,Corned beef,1 lb,exact_unique
+53171,Salt cod tortilla,Seafood,Spain,ING0071,parsley,611,Parsley,2 1/2 Tbs,exact_unique
+53498,Samlar Kari – Khmer Red Curry,Chicken,Cambodia,ING0010,ginger,286,Ginger root,1 tablespoon,manual_approved
+53498,Samlar Kari – Khmer Red Curry,Chicken,Cambodia,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 cup,manual_approved
+53503,Samlar Machu Kreung – Cambodian Sour Stew,Chicken,Cambodia,ING0164,cherry tomatoes,600,Cherry tomatoes,1 cup,exact_unique
+53247,"Sea bass with sizzled ginger, chilli & spring onions",Seafood,Vietnam,ING0010,ginger,286,Ginger root,Knob,manual_approved
+52836,Seafood fideuà,Seafood,Spain,ING0071,parsley,611,Parsley,Topping,exact_unique
+53054,Seri muka kuih,Dessert,Malaysia,ING0309,coconut cream,601,Coconut cream,200ml,exact_unique
+52963,Shakshuka,Vegetarian,Egypt,ING0164,cherry tomatoes,600,Cherry tomatoes,800g,exact_unique
+53491,Shopska Salad,Vegetarian,Bulgaria,ING0071,parsley,611,Parsley,2 tbs chopped,exact_unique
+52953,Shrimp Chow Fun,Seafood,China,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53375,Shrimp With Snow Peas,Seafood,China,ING0082,chicken stock,486,Chicken broth/stock/consommé,1/4 cup,manual_approved
+53374,Sichuan Eggplant,Vegetarian,China,ING0082,chicken stock,486,Chicken broth/stock/consommé,1/4 cup,manual_approved
+53374,Sichuan Eggplant,Vegetarian,China,ING0010,ginger,286,Ginger root,2 tsp,manual_approved
+53484,Simple heart of palm & tomato salad,Starter,Brazil,ING0164,cherry tomatoes,600,Cherry tomatoes,250g,exact_unique
+53484,Simple heart of palm & tomato salad,Starter,Brazil,ING0071,parsley,611,Parsley,Handful,exact_unique
+52994,Skillet Apple Pork Chops with Roasted Sweet Potatoes & Zucchini,Pork,United States,ING0082,chicken stock,486,Chicken broth/stock/consommé,1,manual_approved
+53432,"Slow-cooked, Wadadli-spiced Cubano pork belly",Pork,Antigua and Barbuda,ING0071,parsley,611,Parsley,4 tablespoons,exact_unique
+52964,Smoked Haddock Kedgeree,Breakfast,India,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 Litre,manual_approved
+52964,Smoked Haddock Kedgeree,Breakfast,India,ING0071,parsley,611,Parsley,3 tblsp chopped,exact_unique
+53479,Smoky tomato pepper salsa,Side,Brazil,ING0164,cherry tomatoes,600,Cherry tomatoes,125g,exact_unique
+52992,Soy-Glazed Meatloaves with Wasabi Mashed Potatoes & Roasted Carrots,Beef,United States,ING0162,bread,574,Bread,1 Slice,exact_unique
+53177,Spaghetti with Spanish flavours,Pork,Spain,ING0071,parsley,611,Parsley,20g,exact_unique
+53181,Spanish beans with chicken & chorizo,Chicken,Spain,ING0071,parsley,611,Parsley,Bunch,exact_unique
+53164,Spanish Chicken,Chicken,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+53164,Spanish Chicken,Chicken,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,150ml,manual_approved
+53183,"Spanish meatballs with clams, chorizo & squid",Miscellaneous,Spain,ING0155,squid,152,Squid,300g,exact_unique
+53183,"Spanish meatballs with clams, chorizo & squid",Miscellaneous,Spain,ING0153,white wine,463,White wine,100 ml,exact_unique
+53183,"Spanish meatballs with clams, chorizo & squid",Miscellaneous,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+53182,Spanish seafood rice,Seafood,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+52872,Spanish Tortilla,Vegetarian,Spain,ING0071,parsley,611,Parsley,Handful,exact_unique
+53175,Spanish-style slow-cooked lamb shoulder & beans,Lamb,Spain,ING0082,chicken stock,486,Chicken broth/stock/consommé,500ml,manual_approved
+53175,Spanish-style slow-cooked lamb shoulder & beans,Lamb,Spain,ING0071,parsley,611,Parsley,4 tablespoons,exact_unique
+53142,Spiced tortilla,Vegetarian,Spain,ING0164,cherry tomatoes,600,Cherry tomatoes,300g,exact_unique
+53209,Spicy Thai prawn noodles,Seafood,Thailand,ING0010,ginger,286,Ginger root,3cm piece,manual_approved
+52925,Split Pea Soup,Side,Canada,ING0162,bread,574,Bread,to serve,exact_unique
+53102,"Squid, chickpea & chorizo salad",Seafood,Australia,ING0071,parsley,611,Parsley,Bunch,exact_unique
+53102,"Squid, chickpea & chorizo salad",Seafood,Australia,ING0155,squid,152,Squid,600g,exact_unique
+52980,Stamppot,Pork,Netherlands,ING0398,kale,423,Kale,750g,exact_unique
+52935,Steak Diane,Beef,France,ING0071,parsley,611,Parsley,1 tbs minced,exact_unique
+52817,"Stovetop Eggplant With Harissa, Chickpeas, and Cumin Yogurt",Vegetarian,United States,ING0164,cherry tomatoes,600,Cherry tomatoes,2 cups halved,exact_unique
+52817,"Stovetop Eggplant With Harissa, Chickpeas, and Cumin Yogurt",Vegetarian,United States,ING0071,parsley,611,Parsley,½ cup,exact_unique
+53082,Strawberries Romanoff,Dessert,Russia,ING0579,strawberries,481,Strawberries,2 pint,exact_unique
+53005,Strawberry Rhubarb Pie,Dessert,United Kingdom,ING0811,rhubarb,300,Rhubarb,450g,exact_unique
+53005,Strawberry Rhubarb Pie,Dessert,United Kingdom,ING0579,strawberries,481,Strawberries,450g,exact_unique
+53550,Strawberry tart,Dessert,Denmark,ING0579,strawberries,481,Strawberries,500g,exact_unique
+53435,Stuffed Grape Leaves,Side,Armenia,ING0082,chicken stock,486,Chicken broth/stock/consommé,2 cups,manual_approved
+53008,Stuffed Lamb Tomatoes,Lamb,Greece,ING0082,chicken stock,486,Chicken broth/stock/consommé,100ml,manual_approved
+53113,Sukuma Wiki,Vegetarian,Kenya,ING0398,kale,423,Kale,1 lb,exact_unique
+52889,Summer Pudding,Dessert,United Kingdom,ING0579,strawberries,481,Strawberries,300g,exact_unique
+52889,Summer Pudding,Dessert,United Kingdom,ING0232,raspberries,482,Raspberries,500g,exact_unique
+52889,Summer Pudding,Dessert,United Kingdom,ING0162,bread,574,Bread,7 Slices,exact_unique
+53376,Sweet and Sour Chicken,Chicken,China,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53095,Syrian Rice with Meat,Miscellaneous,Syria,ING0082,chicken stock,486,Chicken broth/stock/consommé,5 Cups,manual_approved
+52950,Szechuan Beef,Beef,China,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53447,Tafelspitz,Beef,Austria,ING0071,parsley,611,Parsley,Sprigs of fresh,exact_unique
+52869,Tahini Lentils,Vegetarian,Morocco,ING0398,kale,423,Kale,100g shredded,exact_unique
+53287,Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine),Chicken,Algeria,ING0071,parsley,611,Parsley,1/2 bag,exact_unique
+53287,Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine),Chicken,Algeria,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 cup,manual_approved
+53026,Tamiya,Vegetarian,Egypt,ING0071,parsley,611,Parsley,1/4 cup,exact_unique
+52806,Tandoori chicken,Chicken,India,ING0010,ginger,286,Ginger root,large piece,manual_approved
+53405,Tavë me Presh ska Mish Meatless Leek Bake,Vegetarian,Albania,ING0071,parsley,611,Parsley,1 tsp,exact_unique
+53206,Thai chicken cakes with sweet chilli sauce,Chicken,Thailand,ING0010,ginger,286,Ginger root,1 small,manual_approved
+53208,Thai coconut & veg broth,Vegetarian,Thailand,ING0676,thai red curry paste,560,Thai red curry paste,1 ½ tbsp,exact_unique
+53208,Thai coconut & veg broth,Vegetarian,Thailand,ING0164,cherry tomatoes,600,Cherry tomatoes,6,exact_unique
+53212,Thai drumsticks,Chicken,Thailand,ING0676,thai red curry paste,560,Thai red curry paste,1 tblsp,exact_unique
+53214,Thai green chicken soup,Chicken,Thailand,ING0082,chicken stock,486,Chicken broth/stock/consommé,2 Litres,manual_approved
+53197,Thai pork & peanut curry,Pork,Thailand,ING0676,thai red curry paste,560,Thai red curry paste,4 tablespoons,exact_unique
+53205,Thai prawn curry,Seafood,Thailand,ING0010,ginger,286,Ginger root,1 tsp,manual_approved
+53205,Thai prawn curry,Seafood,Thailand,ING0676,thai red curry paste,560,Thai red curry paste,2 tsp,exact_unique
+53205,Thai prawn curry,Seafood,Thailand,ING0309,coconut cream,601,Coconut cream,50g,exact_unique
+53210,Thai pumpkin soup,Vegetarian,Thailand,ING0010,ginger,286,Ginger root,1 tbsp grated,manual_approved
+53210,Thai pumpkin soup,Vegetarian,Thailand,ING0676,thai red curry paste,560,Thai red curry paste,4 tablespoons,exact_unique
+53203,Thai rice noodle salad,Vegetarian,Thailand,ING0010,ginger,286,Ginger root,Knob,manual_approved
+53213,Thai-style fish broth with greens,Seafood,Thailand,ING0082,chicken stock,486,Chicken broth/stock/consommé,500ml,manual_approved
+53213,Thai-style fish broth with greens,Seafood,Thailand,ING0676,thai red curry paste,560,Thai red curry paste,1 tblsp,exact_unique
+53202,Thai-style steamed fish,Seafood,Thailand,ING0010,ginger,286,Ginger root,Knob,manual_approved
+52882,Three Fish Pie,Seafood,United Kingdom,ING0153,white wine,463,White wine,150ml,exact_unique
+52882,Three Fish Pie,Seafood,United Kingdom,ING0071,parsley,611,Parsley,2 tbs chopped,exact_unique
+53444,Tirolean Dumplings,Pork,Austria,ING0162,bread,574,Bread,200g,exact_unique
+53444,Tirolean Dumplings,Pork,Austria,ING0071,parsley,611,Parsley,2 tablespoons,exact_unique
+53444,Tirolean Dumplings,Pork,Austria,ING0071,parsley,611,Parsley,Garnish,exact_unique
+52822,Toad In The Hole,Pork,United Kingdom,ING0164,cherry tomatoes,600,Cherry tomatoes,200g,exact_unique
+53207,Tom kha gai,Chicken,Thailand,ING0082,chicken stock,486,Chicken broth/stock/consommé,800ml,manual_approved
+53196,Tom yum (hot & sour) soup with prawns,Seafood,Thailand,ING0082,chicken stock,486,Chicken broth/stock/consommé,700ml,manual_approved
+53165,Torrijas with sherry,Breakfast,Spain,ING0162,bread,574,Bread,4 thick slices,exact_unique
+53057,Traditional Croatian Goulash,Beef,Croatia,ING0266,red wine,462,Red wine,200ml,exact_unique
+53416,"Trinxat (Potato, Cabbage and Bacon Hash)",Pork,Andorra,ING0071,parsley,611,Parsley,1 tablespoon,exact_unique
+52972,Tunisian Lamb Soup,Lamb,Tunisia,ING0082,chicken stock,486,Chicken broth/stock/consommé,1 Litre,manual_approved
+52845,Turkey Meatloaf,Miscellaneous,United Kingdom,ING0071,parsley,611,Parsley,2 tblsp,exact_unique
+53251,Turkish lahmacun,Beef,Vietnam,ING0071,parsley,611,Parsley,Bunch,exact_unique
+53252,Turkish rice (vermicelli rice),Miscellaneous,Turkey,ING0082,chicken stock,486,Chicken broth/stock/consommé,600ml,manual_approved
+53250,Vegan banh mi,Vegan,Vietnam,ING0916,tempeh,328,Tempeh,175g,exact_unique
+53000,Vegetable Shepherds Pie,Beef,Ireland,ING0071,parsley,611,Parsley,,exact_unique
+53222,Vegetarian Shakshuka,Vegetarian,Saudi Arabia,ING0071,parsley,611,Parsley,Garnish,exact_unique
+52838,Venetian Duck Ragu,Pasta,Italy,ING0266,red wine,462,Red wine,250ml,exact_unique
+53228,Vietnamese caramel trout,Seafood,Vietnam,ING0010,ginger,286,Ginger root,large piece,manual_approved
+53231,Vietnamese lamb shanks with sweet potatoes,Lamb,Vietnam,ING0010,ginger,286,Ginger root,2 tbs chopped,manual_approved
+53236,Vietnamese-style veggie hotpot,Vegetarian,Vietnam,ING0010,ginger,286,Ginger root,4cm finely chopped,manual_approved
+53106,Warm roast asparagus salad,Pork,Australia,ING0510,asparagus,271,Asparagus,500g,exact_unique
+52948,Wontons,Pork,China,ING0010,ginger,286,Ginger root,1 tsp,manual_approved

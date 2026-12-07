@@ -1,0 +1,6 @@
+﻿"recipe_id","recipe_name","equipment","feasibility_status","evidence_text","review_note","review_status"
+"53379","Dutch poffertjes (mini pancakes)","Oven","needs_manual_review","Requires a specialized poffertjespan for cooking.","Specialized cooking pan is not one of the six supported DORMIGO appliances.","reviewed"
+"53382","Dutch stroopwafel","Oven","not_feasible_unsupported_equipment","Instructions explicitly require a stroopwafel iron.","Dedicated waffle iron is not among the supported DORMIGO appliances.","reviewed"
+"53370","Egg Foo Young","Oven","conditional_hot_plate","Gravy is cooked in a saucepan; omelets are deep-fried in a wok at approximately 350 F.","Hot Plate may support the cooking method with suitable cookware and safe oil-temperature control.","reviewed"
+"53031","Egyptian Fatteh","Oven","hot_plate_candidate","Bread, meat, rice, sauce, and meat topping are prepared using pans and pots; baking dish is used only for assembly.","No oven cooking step is present. Suitable Hot Plate cookware can support the stated cooking methods.","reviewed"
+"53134","Empanadas","Oven","needs_manual_review","Instructions specify baking at 200 C for 20-25 minutes; frying is mentioned only in a general tip.","No detailed alternative frying method is provided, so a frying alternative cannot yet be confirmed.","reviewed"

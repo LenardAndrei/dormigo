@@ -1,0 +1,9 @@
+classification,record_count,unique_products
+condition_based_guidance,12,12
+incomplete_or_other,1,1
+indefinite_guidance,13,13
+non_numeric_guidance,3,3
+not_recommended,66,66
+numeric_duration,1219,646
+package_date_guidance,36,35
+text_only_guidance,62,58

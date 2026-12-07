@@ -125,6 +125,25 @@ class DbHelper {
         .eq('user_id', uid);
   }
 
+  // --- PANTRY EVENTS (Waste Risk Predictor history) ---
+
+  /// Appends one used/discarded event. user_id comes from the column default.
+  Future<void> insertPantryEvent(JsonMap data) async {
+    await requireAuthenticatedUserId();
+    await _client.from('pantry_events').insert(data);
+  }
+
+  /// All of the current user's events, oldest first (RLS also scopes rows).
+  Future<List<JsonMap>> fetchPantryEvents() async {
+    final uid = await requireAuthenticatedUserId();
+    final response = await _client
+        .from('pantry_events')
+        .select()
+        .eq('user_id', uid)
+        .order('action_at', ascending: true);
+    return List<JsonMap>.from(response);
+  }
+
   // --- EQUIPMENT ---
   Future<List<String>> fetchUserEquipment() async {
     final uid = await requireAuthenticatedUserId();

@@ -1,4 +1,8 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
+
+import '../models/pantry_item.dart';
+import '../providers/pantry_provider.dart';
 import '../utils/theme.dart';
 
 class WasteStatsScreen extends StatelessWidget {
@@ -230,6 +234,10 @@ class WasteStatsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 16),
 
+            // Most wasted categories (real data from pantry_events)
+            _mostWastedCard(context.watch<PantryProvider>().mostWastedCategories),
+            const SizedBox(height: 16),
+
             // Encouraging Footer Banner
             Container(
               padding: const EdgeInsets.all(14),
@@ -270,6 +278,123 @@ class WasteStatsScreen extends StatelessWidget {
         ),
       ),
     );
+  }
+
+  Widget _mostWastedCard(List<CategoryWasteStat> stats) {
+    final top = stats.take(3).toList();
+    return Container(
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(22),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text(
+            'Most wasted categories',
+            style: TextStyle(
+              fontSize: 16,
+              fontWeight: FontWeight.w800,
+              color: AppColors.textDark,
+            ),
+          ),
+          const SizedBox(height: 2),
+          const Text(
+            'From the items you marked used or discarded',
+            style: TextStyle(fontSize: 12, color: AppColors.textMuted),
+          ),
+          const SizedBox(height: 14),
+          if (top.isEmpty)
+            const Text(
+              'Nothing discarded yet. Mark items as used or discarded in the '
+              'Expiry Tracker and Dormigo will show where waste happens.',
+              style: TextStyle(fontSize: 13, color: AppColors.textMuted),
+            )
+          else
+            for (final stat in top) ...[
+              Row(
+                children: [
+                  Container(
+                    width: 36,
+                    height: 36,
+                    decoration: BoxDecoration(
+                      color: AppColors.cream,
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    alignment: Alignment.center,
+                    child: Text(
+                      _categoryEmoji(stat.category),
+                      style: const TextStyle(fontSize: 18),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            Expanded(
+                              child: Text(
+                                _categoryLabel(stat.category),
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w700,
+                                  color: AppColors.textDark,
+                                ),
+                              ),
+                            ),
+                            Text(
+                              '${stat.discarded} of ${stat.total} tossed',
+                              style: const TextStyle(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w600,
+                                color: AppColors.textMuted,
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 6),
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(4),
+                          child: LinearProgressIndicator(
+                            value: stat.rate,
+                            minHeight: 6,
+                            backgroundColor: AppColors.paleGreen,
+                            valueColor: const AlwaysStoppedAnimation(
+                              AppColors.alertText,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+              if (stat != top.last) const SizedBox(height: 12),
+            ],
+        ],
+      ),
+    );
+  }
+
+  String _categoryLabel(FoodCategory c) =>
+      '${c.name[0].toUpperCase()}${c.name.substring(1)}';
+
+  String _categoryEmoji(FoodCategory c) {
+    switch (c) {
+      case FoodCategory.vegetables:
+        return '🥕';
+      case FoodCategory.protein:
+        return '🥚';
+      case FoodCategory.grains:
+        return '🍚';
+      case FoodCategory.dairy:
+        return '🥛';
+      case FoodCategory.other:
+        return '🥫';
+    }
   }
 
   Widget _statCard({

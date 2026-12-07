@@ -1,0 +1,134 @@
+CV PR-AUC by tree depth: {3: 0.6998, 4: 0.7261, 5: 0.7443} -> 5
+CV PR-AUC by LR (C, due_cap): {(0.01, 7.0): 0.7655, (0.01, 14.0): 0.7607, (0.01, 21.0): 0.7568, (0.01, 60.0): 0.7423, (0.1, 7.0): 0.7655, (0.1, 14.0): 0.7607, (0.1, 21.0): 0.7569, (0.1, 60.0): 0.7423, (1.0, 7.0): 0.7655, (1.0, 14.0): 0.7607, (1.0, 21.0): 0.7569, (1.0, 60.0): 0.7423} -> (1.0, 7.0)
+Platt calibration: p = sigmoid(0.9827 * z + -0.6071)
+
+=== Test students, all snapshots ===
+                                         acc   prec  recall     f1  pr_auc  roc_auc  brier            TN/FP/FN/TP
+model                                                                                                            
+decision_tree                          0.740  0.644   0.705  0.673   0.743    0.814  0.173  18956/5945/4500/10732
+logistic_regression                    0.758  0.749   0.545  0.631   0.764    0.818  0.164   22115/2786/6928/8304
+logistic_regression_uncalibrated       0.747  0.660   0.688  0.674   0.764    0.818  0.171  19504/5397/4756/10476
+baseline_expiry_le_3d                  0.731  0.802   0.387  0.522   0.543    0.664  0.269   23450/1451/9340/5892
+logistic_regression@app_threshold_0.6  0.753  0.805   0.460  0.586   0.764    0.818  0.164   23202/1699/8220/7012
+
+=== Test students, at-add snapshot only (k = 0) ===
+                                    acc   prec  recall     f1  pr_auc  roc_auc  brier       TN/FP/FN/TP
+model                                                                                                  
+decision_tree                     0.738  0.457   0.474  0.465   0.421    0.739  0.184  3139/682/638/574
+logistic_regression               0.765  0.519   0.330  0.404   0.475    0.751  0.159  3451/370/812/400
+logistic_regression_uncalibrated  0.736  0.459   0.535  0.494   0.475    0.751  0.176  3056/765/564/648
+baseline_expiry_le_3d             0.752  0.464   0.182  0.262   0.282    0.558  0.248  3566/255/991/221
+
+=== Decision tree rules ===
+|--- days_until_expiry <= 27.500
+|   |--- days_until_expiry <= 2.500
+|   |   |--- days_until_expiry <= 0.500
+|   |   |   |--- days_until_expiry <= -0.500
+|   |   |   |   |--- category=grains <= 0.500
+|   |   |   |   |   |--- weights: [27.829, 8721.603] class: 1
+|   |   |   |   |--- category=grains >  0.500
+|   |   |   |   |   |--- weights: [42.517, 981.021] class: 1
+|   |   |   |--- days_until_expiry >  -0.500
+|   |   |   |   |--- user_past_waste_rate_category <= 0.195
+|   |   |   |   |   |--- weights: [80.396, 884.759] class: 1
+|   |   |   |   |--- user_past_waste_rate_category >  0.195
+|   |   |   |   |   |--- weights: [115.183, 3142.665] class: 1
+|   |   |--- days_until_expiry >  0.500
+|   |   |   |--- user_past_waste_rate_category <= 0.188
+|   |   |   |   |--- days_since_added <= 0.500
+|   |   |   |   |   |--- weights: [197.125, 186.861] class: 0
+|   |   |   |   |--- days_since_added >  0.500
+|   |   |   |   |   |--- weights: [476.193, 1477.902] class: 1
+|   |   |   |--- user_past_waste_rate_category >  0.188
+|   |   |   |   |--- days_since_added <= 7.500
+|   |   |   |   |   |--- weights: [909.869, 4721.076] class: 1
+|   |   |   |   |--- days_since_added >  7.500
+|   |   |   |   |   |--- weights: [136.828, 1739.791] class: 1
+|   |--- days_until_expiry >  2.500
+|   |   |--- user_past_waste_rate_category <= 0.286
+|   |   |   |--- days_since_added <= 3.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.126
+|   |   |   |   |   |--- weights: [2936.781, 1373.146] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.126
+|   |   |   |   |   |--- weights: [4136.540, 4079.802] class: 0
+|   |   |   |--- days_since_added >  3.500
+|   |   |   |   |--- days_until_expiry <= 13.500
+|   |   |   |   |   |--- weights: [2302.888, 4442.199] class: 1
+|   |   |   |   |--- days_until_expiry >  13.500
+|   |   |   |   |   |--- weights: [1543.762, 1620.879] class: 1
+|   |   |--- user_past_waste_rate_category >  0.286
+|   |   |   |--- days_until_expiry <= 15.500
+|   |   |   |   |--- days_since_added <= 6.500
+|   |   |   |   |   |--- weights: [3807.225, 8364.868] class: 1
+|   |   |   |   |--- days_since_added >  6.500
+|   |   |   |   |   |--- weights: [1155.696, 4997.121] class: 1
+|   |   |   |--- days_until_expiry >  15.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.598
+|   |   |   |   |   |--- weights: [2317.576, 3204.952] class: 1
+|   |   |   |   |--- user_past_waste_rate_item >  0.598
+|   |   |   |   |   |--- weights: [170.842, 594.558] class: 1
+|--- days_until_expiry >  27.500
+|   |--- days_until_expiry <= 59.500
+|   |   |--- days_since_added <= 11.500
+|   |   |   |--- user_past_waste_rate_item <= 0.191
+|   |   |   |   |--- category=vegetables <= 0.500
+|   |   |   |   |   |--- weights: [1464.912, 550.674] class: 0
+|   |   |   |   |--- category=vegetables >  0.500
+|   |   |   |   |   |--- weights: [906.004, 140.146] class: 0
+|   |   |   |--- user_past_waste_rate_item >  0.191
+|   |   |   |   |--- category=vegetables <= 0.500
+|   |   |   |   |   |--- weights: [928.422, 846.538] class: 0
+|   |   |   |   |--- category=vegetables >  0.500
+|   |   |   |   |   |--- weights: [2075.614, 1007.918] class: 0
+|   |   |--- days_since_added >  11.500
+|   |   |   |--- user_past_waste_rate_item <= 0.241
+|   |   |   |   |--- user_past_waste_rate_item <= 0.045
+|   |   |   |   |   |--- weights: [318.493, 110.418] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.045
+|   |   |   |   |   |--- weights: [952.386, 836.628] class: 0
+|   |   |   |--- user_past_waste_rate_item >  0.241
+|   |   |   |   |--- category=vegetables <= 0.500
+|   |   |   |   |   |--- weights: [415.123, 966.865] class: 1
+|   |   |   |   |--- category=vegetables >  0.500
+|   |   |   |   |   |--- weights: [217.997, 251.979] class: 1
+|   |--- days_until_expiry >  59.500
+|   |   |--- storage=freezer <= 0.500
+|   |   |   |--- days_since_added <= 13.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.333
+|   |   |   |   |   |--- weights: [21955.125, 2709.487] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.333
+|   |   |   |   |   |--- weights: [921.464, 301.526] class: 0
+|   |   |   |--- days_since_added >  13.500
+|   |   |   |   |--- user_past_waste_rate_item <= 0.140
+|   |   |   |   |   |--- weights: [3855.153, 770.094] class: 0
+|   |   |   |   |--- user_past_waste_rate_item >  0.140
+|   |   |   |   |   |--- weights: [2410.340, 932.890] class: 0
+|   |   |--- storage=freezer >  0.500
+|   |   |   |--- user_past_waste_rate_item <= 0.072
+|   |   |   |   |--- quantity_norm <= 2.500
+|   |   |   |   |   |--- weights: [600.653, 14.156] class: 0
+|   |   |   |   |--- quantity_norm >  2.500
+|   |   |   |   |   |--- weights: [152.289, 48.131] class: 0
+|   |   |   |--- user_past_waste_rate_item >  0.072
+|   |   |   |   |--- user_past_waste_rate_category <= 0.462
+|   |   |   |   |   |--- weights: [4676.122, 2126.254] class: 0
+|   |   |   |   |--- user_past_waste_rate_category >  0.462
+|   |   |   |   |   |--- weights: [265.153, 325.591] class: 1
+
+=== Logistic regression coefficients (standardised numeric inputs) ===
+                      feature  coefficient
+            days_until_expiry      -1.0973
+             days_since_added       0.3469
+                quantity_norm       0.3280
+    user_past_waste_rate_item       0.2759
+user_past_waste_rate_category       0.2755
+           user_history_count      -0.0728
+          category=vegetables       0.3258
+             category=protein      -0.0481
+              category=grains      -0.3102
+               category=dairy       0.1355
+               category=other      -0.1968
+                storage=shelf      -0.3400
+               storage=fridge       0.4170
+              storage=freezer      -0.1707
+                  (intercept)      -0.0939

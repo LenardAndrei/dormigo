@@ -1,0 +1,534 @@
+{
+  "name": "DormiGo Waste Risk Predictor",
+  "trained_on": "SIMULATED data (ml/generate_data.py) - retrain on real pantry_events",
+  "app_threshold": 0.6,
+  "feature_order": [
+    "days_until_expiry",
+    "days_since_added",
+    "quantity_norm",
+    "user_past_waste_rate_item",
+    "user_past_waste_rate_category",
+    "user_history_count",
+    "category=vegetables",
+    "category=protein",
+    "category=grains",
+    "category=dairy",
+    "category=other",
+    "storage=shelf",
+    "storage=fridge",
+    "storage=freezer"
+  ],
+  "categories": [
+    "vegetables",
+    "protein",
+    "grains",
+    "dairy",
+    "other"
+  ],
+  "storages": [
+    "shelf",
+    "fridge",
+    "freezer"
+  ],
+  "constants": {
+    "MIN_HISTORY": 3,
+    "M_CAT": 5.0,
+    "M_ITEM": 3.0,
+    "NO_EXPIRY_DAYS": 60,
+    "DUE_CLIP": [
+      -14,
+      60
+    ],
+    "AGE_CLIP": [
+      0,
+      60
+    ],
+    "QTY_CLIP": [
+      0.0,
+      10.0
+    ],
+    "HISTORY_CLIP": [
+      0,
+      100
+    ]
+  },
+  "priors": {
+    "global_category_rate": {
+      "vegetables": 0.3505651287752455,
+      "protein": 0.20184518451845185,
+      "grains": 0.12747559274755926,
+      "dairy": 0.26982097186700765,
+      "other": 0.05448028673835126
+    },
+    "unit_median_quantity": {
+      "pcs": 4.0,
+      "g": 500.0,
+      "kg": 2.0,
+      "L": 1.0
+    }
+  },
+  "logistic_regression": {
+    "due_cap": 7.0,
+    "numeric_features": [
+      "days_until_expiry",
+      "days_since_added",
+      "quantity_norm",
+      "user_past_waste_rate_item",
+      "user_past_waste_rate_category",
+      "user_history_count"
+    ],
+    "scaler_mean": {
+      "days_until_expiry": 5.580487414462364,
+      "days_since_added": 7.276057465284725,
+      "quantity_norm": 1.3846602104926167,
+      "user_past_waste_rate_item": 0.2370782396629504,
+      "user_past_waste_rate_category": 0.23814312156307965,
+      "user_history_count": 54.077594141422225
+    },
+    "scaler_scale": {
+      "days_until_expiry": 2.8300011564329184,
+      "days_since_added": 7.277402315690918,
+      "quantity_norm": 1.3388580673098356,
+      "user_past_waste_rate_item": 0.17934060688525308,
+      "user_past_waste_rate_category": 0.14791757170473285,
+      "user_history_count": 34.17002501706203
+    },
+    "weights": {
+      "days_until_expiry": -1.0972651214027922,
+      "days_since_added": 0.3469261422658821,
+      "quantity_norm": 0.3280129226696656,
+      "user_past_waste_rate_item": 0.27592251439796844,
+      "user_past_waste_rate_category": 0.27551445816551673,
+      "user_history_count": -0.07283037643958169,
+      "category=vegetables": 0.32583855062601763,
+      "category=protein": -0.04814970314042061,
+      "category=grains": -0.31015729186379465,
+      "category=dairy": 0.1355171418654925,
+      "category=other": -0.19680435689247383,
+      "storage=shelf": -0.3400330741493834,
+      "storage=fridge": 0.41699539642838024,
+      "storage=freezer": -0.17071798168418695
+    },
+    "intercept": -0.0939425070227978,
+    "calibration": {
+      "method": "platt",
+      "a": 0.9826871919522538,
+      "b": -0.6070607487390297
+    },
+    "formula": "z = intercept + sum_numeric(w * (min(x, due_cap if expiry) - mean) / scale) + sum_onehot(w * x);  p = sigmoid(a * z + b)"
+  },
+  "decision_tree": {
+    "max_depth": 5,
+    "if_else": "if days_until_expiry <= 27.5000:\n    if days_until_expiry <= 2.5000:\n        if days_until_expiry <= 0.5000:\n            if days_until_expiry <= -0.5000:\n                if category=grains <= 0.5000:\n                    return 0.9968  # P(discarded)\n                else:\n                    return 0.9585  # P(discarded)\n            else:\n                if user_past_waste_rate_category <= 0.1947:\n                    return 0.9167  # P(discarded)\n                else:\n                    return 0.9646  # P(discarded)\n        else:\n            if user_past_waste_rate_category <= 0.1882:\n                if days_since_added <= 0.5000:\n                    return 0.4866  # P(discarded)\n                else:\n                    return 0.7563  # P(discarded)\n            else:\n                if days_since_added <= 7.5000:\n                    return 0.8384  # P(discarded)\n                else:\n                    return 0.9271  # P(discarded)\n    else:\n        if user_past_waste_rate_category <= 0.2860:\n            if days_since_added <= 3.5000:\n                if user_past_waste_rate_item <= 0.1255:\n                    return 0.3186  # P(discarded)\n                else:\n                    return 0.4965  # P(discarded)\n            else:\n                if days_until_expiry <= 13.5000:\n                    return 0.6586  # P(discarded)\n                else:\n                    return 0.5122  # P(discarded)\n        else:\n            if days_until_expiry <= 15.5000:\n                if days_since_added <= 6.5000:\n                    return 0.6872  # P(discarded)\n                else:\n                    return 0.8122  # P(discarded)\n            else:\n                if user_past_waste_rate_item <= 0.5984:\n                    return 0.5803  # P(discarded)\n                else:\n                    return 0.7768  # P(discarded)\nelse:\n    if days_until_expiry <= 59.5000:\n        if days_since_added <= 11.5000:\n            if user_past_waste_rate_item <= 0.1913:\n                if category=vegetables <= 0.5000:\n                    return 0.2732  # P(discarded)\n                else:\n                    return 0.1340  # P(discarded)\n            else:\n                if category=vegetables <= 0.5000:\n                    return 0.4769  # P(discarded)\n                else:\n                    return 0.3269  # P(discarded)\n        else:\n            if user_past_waste_rate_item <= 0.2412:\n                if user_past_waste_rate_item <= 0.0452:\n                    return 0.2574  # P(discarded)\n                else:\n                    return 0.4676  # P(discarded)\n            else:\n                if category=vegetables <= 0.5000:\n                    return 0.6996  # P(discarded)\n                else:\n                    return 0.5362  # P(discarded)\n    else:\n        if storage=freezer <= 0.5000:\n            if days_since_added <= 13.5000:\n                if user_past_waste_rate_item <= 0.3331:\n                    return 0.1099  # P(discarded)\n                else:\n                    return 0.2465  # P(discarded)\n            else:\n                if user_past_waste_rate_item <= 0.1405:\n                    return 0.1665  # P(discarded)\n                else:\n                    return 0.2790  # P(discarded)\n        else:\n            if user_past_waste_rate_item <= 0.0717:\n                if quantity_norm <= 2.5000:\n                    return 0.0230  # P(discarded)\n                else:\n                    return 0.2402  # P(discarded)\n            else:\n                if user_past_waste_rate_category <= 0.4621:\n                    return 0.3126  # P(discarded)\n                else:\n                    return 0.5512  # P(discarded)",
+    "nodes": [
+      {
+        "id": 0,
+        "leaf": false,
+        "feature": "days_until_expiry",
+        "threshold": 27.5,
+        "left": 1,
+        "right": 32
+      },
+      {
+        "id": 1,
+        "leaf": false,
+        "feature": "days_until_expiry",
+        "threshold": 2.5,
+        "left": 2,
+        "right": 17
+      },
+      {
+        "id": 2,
+        "leaf": false,
+        "feature": "days_until_expiry",
+        "threshold": 0.5,
+        "left": 3,
+        "right": 10
+      },
+      {
+        "id": 3,
+        "leaf": false,
+        "feature": "days_until_expiry",
+        "threshold": -0.5,
+        "left": 4,
+        "right": 7
+      },
+      {
+        "id": 4,
+        "leaf": false,
+        "feature": "category=grains",
+        "threshold": 0.5,
+        "left": 5,
+        "right": 6
+      },
+      {
+        "id": 5,
+        "leaf": true,
+        "p_discard": 0.9968192840379981
+      },
+      {
+        "id": 6,
+        "leaf": true,
+        "p_discard": 0.9584605389710013
+      },
+      {
+        "id": 7,
+        "leaf": false,
+        "feature": "user_past_waste_rate_category",
+        "threshold": 0.19472955912351608,
+        "left": 8,
+        "right": 9
+      },
+      {
+        "id": 8,
+        "leaf": true,
+        "p_discard": 0.9167012805132883
+      },
+      {
+        "id": 9,
+        "leaf": true,
+        "p_discard": 0.9646444396660994
+      },
+      {
+        "id": 10,
+        "leaf": false,
+        "feature": "user_past_waste_rate_category",
+        "threshold": 0.18823038041591644,
+        "left": 11,
+        "right": 14
+      },
+      {
+        "id": 11,
+        "leaf": false,
+        "feature": "days_since_added",
+        "threshold": 0.5,
+        "left": 12,
+        "right": 13
+      },
+      {
+        "id": 12,
+        "leaf": true,
+        "p_discard": 0.48663471261816216
+      },
+      {
+        "id": 13,
+        "leaf": true,
+        "p_discard": 0.7563102064397029
+      },
+      {
+        "id": 14,
+        "leaf": false,
+        "feature": "days_since_added",
+        "threshold": 7.5,
+        "left": 15,
+        "right": 16
+      },
+      {
+        "id": 15,
+        "leaf": true,
+        "p_discard": 0.8384163142355181
+      },
+      {
+        "id": 16,
+        "leaf": true,
+        "p_discard": 0.9270879226074815
+      },
+      {
+        "id": 17,
+        "leaf": false,
+        "feature": "user_past_waste_rate_category",
+        "threshold": 0.28598886728286743,
+        "left": 18,
+        "right": 25
+      },
+      {
+        "id": 18,
+        "leaf": false,
+        "feature": "days_since_added",
+        "threshold": 3.5,
+        "left": 19,
+        "right": 22
+      },
+      {
+        "id": 19,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.12551578134298325,
+        "left": 20,
+        "right": 21
+      },
+      {
+        "id": 20,
+        "leaf": true,
+        "p_discard": 0.31860081639551047
+      },
+      {
+        "id": 21,
+        "leaf": true,
+        "p_discard": 0.4965472480707967
+      },
+      {
+        "id": 22,
+        "leaf": false,
+        "feature": "days_until_expiry",
+        "threshold": 13.5,
+        "left": 23,
+        "right": 24
+      },
+      {
+        "id": 23,
+        "leaf": true,
+        "p_discard": 0.658582946458499
+      },
+      {
+        "id": 24,
+        "leaf": true,
+        "p_discard": 0.5121841666916971
+      },
+      {
+        "id": 25,
+        "leaf": false,
+        "feature": "days_until_expiry",
+        "threshold": 15.5,
+        "left": 26,
+        "right": 29
+      },
+      {
+        "id": 26,
+        "leaf": false,
+        "feature": "days_since_added",
+        "threshold": 6.5,
+        "left": 27,
+        "right": 28
+      },
+      {
+        "id": 27,
+        "leaf": true,
+        "p_discard": 0.6872169190014185
+      },
+      {
+        "id": 28,
+        "leaf": true,
+        "p_discard": 0.8121680197679602
+      },
+      {
+        "id": 29,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.5984428226947784,
+        "left": 30,
+        "right": 31
+      },
+      {
+        "id": 30,
+        "leaf": true,
+        "p_discard": 0.5803415139024436
+      },
+      {
+        "id": 31,
+        "leaf": true,
+        "p_discard": 0.7767939415991796
+      },
+      {
+        "id": 32,
+        "leaf": false,
+        "feature": "days_until_expiry",
+        "threshold": 59.5,
+        "left": 33,
+        "right": 48
+      },
+      {
+        "id": 33,
+        "leaf": false,
+        "feature": "days_since_added",
+        "threshold": 11.5,
+        "left": 34,
+        "right": 41
+      },
+      {
+        "id": 34,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.1913381889462471,
+        "left": 35,
+        "right": 38
+      },
+      {
+        "id": 35,
+        "leaf": false,
+        "feature": "category=vegetables",
+        "threshold": 0.5,
+        "left": 36,
+        "right": 37
+      },
+      {
+        "id": 36,
+        "leaf": true,
+        "p_discard": 0.27320797618450676
+      },
+      {
+        "id": 37,
+        "leaf": true,
+        "p_discard": 0.1339635342470631
+      },
+      {
+        "id": 38,
+        "leaf": false,
+        "feature": "category=vegetables",
+        "threshold": 0.5,
+        "left": 39,
+        "right": 40
+      },
+      {
+        "id": 39,
+        "leaf": true,
+        "p_discard": 0.47693355119853503
+      },
+      {
+        "id": 40,
+        "leaf": true,
+        "p_discard": 0.3268712269885453
+      },
+      {
+        "id": 41,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.24120262265205383,
+        "left": 42,
+        "right": 45
+      },
+      {
+        "id": 42,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.04517209529876709,
+        "left": 43,
+        "right": 44
+      },
+      {
+        "id": 43,
+        "leaf": true,
+        "p_discard": 0.2574381273722223
+      },
+      {
+        "id": 44,
+        "leaf": true,
+        "p_discard": 0.467647665487015
+      },
+      {
+        "id": 45,
+        "leaf": false,
+        "feature": "category=vegetables",
+        "threshold": 0.5,
+        "left": 46,
+        "right": 47
+      },
+      {
+        "id": 46,
+        "leaf": true,
+        "p_discard": 0.699619056172989
+      },
+      {
+        "id": 47,
+        "leaf": true,
+        "p_discard": 0.5361528513370588
+      },
+      {
+        "id": 48,
+        "leaf": false,
+        "feature": "storage=freezer",
+        "threshold": 0.5,
+        "left": 49,
+        "right": 56
+      },
+      {
+        "id": 49,
+        "leaf": false,
+        "feature": "days_since_added",
+        "threshold": 13.5,
+        "left": 50,
+        "right": 53
+      },
+      {
+        "id": 50,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.3331066220998764,
+        "left": 51,
+        "right": 52
+      },
+      {
+        "id": 51,
+        "leaf": true,
+        "p_discard": 0.10985321326165245
+      },
+      {
+        "id": 52,
+        "leaf": true,
+        "p_discard": 0.24654812357022335
+      },
+      {
+        "id": 53,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.14048424363136292,
+        "left": 54,
+        "right": 55
+      },
+      {
+        "id": 54,
+        "leaf": true,
+        "p_discard": 0.16649799724943057
+      },
+      {
+        "id": 55,
+        "leaf": true,
+        "p_discard": 0.2790385386361144
+      },
+      {
+        "id": 56,
+        "leaf": false,
+        "feature": "user_past_waste_rate_item",
+        "threshold": 0.07165921851992607,
+        "left": 57,
+        "right": 60
+      },
+      {
+        "id": 57,
+        "leaf": false,
+        "feature": "quantity_norm",
+        "threshold": 2.5,
+        "left": 58,
+        "right": 59
+      },
+      {
+        "id": 58,
+        "leaf": true,
+        "p_discard": 0.023025291493711336
+      },
+      {
+        "id": 59,
+        "leaf": true,
+        "p_discard": 0.2401503371547202
+      },
+      {
+        "id": 60,
+        "leaf": false,
+        "feature": "user_past_waste_rate_category",
+        "threshold": 0.4620707184076309,
+        "left": 61,
+        "right": 62
+      },
+      {
+        "id": 61,
+        "leaf": true,
+        "p_discard": 0.31257513128999537
+      },
+      {
+        "id": 62,
+        "leaf": true,
+        "p_discard": 0.5511545390035428
+      }
+    ]
+  }
+}

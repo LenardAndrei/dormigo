@@ -1,0 +1,16 @@
+feature,coefficient
+days_until_expiry,-1.0972651214027922
+days_since_added,0.3469261422658821
+quantity_norm,0.3280129226696656
+user_past_waste_rate_item,0.27592251439796844
+user_past_waste_rate_category,0.27551445816551673
+user_history_count,-0.07283037643958169
+category=vegetables,0.32583855062601763
+category=protein,-0.04814970314042061
+category=grains,-0.31015729186379465
+category=dairy,0.1355171418654925
+category=other,-0.19680435689247383
+storage=shelf,-0.3400330741493834
+storage=fridge,0.41699539642838024
+storage=freezer,-0.17071798168418695
+(intercept),-0.0939425070227978

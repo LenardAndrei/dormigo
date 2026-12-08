@@ -582,7 +582,9 @@ DORMIGO was developed by a team of students as part of an academic software deve
 | Contributor | GitHub | Contribution |
 |---|---|---|
 | Lenard Panganiban | [@LenardAndrei](https://github.com/LenardAndrei) | Data Science pipeline, analyses, and seed datasets (`ds/`) |
-| Vince | [@FerosC101](https://github.com/FerosC101) | Waste Risk Predictor and app integration (`ml/`, `lib/ai/`, `pantry_events`) |
+| Vince Anjo Villar | [@FerosC101](https://github.com/FerosC101) | Waste Risk Predictor and app integration (`ml/`, `lib/ai/`, `pantry_events`) |
+| Gil Bryan Guillermo | [@gritzoogil](https://github.com/gritzoogil) | Data Science application documentation |
+| Aila Roshiele Donayre | [@ailadonayre](https://github.com/ailadonayre) | README documentation |
 
 ### Acknowledgements
 
